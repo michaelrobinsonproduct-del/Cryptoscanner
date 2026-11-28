@@ -2,41 +2,41 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-11-28T21:52:51.487339+00:00
+**UTC as-of:** 2026-11-28T22:02:51.104182+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46193537117
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46194345491
 **Source SHA:** 858c8bc8ec5d7641ddb39cacd8aca91719f855b1
-**Previous ledger commit:** 5244fb044ce6915431fc2ddd122788ba62e794f1 (atomic ledger/results publication)
-**Ledger generation:** 2211 (remote push/readback verified)
+**Previous ledger commit:** 6eeb47065546cc16e3a34280b39d62f6b066f2d2 (atomic ledger/results publication)
+**Ledger generation:** 2212 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 608; OHLC screened: 13.
+**Freshness:** Kraken public ticker client-observed, max quote age 5s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 608; OHLC screened: 14.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | SENT/USD | 0.025025 | 88.632 | 67.891 | +5.53% | +1.15% | 4.38x | 4.4 | 2026-11-28T21:52:48.159431+00:00 | Not calibrated | STRONG 99/100 | HIGH 67/100 | Consider small entry | WATCH |
-| 2 | XMR/USD | 423.84 | 78.575 | 73.433 | +4.07% | +0.44% | 1.29x | 20.1 | 2026-11-28T21:52:48.159431+00:00 | Not calibrated | MODERATE 64/100 | HIGH 67/100 | Watch | WATCH |
-| 3 | NIGHT/USD | 0.0521 | 76.668 | 76.626 | +3.70% | +0.10% | 0.96x | 3.8 | 2026-11-28T21:52:48.159431+00:00 | Not calibrated | MODERATE 58/100 | HIGH 62/100 | Watch | WATCH |
-| 4 | VVV/USD | 26.129 | 46.452 | 45.805 | +1.48% | -0.11% | 1.12x | 9.6 | 2026-11-28T21:52:48.159431+00:00 | Not calibrated | WEAK 33/100 | HIGH 68/100 | Do nothing | WATCH |
-| 5 | CC/USD | 0.07487 | 42.345 | 39.661 | +0.97% | +0.51% | 1.01x | 4.0 | 2026-11-28T21:52:48.159431+00:00 | Not calibrated | MODERATE 56/100 | HIGH 67/100 | Watch | WATCH |
-| 6 | BCH/USD | 210.85 | 40.002 | 46.769 | +1.86% | +0.51% | 0.07x | 3.3 | 2026-11-28T21:52:48.159431+00:00 | Not calibrated | MODERATE 50/100 | VERY_HIGH 75/100 | Watch | WATCH |
-| 7 | TEL/USD | 0.002319 | 39.258 | 54.855 | +10.43% | -1.82% | 0.35x | 43.1 | 2026-11-28T21:52:48.159431+00:00 | Not calibrated | WEAK 10/100 | EXTREME 100/100 | Do nothing | WATCH |
-| 8 | AKE/USD | 0.00111442 | 16.356 | 32.869 | +2.57% | -2.68% | 0.69x | 38.7 | 2026-11-28T21:52:48.159431+00:00 | Not calibrated | WEAK 0/100 | EXTREME 97/100 | Do nothing | WATCH |
+| 1 | XMR/USD | 426.66 | 79.831 | 78.582 | +4.76% | +0.76% | 0.75x | 19.5 | 2026-11-28T22:02:46.336887+00:00 | Not calibrated | MODERATE 65/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 2 | NIGHT/USD | 0.05216 | 76.429 | 75.470 | +3.82% | -0.06% | 1.12x | 7.7 | 2026-11-28T22:02:46.336887+00:00 | Not calibrated | MODERATE 48/100 | HIGH 68/100 | Watch | WATCH |
+| 3 | SENT/USD | 0.024829 | 74.270 | 62.073 | +4.70% | -0.56% | 7.14x | 4.4 | 2026-11-28T22:02:46.336887+00:00 | Not calibrated | MODERATE 67/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 4 | TEL/USD | 0.002322 | 51.136 | 63.439 | +10.57% | -0.94% | 0.24x | 25.9 | 2026-11-28T22:02:46.336887+00:00 | Not calibrated | WEAK 21/100 | EXTREME 100/100 | Do nothing | WATCH |
+| 5 | VVV/USD | 26.209 | 50.194 | 48.644 | +1.79% | +0.18% | 1.07x | 8.0 | 2026-11-28T22:02:46.336887+00:00 | Not calibrated | MODERATE 50/100 | HIGH 62/100 | Watch | WATCH |
+| 6 | BCH/USD | 210.8 | 46.146 | 44.252 | +1.84% | -0.01% | 1.20x | 9.0 | 2026-11-28T22:02:46.336887+00:00 | Not calibrated | WEAK 33/100 | VERY_HIGH 73/100 | Do nothing | WATCH |
+| 7 | CC/USD | 0.07485 | 36.145 | 38.770 | +0.94% | +0.03% | 0.72x | 5.4 | 2026-11-28T22:02:46.336887+00:00 | Not calibrated | WEAK 38/100 | VERY_HIGH 75/100 | Watch | WATCH |
+| 8 | AKE/USD | 0.00110895 | 34.566 | 37.874 | +2.07% | +0.09% | 0.63x | 21.5 | 2026-11-28T22:02:46.336887+00:00 | Not calibrated | WEAK 27/100 | EXTREME 87/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | NIGHT/USD | 76.626 | 0.0521 | +0.10% | 0.96x |
-| 2 | XMR/USD | 73.433 | 423.84 | +0.44% | 1.29x |
-| 3 | SENT/USD | 67.891 | 0.025025 | +1.15% | 4.38x |
-| 4 | TEL/USD | 54.855 | 0.002319 | -1.82% | 0.35x |
-| 5 | BCH/USD | 46.769 | 210.85 | +0.51% | 0.07x |
-| 6 | VVV/USD | 45.805 | 26.129 | -0.11% | 1.12x |
-| 7 | CC/USD | 39.661 | 0.07487 | +0.51% | 1.01x |
-| 8 | AKE/USD | 32.869 | 0.00111442 | -2.68% | 0.69x |
+| 1 | XMR/USD | 78.582 | 426.66 | +0.76% | 0.75x |
+| 2 | NIGHT/USD | 75.470 | 0.05216 | -0.06% | 1.12x |
+| 3 | TEL/USD | 63.439 | 0.002322 | -0.94% | 0.24x |
+| 4 | SENT/USD | 62.073 | 0.024829 | -0.56% | 7.14x |
+| 5 | VVV/USD | 48.644 | 26.209 | +0.18% | 1.07x |
+| 6 | BCH/USD | 44.252 | 210.8 | -0.01% | 1.20x |
+| 7 | CC/USD | 38.770 | 0.07485 | +0.03% | 0.72x |
+| 8 | AKE/USD | 37.874 | 0.00110895 | +0.09% | 0.63x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -52,15 +52,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2211; predictions: 19510; observations: 1338956.
-- Matured sampled outcomes across 1/6/24/48h: 47848; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 2212; predictions: 19518; observations: 1339564.
+- Matured sampled outcomes across 1/6/24/48h: 47886; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 159 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 5; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 6; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -69,29 +69,27 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 46193537117 · **Generation:** 2211 · **Legacy run:** 46193537117
-**Main quote time:** 2026-11-28T21:52:51.487339+00:00 · **Legacy report time:** 2026-11-28T21:53:33.635011+00:00
+**Writer:** 46194345491 · **Generation:** 2212 · **Legacy run:** 46194345491
+**Main quote time:** 2026-11-28T22:02:51.104182+00:00 · **Legacy report time:** 2026-11-28T22:03:38.829690+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | SENT/USD ⭐ | 0.025025 | 88.63 | +1.15% | 4.38x | STRONG 100/100 | HIGH 67/100 | Consider small entry |
-| 2 | XMR/USD ⭐ | 423.84 | 78.58 | +0.44% | 1.29x | STRONG 74/100 | HIGH 67/100 | Watch |
-| 3 | NIGHT/USD | 0.0521 | 76.67 | +0.10% | 0.96x | MODERATE 58/100 | HIGH 62/100 | Watch |
-| 4 | VVV/USD | 26.129 | 46.45 | -0.11% | 1.12x | WEAK 33/100 | HIGH 68/100 | Do nothing |
-| 5 | CC/USD ⭐ | 0.07487 | 42.34 | +0.51% | 1.01x | MODERATE 66/100 | HIGH 67/100 | Watch |
-| 6 | BCH/USD | 210.85 | 40.00 | +0.51% | 0.07x | MODERATE 50/100 | VERY_HIGH 75/100 | Watch |
-| 7 | TEL/USD | 0.002319 | 39.26 | -1.82% | 0.35x | WEAK 10/100 | EXTREME 100/100 | Do nothing |
-| 8 | AKE/USD | 0.00111442 | 16.36 | -2.68% | 0.69x | WEAK 0/100 | EXTREME 97/100 | Do nothing |
+| 1 | XMR/USD | 426.66 | 79.83 | +0.76% | 0.75x | MODERATE 65/100 | VERY_HIGH 76/100 | Watch |
+| 2 | NIGHT/USD | 0.05216 | 76.43 | -0.06% | 1.12x | MODERATE 48/100 | HIGH 68/100 | Watch |
+| 3 | SENT/USD | 0.024829 | 74.27 | -0.56% | 7.14x | MODERATE 67/100 | VERY_HIGH 73/100 | Watch |
+| 4 | TEL/USD | 0.002322 | 51.14 | -0.94% | 0.24x | WEAK 21/100 | EXTREME 100/100 | Do nothing |
+| 5 | VVV/USD ⭐ | 26.209 | 50.19 | +0.18% | 1.07x | MODERATE 60/100 | HIGH 62/100 | Watch |
+| 6 | BCH/USD | 210.8 | 46.15 | -0.01% | 1.20x | WEAK 33/100 | VERY_HIGH 73/100 | Do nothing |
+| 7 | CC/USD | 0.07485 | 36.15 | +0.03% | 0.72x | WEAK 38/100 | VERY_HIGH 75/100 | Watch |
+| 8 | AKE/USD | 0.00110895 | 34.57 | +0.09% | 0.63x | WEAK 27/100 | EXTREME 87/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | XMR/USD ⭐ | 423.02 | 96.65 | +0.44% | 1.29x | 16386 | STRONG 93/100 | HIGH 55/100 | Watch |
-| 2 | SENT/USD ⭐ | 0.025025 | 93.28 | +1.15% | 4.38x | 6470 | STRONG 100/100 | HIGH 67/100 | Consider small entry |
-| 3 | CC/USD ⭐ | 0.07487 | 42.47 | +0.51% | 1.01x | 5249 | MODERATE 66/100 | HIGH 67/100 | Watch |
+| 1 | VVV/USD ⭐ | 26.166 | 48.32 | +0.18% | 1.07x | 6044 | MODERATE 59/100 | HIGH 62/100 | Watch |
 
-**Same-run overlap:** SENT/USD, XMR/USD, CC/USD
+**Same-run overlap:** VVV/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
