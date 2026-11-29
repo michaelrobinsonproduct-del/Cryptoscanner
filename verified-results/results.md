@@ -2,45 +2,43 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-11-29T02:18:24.879502+00:00
+**UTC as-of:** 2026-11-29T02:28:21.942036+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46214866522
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46215651508
 **Source SHA:** 858c8bc8ec5d7641ddb39cacd8aca91719f855b1
-**Previous ledger commit:** 4d00a96ca4a2a42afda7008fa50eec29743adb94 (atomic ledger/results publication)
-**Ledger generation:** 2238 (remote push/readback verified)
+**Previous ledger commit:** 139b2be8b7ba0c919ba2036db2d78a2d297c345f (atomic ledger/results publication)
+**Ledger generation:** 2239 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 9s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 608; OHLC screened: 24.
+**Freshness:** Kraken public ticker client-observed, max quote age 8s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 608; OHLC screened: 22.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | NIGHT/USD | 0.05466 | 73.622 | 78.837 | +3.80% | -0.26% | 0.61x | 5.5 | 2026-11-29T02:18:16.355177+00:00 | Not calibrated | WEAK 42/100 | VERY_HIGH 76/100 | Watch | WATCH |
-| 2 | ZEC/USD | 725.03 | 55.793 | 59.612 | +0.81% | +0.48% | 0.38x | 2.1 | 2026-11-29T02:18:16.355177+00:00 | Not calibrated | MODERATE 58/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 3 | ASTER/USD | 0.49571 | 42.925 | 39.874 | +1.07% | +0.11% | 1.25x | 0.2 | 2026-11-29T02:18:16.355177+00:00 | Not calibrated | MODERATE 46/100 | HIGH 67/100 | Watch | WATCH |
-| 4 | ONDO/USD | 0.28944 | 40.758 | 41.448 | +1.11% | -0.35% | 1.10x | 4.5 | 2026-11-29T02:18:16.355177+00:00 | Not calibrated | WEAK 30/100 | VERY_HIGH 73/100 | Do nothing | WATCH |
-| 5 | BCH/USD | 212.79 | 36.228 | 41.196 | +0.64% | +0.12% | 0.44x | 2.3 | 2026-11-29T02:18:16.355177+00:00 | Not calibrated | WEAK 38/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 6 | SYRUP/USD | 0.06676 | 32.792 | 35.587 | +2.03% | +0.39% | 0.53x | 19.5 | 2026-11-29T02:18:16.355177+00:00 | Not calibrated | WEAK 41/100 | EXTREME 88/100 | Do nothing | WATCH |
-| 7 | TEL/USD | 0.00232 | 31.883 | 24.592 | +0.91% | +0.48% | 1.49x | 25.9 | 2026-11-29T02:18:16.355177+00:00 | Not calibrated | MODERATE 51/100 | VERY_HIGH 79/100 | Watch | WATCH |
-| 8 | PEPE/USD | 3.392e-06 | 30.787 | 40.325 | +0.47% | -0.24% | 0.16x | 8.8 | 2026-11-29T02:18:16.355177+00:00 | Not calibrated | WEAK 20/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 9 | SEI/USD | 0.0372 | 28.082 | 31.599 | +0.54% | +0.21% | 0.54x | 8.1 | 2026-11-29T02:18:16.355177+00:00 | Not calibrated | WEAK 44/100 | VERY_HIGH 75/100 | Watch | WATCH |
-| 10 | W/USD | 0.00871 | 20.172 | 22.109 | +0.35% | +0.46% | 0.58x | 23.0 | 2026-11-29T02:18:16.355177+00:00 | Not calibrated | WEAK 30/100 | EXTREME 94/100 | Do nothing | WATCH |
+| 1 | ZEC/USD | 726.31 | 77.699 | 60.031 | +0.98% | +0.53% | 18.27x | 3.7 | 2026-11-29T02:28:14.152065+00:00 | Not calibrated | STRONG 94/100 | HIGH 55/100 | Consider small entry | WATCH |
+| 2 | NIGHT/USD | 0.05476 | 75.593 | 80.175 | +3.99% | +0.22% | 0.43x | 5.5 | 2026-11-29T02:28:14.152065+00:00 | Not calibrated | MODERATE 68/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 3 | BCH/USD | 212.78 | 54.534 | 41.590 | +0.64% | -0.30% | 2.44x | 2.8 | 2026-11-29T02:28:14.152065+00:00 | Not calibrated | MODERATE 57/100 | HIGH 61/100 | Watch | WATCH |
+| 4 | ASTER/USD | 0.49678 | 50.981 | 39.604 | +1.29% | +0.25% | 2.01x | 3.8 | 2026-11-29T02:28:14.152065+00:00 | Not calibrated | STRONG 80/100 | HIGH 60/100 | Watch | WATCH |
+| 5 | SKY/USD | 0.04741 | 38.932 | 36.465 | +0.98% | -0.55% | 1.52x | 8.4 | 2026-11-29T02:28:14.152065+00:00 | Not calibrated | WEAK 39/100 | HIGH 66/100 | Watch | WATCH |
+| 6 | PEPE/USD | 3.385e-06 | 34.466 | 40.286 | +0.27% | -0.47% | 0.65x | 5.9 | 2026-11-29T02:28:14.152065+00:00 | Not calibrated | WEAK 22/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 7 | TRUMP/USD | 0.761 | 34.380 | 39.974 | +0.79% | -0.52% | 0.70x | 13.1 | 2026-11-29T02:28:14.152065+00:00 | Not calibrated | WEAK 17/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
+| 8 | ONDO/USD | 0.28901 | 32.876 | 38.190 | +0.96% | +0.43% | 0.25x | 9.0 | 2026-11-29T02:28:14.152065+00:00 | Not calibrated | MODERATE 46/100 | VERY_HIGH 75/100 | Watch | WATCH |
+| 9 | SYRUP/USD | 0.06662 | 29.007 | 36.315 | +1.82% | -0.24% | 0.39x | 15.0 | 2026-11-29T02:28:14.152065+00:00 | Not calibrated | WEAK 15/100 | EXTREME 94/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | NIGHT/USD | 78.837 | 0.05466 | -0.26% | 0.61x |
-| 2 | ZEC/USD | 59.612 | 725.03 | +0.48% | 0.38x |
-| 3 | ONDO/USD | 41.448 | 0.28944 | -0.35% | 1.10x |
-| 4 | BCH/USD | 41.196 | 212.79 | +0.12% | 0.44x |
-| 5 | PEPE/USD | 40.325 | 3.392e-06 | -0.24% | 0.16x |
-| 6 | ASTER/USD | 39.874 | 0.49571 | +0.11% | 1.25x |
-| 7 | SYRUP/USD | 35.587 | 0.06676 | +0.39% | 0.53x |
-| 8 | SEI/USD | 31.599 | 0.0372 | +0.21% | 0.54x |
-| 9 | TEL/USD | 24.592 | 0.00232 | +0.48% | 1.49x |
-| 10 | W/USD | 22.109 | 0.00871 | +0.46% | 0.58x |
+| 1 | NIGHT/USD | 80.175 | 0.05476 | +0.22% | 0.43x |
+| 2 | ZEC/USD | 60.031 | 726.31 | +0.53% | 18.27x |
+| 3 | BCH/USD | 41.590 | 212.78 | -0.30% | 2.44x |
+| 4 | PEPE/USD | 40.286 | 3.385e-06 | -0.47% | 0.65x |
+| 5 | TRUMP/USD | 39.974 | 0.761 | -0.52% | 0.70x |
+| 6 | ASTER/USD | 39.604 | 0.49678 | +0.25% | 2.01x |
+| 7 | ONDO/USD | 38.190 | 0.28901 | +0.43% | 0.25x |
+| 8 | SKY/USD | 36.465 | 0.04741 | -0.55% | 1.52x |
+| 9 | SYRUP/USD | 36.315 | 0.06662 | -0.24% | 0.39x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -56,15 +54,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2238; predictions: 19672; observations: 1355372.
-- Matured sampled outcomes across 1/6/24/48h: 48710; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 2239; predictions: 19681; observations: 1355980.
+- Matured sampled outcomes across 1/6/24/48h: 48746; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 159 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 14; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 13; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -73,29 +71,29 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 46214866522 · **Generation:** 2238 · **Legacy run:** 46214866522
-**Main quote time:** 2026-11-29T02:18:24.879502+00:00 · **Legacy report time:** 2026-11-29T02:19:15.036795+00:00
+**Writer:** 46215651508 · **Generation:** 2239 · **Legacy run:** 46215651508
+**Main quote time:** 2026-11-29T02:28:21.942036+00:00 · **Legacy report time:** 2026-11-29T02:29:16.111904+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | NIGHT/USD | 0.05466 | 73.62 | -0.26% | 0.61x | WEAK 42/100 | VERY_HIGH 76/100 | Watch |
-| 2 | ZEC/USD | 725.03 | 55.79 | +0.48% | 0.38x | MODERATE 58/100 | VERY_HIGH 70/100 | Watch |
-| 3 | ASTER/USD ⭐ | 0.49571 | 42.92 | +0.11% | 1.25x | MODERATE 56/100 | HIGH 67/100 | Watch |
-| 4 | ONDO/USD | 0.28944 | 40.76 | -0.35% | 1.10x | WEAK 30/100 | VERY_HIGH 73/100 | Do nothing |
-| 5 | BCH/USD | 212.79 | 36.23 | +0.12% | 0.44x | WEAK 38/100 | VERY_HIGH 70/100 | Watch |
-| 6 | SYRUP/USD | 0.06676 | 32.79 | +0.39% | 0.53x | WEAK 41/100 | EXTREME 88/100 | Do nothing |
-| 7 | TEL/USD | 0.00232 | 31.88 | +0.48% | 1.49x | MODERATE 51/100 | VERY_HIGH 79/100 | Watch |
-| 8 | PEPE/USD | 3.392e-06 | 30.79 | -0.24% | 0.16x | WEAK 20/100 | VERY_HIGH 76/100 | Do nothing |
-| 9 | SEI/USD | 0.0372 | 28.08 | +0.21% | 0.54x | WEAK 44/100 | VERY_HIGH 75/100 | Watch |
-| 10 | W/USD | 0.00871 | 20.17 | +0.46% | 0.58x | WEAK 30/100 | EXTREME 94/100 | Do nothing |
+| 1 | ZEC/USD ⭐ | 726.31 | 77.70 | +0.53% | 18.27x | STRONG 100/100 | HIGH 55/100 | Consider small entry |
+| 2 | NIGHT/USD | 0.05476 | 75.59 | +0.22% | 0.43x | MODERATE 68/100 | VERY_HIGH 70/100 | Watch |
+| 3 | BCH/USD | 212.78 | 54.53 | -0.30% | 2.44x | MODERATE 57/100 | HIGH 61/100 | Watch |
+| 4 | ASTER/USD ⭐ | 0.49678 | 50.98 | +0.25% | 2.01x | STRONG 90/100 | HIGH 60/100 | Consider small entry |
+| 5 | SKY/USD | 0.04741 | 38.93 | -0.55% | 1.52x | WEAK 39/100 | HIGH 66/100 | Watch |
+| 6 | PEPE/USD | 3.385e-06 | 34.47 | -0.47% | 0.65x | WEAK 22/100 | VERY_HIGH 76/100 | Do nothing |
+| 7 | TRUMP/USD | 0.761 | 34.38 | -0.52% | 0.70x | WEAK 17/100 | VERY_HIGH 82/100 | Do nothing |
+| 8 | ONDO/USD | 0.28901 | 32.88 | +0.43% | 0.25x | MODERATE 46/100 | VERY_HIGH 75/100 | Watch |
+| 9 | SYRUP/USD | 0.06662 | 29.01 | -0.24% | 0.39x | WEAK 15/100 | EXTREME 94/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | ASTER/USD ⭐ | 0.49571 | 50.04 | +0.11% | 1.25x | 2370 | MODERATE 60/100 | HIGH 67/100 | Watch |
+| 1 | ZEC/USD ⭐ | 726.6 | 64.54 | +0.53% | 18.27x | 14991 | STRONG 97/100 | HIGH 55/100 | Consider small entry |
+| 2 | ASTER/USD ⭐ | 0.49678 | 47.30 | +0.25% | 2.01x | 2375 | STRONG 89/100 | HIGH 60/100 | Consider small entry |
 
-**Same-run overlap:** ASTER/USD
+**Same-run overlap:** ZEC/USD, ASTER/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
