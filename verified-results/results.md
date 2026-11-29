@@ -2,43 +2,41 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-11-29T12:59:17.295289+00:00
+**UTC as-of:** 2026-11-29T13:08:34.156030+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46264689403
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46265533961
 **Source SHA:** 858c8bc8ec5d7641ddb39cacd8aca91719f855b1
-**Previous ledger commit:** 6ca0bc7b0e3266a84623fc5e1c834d4f78d1b8c3 (atomic ledger/results publication)
-**Ledger generation:** 2303 (remote push/readback verified)
+**Previous ledger commit:** 9125bc904f5a3b5b85677bac52525129c4ec10b8 (atomic ledger/results publication)
+**Ledger generation:** 2304 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 9s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Freshness:** Kraken public ticker client-observed, max quote age 8s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 609; OHLC screened: 24.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | HYPE/USD | 62.98 | 69.923 | 56.313 | +0.41% | +0.10% | 2.31x | 3.2 | 2026-11-29T12:59:08.047629+00:00 | Not calibrated | STRONG 80/100 | HIGH 55/100 | Watch | WATCH |
-| 2 | NIGHT/USD | 0.05314 | 56.077 | 60.439 | +0.91% | -0.28% | 0.70x | 1.9 | 2026-11-29T12:59:08.047629+00:00 | Not calibrated | WEAK 33/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 3 | LINK/USD | 9.15507 | 52.929 | 51.441 | +1.27% | -0.22% | 1.26x | 4.3 | 2026-11-29T12:59:08.047629+00:00 | Not calibrated | WEAK 36/100 | HIGH 61/100 | Watch | WATCH |
-| 4 | SYRUP/USD | 0.06598 | 46.988 | 30.158 | +0.84% | +0.37% | 3.06x | 13.7 | 2026-11-29T12:59:08.047629+00:00 | Not calibrated | STRONG 73/100 | VERY_HIGH 73/100 | Watch | WATCH |
-| 5 | ASTER/USD | 0.49229 | 39.805 | 32.032 | +0.38% | -0.30% | 1.93x | 5.1 | 2026-11-29T12:59:08.047629+00:00 | Not calibrated | WEAK 40/100 | HIGH 66/100 | Watch | WATCH |
-| 6 | PEPE/USD | 3.398e-06 | 39.700 | 44.721 | +0.65% | +0.06% | 0.47x | 8.8 | 2026-11-29T12:59:08.047629+00:00 | Not calibrated | WEAK 40/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 7 | SENT/USD | 0.025458 | 36.615 | 34.443 | +0.98% | -0.44% | 1.44x | 7.1 | 2026-11-29T12:59:08.047629+00:00 | Not calibrated | WEAK 38/100 | VERY_HIGH 73/100 | Watch | WATCH |
-| 8 | EVAA/USD | 2.7354 | 35.801 | 28.895 | +1.31% | -1.62% | 3.45x | 34.1 | 2026-11-29T12:59:08.047629+00:00 | Not calibrated | WEAK 38/100 | VERY_HIGH 77/100 | Do nothing | WATCH |
-| 9 | TIA/USD | 0.3281 | 26.052 | 32.932 | +0.68% | +0.24% | 0.19x | 6.1 | 2026-11-29T12:59:08.047629+00:00 | Not calibrated | WEAK 43/100 | VERY_HIGH 82/100 | Watch | WATCH |
+| 1 | MELANIA/USD | 0.0484 | 91.254 | 54.924 | +9.01% | +4.48% | 2.39x | 41.8 | 2026-11-29T13:08:26.524533+00:00 | Not calibrated | STRONG 86/100 | EXTREME 99/100 | Do nothing | WATCH |
+| 2 | NIGHT/USD | 0.05362 | 67.169 | 64.960 | +1.82% | +0.30% | 1.07x | 5.6 | 2026-11-29T13:08:26.524533+00:00 | Not calibrated | MODERATE 69/100 | HIGH 62/100 | Watch | WATCH |
+| 3 | HYPE/USD | 62.95 | 55.835 | 56.772 | +0.37% | -0.02% | 0.91x | 1.6 | 2026-11-29T13:08:26.524533+00:00 | Not calibrated | WEAK 33/100 | HIGH 68/100 | Do nothing | WATCH |
+| 4 | LINK/USD | 9.15268 | 55.578 | 52.124 | +1.25% | -0.05% | 1.37x | 2.6 | 2026-11-29T13:08:26.524533+00:00 | Not calibrated | MODERATE 48/100 | HIGH 61/100 | Watch | WATCH |
+| 5 | SENT/USD | 0.025413 | 44.217 | 34.392 | +0.80% | -1.04% | 3.05x | 4.7 | 2026-11-29T13:08:26.524533+00:00 | Not calibrated | MODERATE 52/100 | VERY_HIGH 77/100 | Watch | WATCH |
+| 6 | SYRUP/USD | 0.06609 | 36.767 | 32.095 | +1.01% | +0.24% | 1.35x | 12.1 | 2026-11-29T13:08:26.524533+00:00 | Not calibrated | MODERATE 58/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 7 | TIA/USD | 0.3279 | 33.507 | 34.028 | +0.61% | +0.40% | 0.75x | 3.1 | 2026-11-29T13:08:26.524533+00:00 | Not calibrated | MODERATE 47/100 | VERY_HIGH 82/100 | Watch | WATCH |
+| 8 | PEPE/USD | 3.39e-06 | 33.327 | 41.500 | +0.41% | -0.06% | 0.21x | 11.8 | 2026-11-29T13:08:26.524533+00:00 | Not calibrated | WEAK 17/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | NIGHT/USD | 60.439 | 0.05314 | -0.28% | 0.70x |
-| 2 | HYPE/USD | 56.313 | 62.98 | +0.10% | 2.31x |
-| 3 | LINK/USD | 51.441 | 9.15507 | -0.22% | 1.26x |
-| 4 | PEPE/USD | 44.721 | 3.398e-06 | +0.06% | 0.47x |
-| 5 | SENT/USD | 34.443 | 0.025458 | -0.44% | 1.44x |
-| 6 | TIA/USD | 32.932 | 0.3281 | +0.24% | 0.19x |
-| 7 | ASTER/USD | 32.032 | 0.49229 | -0.30% | 1.93x |
-| 8 | SYRUP/USD | 30.158 | 0.06598 | +0.37% | 3.06x |
-| 9 | EVAA/USD | 28.895 | 2.7354 | -1.62% | 3.45x |
+| 1 | NIGHT/USD | 64.960 | 0.05362 | +0.30% | 1.07x |
+| 2 | HYPE/USD | 56.772 | 62.95 | -0.02% | 0.91x |
+| 3 | MELANIA/USD | 54.924 | 0.0484 | +4.48% | 2.39x |
+| 4 | LINK/USD | 52.124 | 9.15268 | -0.05% | 1.37x |
+| 5 | PEPE/USD | 41.500 | 3.39e-06 | -0.06% | 0.21x |
+| 6 | SENT/USD | 34.392 | 0.025413 | -1.04% | 3.05x |
+| 7 | TIA/USD | 34.028 | 0.3279 | +0.40% | 0.75x |
+| 8 | SYRUP/USD | 32.095 | 0.06609 | +0.24% | 1.35x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -54,15 +52,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2303; predictions: 20055; observations: 1394941.
-- Matured sampled outcomes across 1/6/24/48h: 50850; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 2304; predictions: 20063; observations: 1395550.
+- Matured sampled outcomes across 1/6/24/48h: 50880; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 159 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 15; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 16; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -71,29 +69,28 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 46264689403 · **Generation:** 2303 · **Legacy run:** 46264689403
-**Main quote time:** 2026-11-29T12:59:17.295289+00:00 · **Legacy report time:** 2026-11-29T13:00:13.840183+00:00
+**Writer:** 46265533961 · **Generation:** 2304 · **Legacy run:** 46265533961
+**Main quote time:** 2026-11-29T13:08:34.156030+00:00 · **Legacy report time:** 2026-11-29T13:09:16.633217+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | HYPE/USD ⭐ | 62.98 | 69.92 | +0.10% | 2.31x | STRONG 90/100 | HIGH 55/100 | Watch |
-| 2 | NIGHT/USD | 0.05314 | 56.08 | -0.28% | 0.70x | WEAK 33/100 | VERY_HIGH 76/100 | Do nothing |
-| 3 | LINK/USD | 9.15507 | 52.93 | -0.22% | 1.26x | WEAK 36/100 | HIGH 61/100 | Watch |
-| 4 | SYRUP/USD | 0.06598 | 46.99 | +0.37% | 3.06x | STRONG 73/100 | VERY_HIGH 73/100 | Watch |
-| 5 | ASTER/USD | 0.49229 | 39.80 | -0.30% | 1.93x | WEAK 40/100 | HIGH 66/100 | Watch |
-| 6 | PEPE/USD | 3.398e-06 | 39.70 | +0.06% | 0.47x | WEAK 40/100 | VERY_HIGH 70/100 | Watch |
-| 7 | SENT/USD | 0.025458 | 36.61 | -0.44% | 1.44x | WEAK 38/100 | VERY_HIGH 73/100 | Watch |
-| 8 | EVAA/USD | 2.7354 | 35.80 | -1.62% | 3.45x | WEAK 38/100 | VERY_HIGH 77/100 | Do nothing |
-| 9 | TIA/USD | 0.3281 | 26.05 | +0.24% | 0.19x | WEAK 43/100 | VERY_HIGH 82/100 | Watch |
+| 1 | MELANIA/USD | 0.0484 | 91.25 | +4.48% | 2.39x | STRONG 86/100 | EXTREME 99/100 | Do nothing |
+| 2 | NIGHT/USD ⭐ | 0.05362 | 67.17 | +0.30% | 1.07x | STRONG 79/100 | HIGH 62/100 | Watch |
+| 3 | HYPE/USD | 62.95 | 55.83 | -0.02% | 0.91x | WEAK 33/100 | HIGH 68/100 | Do nothing |
+| 4 | LINK/USD | 9.15268 | 55.58 | -0.05% | 1.37x | MODERATE 48/100 | HIGH 61/100 | Watch |
+| 5 | SENT/USD | 0.025413 | 44.22 | -1.04% | 3.05x | MODERATE 52/100 | VERY_HIGH 77/100 | Watch |
+| 6 | SYRUP/USD ⭐ | 0.06609 | 36.77 | +0.24% | 1.35x | MODERATE 68/100 | VERY_HIGH 73/100 | Watch |
+| 7 | TIA/USD | 0.3279 | 33.51 | +0.40% | 0.75x | MODERATE 47/100 | VERY_HIGH 82/100 | Watch |
+| 8 | PEPE/USD | 3.39e-06 | 33.33 | -0.06% | 0.21x | WEAK 17/100 | VERY_HIGH 82/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | SOL/USD | 70.59 | 55.21 | +0.23% | 1.87x | 33983 | STRONG 73/100 | HIGH 55/100 | Watch |
-| 2 | HYPE/USD ⭐ | 62.89 | 49.80 | +0.18% | 1.09x | 13715 | MODERATE 60/100 | HIGH 62/100 | Watch |
+| 1 | NIGHT/USD ⭐ | 0.05357 | 70.18 | +0.30% | 1.07x | 21887 | STRONG 80/100 | HIGH 62/100 | Watch |
+| 2 | SYRUP/USD ⭐ | 0.06609 | 31.58 | +0.24% | 1.35x | 2004 | MODERATE 66/100 | VERY_HIGH 73/100 | Watch |
 
-**Same-run overlap:** HYPE/USD
+**Same-run overlap:** NIGHT/USD, SYRUP/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
