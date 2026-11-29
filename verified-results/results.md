@@ -2,29 +2,27 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-11-29T00:17:50.191345+00:00
+**UTC as-of:** 2026-11-29T00:27:51.335106+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46205431522
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46206233678
 **Source SHA:** 858c8bc8ec5d7641ddb39cacd8aca91719f855b1
-**Previous ledger commit:** 0a0066a7cb299a6b489972583114bbecdd4b89b8 (atomic ledger/results publication)
-**Ledger generation:** 2226 (remote push/readback verified)
+**Previous ledger commit:** ae5e34a29d355836ee4ba20457bca8a72a2fda51 (atomic ledger/results publication)
+**Ledger generation:** 2227 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 4s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 608; OHLC screened: 14.
+**Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 608; OHLC screened: 8.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | ONDO/USD | 0.29261 | 65.904 | 40.144 | +2.22% | +2.15% | 147.74x | 19.1 | 2026-11-29T00:17:45.742315+00:00 | Not calibrated | STRONG 83/100 | HIGH 66/100 | Watch | WATCH |
-| 2 | WIF/USD | 0.1357 | 29.311 | 29.910 | +0.30% | +0.29% | 0.79x | 7.4 | 2026-11-29T00:17:45.742315+00:00 | Not calibrated | MODERATE 45/100 | VERY_HIGH 74/100 | Watch | WATCH |
+| 1 | ONDO/USD | 0.28958 | 54.145 | 37.781 | +1.16% | +0.27% | 220.30x | 10.7 | 2026-11-29T00:27:48.673492+00:00 | Not calibrated | STRONG 77/100 | HIGH 66/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | ONDO/USD | 40.144 | 0.29261 | +2.15% | 147.74x |
-| 2 | WIF/USD | 29.910 | 0.1357 | +0.29% | 0.79x |
+| 1 | ONDO/USD | 37.781 | 0.28958 | +0.27% | 220.30x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -40,15 +38,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2226; predictions: 19586; observations: 1348076.
-- Matured sampled outcomes across 1/6/24/48h: 48369; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 2227; predictions: 19587; observations: 1348684.
+- Matured sampled outcomes across 1/6/24/48h: 48405; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 159 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 12; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 7; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -57,20 +55,19 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 46205431522 · **Generation:** 2226 · **Legacy run:** 46205431522
-**Main quote time:** 2026-11-29T00:17:50.191345+00:00 · **Legacy report time:** 2026-11-29T00:18:32.276153+00:00
+**Writer:** 46206233678 · **Generation:** 2227 · **Legacy run:** 46206233678
+**Main quote time:** 2026-11-29T00:27:51.335106+00:00 · **Legacy report time:** 2026-11-29T00:28:33.419104+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | ONDO/USD ⭐ | 0.29261 | 65.90 | +2.15% | 147.74x | STRONG 93/100 | HIGH 66/100 | Consider small entry |
-| 2 | WIF/USD | 0.1357 | 29.31 | +0.29% | 0.79x | MODERATE 45/100 | VERY_HIGH 74/100 | Watch |
+| 1 | ONDO/USD ⭐ | 0.28958 | 54.15 | +0.27% | 220.30x | STRONG 87/100 | HIGH 66/100 | Consider small entry |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | ONDO/USD ⭐ | 0.2903 | 55.90 | +2.15% | 147.74x | 3074 | STRONG 88/100 | HIGH 66/100 | Consider small entry |
-| 2 | W/USD | 0.0087 | 13.05 | +0.12% | 1.15x | 1038 | WEAK 27/100 | VERY_HIGH 80/100 | Do nothing |
+| 1 | ONDO/USD ⭐ | 0.28863 | 43.76 | +0.27% | 220.30x | 3464 | STRONG 82/100 | HIGH 66/100 | Consider small entry |
+| 2 | W/USD | 0.0087 | 21.21 | +0.35% | 7.04x | 1043 | MODERATE 61/100 | VERY_HIGH 73/100 | Watch |
 
 **Same-run overlap:** ONDO/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
