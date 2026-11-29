@@ -2,29 +2,29 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-11-29T00:00:59.167099+00:00
-**GitHub trigger:** scheduled (verified event=schedule; originating cron=2,7,12,17,22,27,32,37,42,47,52,57 * * * *, intended UTC minute=2,7,12,17,22,27,32,37,42,47,52,57; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46204070497
+**UTC as-of:** 2026-11-29T00:05:42.280337+00:00
+**GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46204201628
 **Source SHA:** 858c8bc8ec5d7641ddb39cacd8aca91719f855b1
-**Previous ledger commit:** 337908ac9cdf762878334f5dbb43ba625d9c1aa3 (atomic ledger/results publication)
-**Ledger generation:** 2224 (remote push/readback verified)
+**Previous ledger commit:** e50d3c72eccf02e938b4411b94e637ecf5f62039 (atomic ledger/results publication)
+**Ledger generation:** 2225 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 608; OHLC screened: 5.
+**Freshness:** Kraken public ticker client-observed, max quote age 1s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 608; OHLC screened: 3.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | SENT/USD | 0.025255 | 67.879 | 72.172 | +6.50% | +0.20% | 0.47x | 8.3 | 2026-11-29T00:00:57.559251+00:00 | Not calibrated | MODERATE 64/100 | VERY_HIGH 82/100 | Watch | WATCH |
-| 2 | LUNA/USD | 4.624e-05 | 17.942 | 27.009 | +1.43% | -0.71% | 0.45x | 28.1 | 2026-11-29T00:00:57.559251+00:00 | Not calibrated | WEAK 4/100 | EXTREME 100/100 | Do nothing | WATCH |
+| 1 | ONDO/USD | 0.29048 | 69.383 | 38.833 | +1.47% | +3.11% | 57.23x | 9.3 | 2026-11-29T00:05:41.342513+00:00 | Not calibrated | STRONG 90/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 2 | LUNA/USD | 4.715e-05 | 41.151 | 23.890 | +1.57% | +0.45% | 4.11x | 36.5 | 2026-11-29T00:05:41.342513+00:00 | Not calibrated | MODERATE 61/100 | VERY_HIGH 79/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | SENT/USD | 72.172 | 0.025255 | +0.20% | 0.47x |
-| 2 | LUNA/USD | 27.009 | 4.624e-05 | -0.71% | 0.45x |
+| 1 | ONDO/USD | 38.833 | 0.29048 | +3.11% | 57.23x |
+| 2 | LUNA/USD | 23.890 | 4.715e-05 | +0.45% | 4.11x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -40,7 +40,7 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2224; predictions: 19582; observations: 1346860.
+- Persisted scans: 2225; predictions: 19584; observations: 1347468.
 - Matured sampled outcomes across 1/6/24/48h: 48315; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 159 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
@@ -48,7 +48,7 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 3; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 1; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -57,21 +57,22 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 46204070497 · **Generation:** 2224 · **Legacy run:** 46204070497
-**Main quote time:** 2026-11-29T00:00:59.167099+00:00 · **Legacy report time:** 2026-11-29T00:01:38.429374+00:00
+**Writer:** 46204201628 · **Generation:** 2225 · **Legacy run:** 46204201628
+**Main quote time:** 2026-11-29T00:05:42.280337+00:00 · **Legacy report time:** 2026-11-29T00:06:29.960240+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | SENT/USD | 0.025255 | 67.88 | +0.20% | 0.47x | MODERATE 64/100 | VERY_HIGH 82/100 | Watch |
-| 2 | LUNA/USD | 4.624e-05 | 17.94 | -0.71% | 0.45x | WEAK 4/100 | EXTREME 100/100 | Do nothing |
+| 1 | ONDO/USD ⭐ | 0.29048 | 69.38 | +3.11% | 57.23x | STRONG 100/100 | VERY_HIGH 70/100 | Watch |
+| 2 | LUNA/USD ⭐ | 4.715e-05 | 41.15 | +0.45% | 4.11x | STRONG 71/100 | VERY_HIGH 79/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | ONDO/USD | 0.28804 | 43.23 | +2.30% | 19.62x | 2294 | STRONG 72/100 | HIGH 66/100 | Watch |
+| 1 | ONDO/USD ⭐ | 0.29156 | 61.66 | +3.11% | 57.23x | 2578 | STRONG 91/100 | VERY_HIGH 76/100 | Watch |
+| 2 | LUNA/USD ⭐ | 4.715e-05 | 40.12 | +0.45% | 4.11x | 1347 | STRONG 80/100 | VERY_HIGH 73/100 | Watch |
 
-**Same-run overlap:** None
+**Same-run overlap:** ONDO/USD, LUNA/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
