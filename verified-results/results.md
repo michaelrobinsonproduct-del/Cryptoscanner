@@ -2,37 +2,41 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-11-29T01:08:20.033864+00:00
+**UTC as-of:** 2026-11-29T01:18:20.131073+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46209447019
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46210243126
 **Source SHA:** 858c8bc8ec5d7641ddb39cacd8aca91719f855b1
-**Previous ledger commit:** 2450ac101ebeda8bcb5b0cf9945e3b98e36efe31 (atomic ledger/results publication)
-**Ledger generation:** 2231 (remote push/readback verified)
+**Previous ledger commit:** dad35f85ed01537afe2868dee6e6eb14dc662149 (atomic ledger/results publication)
+**Ledger generation:** 2232 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 5s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 608; OHLC screened: 15.
+**Freshness:** Kraken public ticker client-observed, max quote age 6s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 608; OHLC screened: 17.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | NIGHT/USD | 0.05354 | 74.192 | 64.226 | +1.67% | +0.62% | 1.69x | 1.9 | 2026-11-29T01:08:15.228323+00:00 | Not calibrated | STRONG 82/100 | HIGH 55/100 | Consider small entry | WATCH |
-| 2 | LTC/USD | 43.88 | 53.567 | 47.940 | +0.25% | +0.41% | 1.36x | 4.6 | 2026-11-29T01:08:15.228323+00:00 | Not calibrated | STRONG 72/100 | HIGH 55/100 | Watch | WATCH |
-| 3 | SYRUP/USD | 0.06575 | 42.462 | 27.615 | +0.49% | -0.03% | 5.04x | 13.7 | 2026-11-29T01:08:15.228323+00:00 | Not calibrated | MODERATE 46/100 | VERY_HIGH 79/100 | Watch | WATCH |
-| 4 | ONDO/USD | 0.29149 | 41.838 | 43.246 | +1.83% | +1.43% | 0.15x | 9.6 | 2026-11-29T01:08:15.228323+00:00 | Not calibrated | MODERATE 51/100 | VERY_HIGH 75/100 | Watch | WATCH |
-| 5 | WIF/USD | 0.1366 | 35.309 | 34.636 | +0.96% | +0.22% | 0.96x | 7.3 | 2026-11-29T01:08:15.228323+00:00 | Not calibrated | MODERATE 48/100 | VERY_HIGH 74/100 | Watch | WATCH |
-| 6 | GALA/USD | 0.001374 | 22.725 | 26.049 | +0.37% | +0.15% | 0.59x | 14.7 | 2026-11-29T01:08:15.228323+00:00 | Not calibrated | WEAK 26/100 | EXTREME 88/100 | Do nothing | WATCH |
+| 1 | NIGHT/USD | 0.05361 | 70.109 | 64.451 | +1.80% | +0.39% | 1.37x | 3.7 | 2026-11-29T01:18:14.613432+00:00 | Not calibrated | STRONG 80/100 | HIGH 55/100 | Watch | WATCH |
+| 2 | ZEC/USD | 722.72 | 66.836 | 56.182 | +0.49% | +0.39% | 1.87x | 4.4 | 2026-11-29T01:18:14.613432+00:00 | Not calibrated | STRONG 78/100 | HIGH 55/100 | Watch | WATCH |
+| 3 | PEPE/USD | 3.408e-06 | 64.690 | 45.403 | +0.95% | +0.86% | 30.27x | 5.9 | 2026-11-29T01:18:14.613432+00:00 | Not calibrated | STRONG 87/100 | HIGH 55/100 | Watch | WATCH |
+| 4 | LTC/USD | 43.97 | 50.693 | 50.875 | +0.46% | +0.25% | 0.86x | 2.3 | 2026-11-29T01:18:14.613432+00:00 | Not calibrated | MODERATE 55/100 | HIGH 62/100 | Watch | WATCH |
+| 5 | SKY/USD | 0.04713 | 47.200 | 32.333 | +0.38% | +0.60% | 2.19x | 8.5 | 2026-11-29T01:18:14.613432+00:00 | Not calibrated | STRONG 79/100 | HIGH 60/100 | Watch | WATCH |
+| 6 | ONDO/USD | 0.29129 | 45.316 | 44.236 | +1.76% | +1.68% | 0.27x | 6.9 | 2026-11-29T01:18:14.613432+00:00 | Not calibrated | MODERATE 53/100 | VERY_HIGH 75/100 | Watch | WATCH |
+| 7 | TON/USD | 0.96 | 38.944 | 30.358 | +0.52% | +0.10% | 1.81x | 10.4 | 2026-11-29T01:18:14.613432+00:00 | Not calibrated | MODERATE 49/100 | HIGH 66/100 | Watch | WATCH |
+| 8 | SYRUP/USD | 0.06581 | 32.194 | 16.128 | +0.58% | +0.21% | 7.28x | 38.1 | 2026-11-29T01:18:14.613432+00:00 | Not calibrated | MODERATE 56/100 | VERY_HIGH 79/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | NIGHT/USD | 64.226 | 0.05354 | +0.62% | 1.69x |
-| 2 | LTC/USD | 47.940 | 43.88 | +0.41% | 1.36x |
-| 3 | ONDO/USD | 43.246 | 0.29149 | +1.43% | 0.15x |
-| 4 | WIF/USD | 34.636 | 0.1366 | +0.22% | 0.96x |
-| 5 | SYRUP/USD | 27.615 | 0.06575 | -0.03% | 5.04x |
-| 6 | GALA/USD | 26.049 | 0.001374 | +0.15% | 0.59x |
+| 1 | NIGHT/USD | 64.451 | 0.05361 | +0.39% | 1.37x |
+| 2 | ZEC/USD | 56.182 | 722.72 | +0.39% | 1.87x |
+| 3 | LTC/USD | 50.875 | 43.97 | +0.25% | 0.86x |
+| 4 | PEPE/USD | 45.403 | 3.408e-06 | +0.86% | 30.27x |
+| 5 | ONDO/USD | 44.236 | 0.29129 | +1.68% | 0.27x |
+| 6 | SKY/USD | 32.333 | 0.04713 | +0.60% | 2.19x |
+| 7 | TON/USD | 30.358 | 0.96 | +0.10% | 1.81x |
+| 8 | SYRUP/USD | 16.128 | 0.06581 | +0.21% | 7.28x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -48,8 +52,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2231; predictions: 19604; observations: 1351116.
-- Matured sampled outcomes across 1/6/24/48h: 48489; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 2232; predictions: 19612; observations: 1351724.
+- Matured sampled outcomes across 1/6/24/48h: 48514; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 159 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -65,28 +69,32 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 46209447019 · **Generation:** 2231 · **Legacy run:** 46209447019
-**Main quote time:** 2026-11-29T01:08:20.033864+00:00 · **Legacy report time:** 2026-11-29T01:09:15.842709+00:00
+**Writer:** 46210243126 · **Generation:** 2232 · **Legacy run:** 46210243126
+**Main quote time:** 2026-11-29T01:18:20.131073+00:00 · **Legacy report time:** 2026-11-29T01:19:16.725157+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | NIGHT/USD ⭐ | 0.05354 | 74.19 | +0.62% | 1.69x | STRONG 92/100 | HIGH 55/100 | Consider small entry |
-| 2 | LTC/USD ⭐ | 43.88 | 53.57 | +0.41% | 1.36x | STRONG 82/100 | HIGH 55/100 | Watch |
-| 3 | SYRUP/USD | 0.06575 | 42.46 | -0.03% | 5.04x | MODERATE 46/100 | VERY_HIGH 79/100 | Watch |
-| 4 | ONDO/USD | 0.29149 | 41.84 | +1.43% | 0.15x | MODERATE 51/100 | VERY_HIGH 75/100 | Watch |
-| 5 | WIF/USD | 0.1366 | 35.31 | +0.22% | 0.96x | MODERATE 48/100 | VERY_HIGH 74/100 | Watch |
-| 6 | GALA/USD | 0.001374 | 22.72 | +0.15% | 0.59x | WEAK 26/100 | EXTREME 88/100 | Do nothing |
+| 1 | NIGHT/USD ⭐ | 0.05361 | 70.11 | +0.39% | 1.37x | STRONG 90/100 | HIGH 55/100 | Watch |
+| 2 | ZEC/USD ⭐ | 722.72 | 66.84 | +0.39% | 1.87x | STRONG 88/100 | HIGH 55/100 | Consider small entry |
+| 3 | PEPE/USD ⭐ | 3.408e-06 | 64.69 | +0.86% | 30.27x | STRONG 97/100 | HIGH 55/100 | Consider small entry |
+| 4 | LTC/USD | 43.97 | 50.69 | +0.25% | 0.86x | MODERATE 55/100 | HIGH 62/100 | Watch |
+| 5 | SKY/USD ⭐ | 0.04713 | 47.20 | +0.60% | 2.19x | STRONG 89/100 | HIGH 60/100 | Consider small entry |
+| 6 | ONDO/USD | 0.29129 | 45.32 | +1.68% | 0.27x | MODERATE 53/100 | VERY_HIGH 75/100 | Watch |
+| 7 | TON/USD | 0.96 | 38.94 | +0.10% | 1.81x | MODERATE 49/100 | HIGH 66/100 | Watch |
+| 8 | SYRUP/USD ⭐ | 0.06581 | 32.19 | +0.21% | 7.28x | MODERATE 66/100 | VERY_HIGH 79/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | NIGHT/USD ⭐ | 0.0535 | 71.11 | +0.62% | 1.69x | 17080 | STRONG 91/100 | HIGH 55/100 | Consider small entry |
-| 2 | LTC/USD ⭐ | 43.91 | 50.03 | +0.41% | 1.36x | 11062 | STRONG 80/100 | HIGH 55/100 | Watch |
-| 3 | PEPE/USD | 3.387e-06 | 35.98 | +0.18% | 1.74x | 4972 | MODERATE 53/100 | HIGH 55/100 | Watch |
-| 4 | SKY/USD | 0.04706 | 30.64 | +0.81% | 1.26x | 5841 | MODERATE 50/100 | HIGH 60/100 | Watch |
+| 1 | NIGHT/USD ⭐ | 0.05363 | 60.98 | +0.39% | 1.37x | 17163 | STRONG 80/100 | HIGH 61/100 | Watch |
+| 2 | PEPE/USD ⭐ | 3.406e-06 | 59.38 | +0.86% | 30.27x | 5109 | STRONG 95/100 | HIGH 55/100 | Consider small entry |
+| 3 | ZEC/USD ⭐ | 722.98 | 59.03 | +0.39% | 1.87x | 15346 | STRONG 85/100 | HIGH 55/100 | Consider small entry |
+| 4 | SKY/USD ⭐ | 0.04713 | 35.48 | +0.60% | 2.19x | 5802 | STRONG 78/100 | HIGH 66/100 | Consider small entry |
+| 5 | SYRUP/USD ⭐ | 0.06581 | 31.15 | +0.21% | 7.28x | 1786 | STRONG 76/100 | VERY_HIGH 73/100 | Watch |
+| 6 | PEARL/USD | 1.7534 | 28.13 | +0.40% | 1.38x | 2637 | MODERATE 54/100 | HIGH 66/100 | Watch |
 
-**Same-run overlap:** NIGHT/USD, LTC/USD
+**Same-run overlap:** NIGHT/USD, ZEC/USD, PEPE/USD, SKY/USD, SYRUP/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
