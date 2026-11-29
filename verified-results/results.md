@@ -2,37 +2,35 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-11-29T06:58:33.415069+00:00
+**UTC as-of:** 2026-11-29T07:08:33.952972+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46235584254
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46236317354
 **Source SHA:** 858c8bc8ec5d7641ddb39cacd8aca91719f855b1
-**Previous ledger commit:** bbd3ec4a246c3f90d6f6e2bb8a901706f826afe4 (atomic ledger/results publication)
-**Ledger generation:** 2267 (remote push/readback verified)
+**Previous ledger commit:** 19055e221165264c43da7b54109e2cf5f18497a7 (atomic ledger/results publication)
+**Ledger generation:** 2268 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 7s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 609; OHLC screened: 20.
+**Freshness:** Kraken public ticker client-observed, max quote age 5s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 609; OHLC screened: 16.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | NIGHT/USD | 0.05595 | 108.869 | 93.378 | +6.25% | +0.63% | 2.23x | 10.7 | 2026-11-29T06:58:26.385132+00:00 | Not calibrated | STRONG 100/100 | HIGH 61/100 | Consider small entry | WATCH |
-| 2 | SOL/USD | 70.7 | 69.970 | 56.478 | +0.31% | -0.30% | 2.50x | 1.4 | 2026-11-29T06:58:26.385132+00:00 | Not calibrated | MODERATE 65/100 | HIGH 61/100 | Watch | WATCH |
-| 3 | HYPE/USD | 62.98 | 50.957 | 57.108 | +0.41% | -0.21% | 0.49x | 1.6 | 2026-11-29T06:58:26.385132+00:00 | Not calibrated | WEAK 30/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 4 | TRX/USD | 0.300408 | 50.550 | 37.482 | +0.31% | -0.06% | 2.34x | 0.0 | 2026-11-29T06:58:26.385132+00:00 | Not calibrated | MODERATE 55/100 | HIGH 66/100 | Watch | WATCH |
-| 5 | LINK/USD | 9.23099 | 50.370 | 57.545 | +2.11% | -0.05% | 0.31x | 1.6 | 2026-11-29T06:58:26.385132+00:00 | Not calibrated | WEAK 30/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 6 | LIGHTER/USD | 2.632 | 40.558 | 49.703 | +3.09% | -0.53% | 0.35x | 7.6 | 2026-11-29T06:58:26.385132+00:00 | Not calibrated | WEAK 25/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
+| 1 | NIGHT/USD | 0.05573 | 96.256 | 91.321 | +5.83% | -0.18% | 1.58x | 9.0 | 2026-11-29T07:08:28.703833+00:00 | Not calibrated | MODERATE 68/100 | HIGH 61/100 | Watch | WATCH |
+| 2 | SOL/USD | 70.66 | 68.438 | 56.080 | +0.26% | -0.24% | 2.36x | 1.4 | 2026-11-29T07:08:28.703833+00:00 | Not calibrated | MODERATE 64/100 | HIGH 61/100 | Watch | WATCH |
+| 3 | LINK/USD | 9.21522 | 58.924 | 54.639 | +1.94% | +0.01% | 1.42x | 4.6 | 2026-11-29T07:08:28.703833+00:00 | Not calibrated | MODERATE 64/100 | HIGH 55/100 | Watch | WATCH |
+| 4 | TREAD/USD | 1.371 | 55.812 | 55.571 | +7.18% | +1.95% | 0.05x | 41.6 | 2026-11-29T07:08:28.703833+00:00 | Not calibrated | WEAK 43/100 | EXTREME 100/100 | Do nothing | WATCH |
+| 5 | TRX/USD | 0.300342 | 36.011 | 36.607 | +0.29% | -0.09% | 0.99x | 1.2 | 2026-11-29T07:08:28.703833+00:00 | Not calibrated | WEAK 23/100 | VERY_HIGH 73/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | NIGHT/USD | 93.378 | 0.05595 | +0.63% | 2.23x |
-| 2 | LINK/USD | 57.545 | 9.23099 | -0.05% | 0.31x |
-| 3 | HYPE/USD | 57.108 | 62.98 | -0.21% | 0.49x |
-| 4 | SOL/USD | 56.478 | 70.7 | -0.30% | 2.50x |
-| 5 | LIGHTER/USD | 49.703 | 2.632 | -0.53% | 0.35x |
-| 6 | TRX/USD | 37.482 | 0.300408 | -0.06% | 2.34x |
+| 1 | NIGHT/USD | 91.321 | 0.05573 | -0.18% | 1.58x |
+| 2 | SOL/USD | 56.080 | 70.66 | -0.24% | 2.36x |
+| 3 | TREAD/USD | 55.571 | 1.371 | +1.95% | 0.05x |
+| 4 | LINK/USD | 54.639 | 9.21522 | +0.01% | 1.42x |
+| 5 | TRX/USD | 36.607 | 0.300342 | -0.09% | 0.99x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -48,15 +46,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2267; predictions: 19893; observations: 1373017.
-- Matured sampled outcomes across 1/6/24/48h: 49725; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 2268; predictions: 19898; observations: 1373626.
+- Matured sampled outcomes across 1/6/24/48h: 49750; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 159 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 14; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 11; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -65,25 +63,24 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 46235584254 · **Generation:** 2267 · **Legacy run:** 46235584254
-**Main quote time:** 2026-11-29T06:58:33.415069+00:00 · **Legacy report time:** 2026-11-29T06:59:29.369802+00:00
+**Writer:** 46236317354 · **Generation:** 2268 · **Legacy run:** 46236317354
+**Main quote time:** 2026-11-29T07:08:33.952972+00:00 · **Legacy report time:** 2026-11-29T07:09:29.736222+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | NIGHT/USD ⭐ | 0.05595 | 108.87 | +0.63% | 2.23x | STRONG 100/100 | HIGH 61/100 | Consider small entry |
-| 2 | SOL/USD | 70.7 | 69.97 | -0.30% | 2.50x | MODERATE 65/100 | HIGH 61/100 | Watch |
-| 3 | HYPE/USD | 62.98 | 50.96 | -0.21% | 0.49x | WEAK 30/100 | VERY_HIGH 76/100 | Do nothing |
-| 4 | TRX/USD | 0.300408 | 50.55 | -0.06% | 2.34x | MODERATE 55/100 | HIGH 66/100 | Watch |
-| 5 | LINK/USD | 9.23099 | 50.37 | -0.05% | 0.31x | WEAK 30/100 | VERY_HIGH 76/100 | Do nothing |
-| 6 | LIGHTER/USD | 2.632 | 40.56 | -0.53% | 0.35x | WEAK 25/100 | VERY_HIGH 81/100 | Do nothing |
+| 1 | NIGHT/USD | 0.05573 | 96.26 | -0.18% | 1.58x | MODERATE 68/100 | HIGH 61/100 | Watch |
+| 2 | SOL/USD | 70.66 | 68.44 | -0.24% | 2.36x | MODERATE 64/100 | HIGH 61/100 | Watch |
+| 3 | LINK/USD | 9.21522 | 58.92 | +0.01% | 1.42x | MODERATE 64/100 | HIGH 55/100 | Watch |
+| 4 | TREAD/USD | 1.371 | 55.81 | +1.95% | 0.05x | WEAK 43/100 | EXTREME 100/100 | Do nothing |
+| 5 | TRX/USD | 0.300342 | 36.01 | -0.09% | 0.99x | WEAK 23/100 | VERY_HIGH 73/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | NIGHT/USD ⭐ | 0.05617 | 91.83 | +0.63% | 2.23x | 22823 | STRONG 100/100 | HIGH 61/100 | Consider small entry |
+| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
 
-**Same-run overlap:** NIGHT/USD
+**Same-run overlap:** None
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
