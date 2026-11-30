@@ -2,39 +2,39 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-11-30T20:00:56.840419+00:00
+**UTC as-of:** 2026-11-30T20:11:16.034378+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46501218094
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46503051899
 **Source SHA:** 858c8bc8ec5d7641ddb39cacd8aca91719f855b1
-**Previous ledger commit:** f9a4e4bf9489d0ab1a51bf8f278ee4603ab210d3 (atomic ledger/results publication)
-**Ledger generation:** 2487 (remote push/readback verified)
+**Previous ledger commit:** fa03fda0a169128409240eb40ac1bae6ea695856 (atomic ledger/results publication)
+**Ledger generation:** 2488 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 8s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Freshness:** Kraken public ticker client-observed, max quote age 7s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 629; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 611; valid market observations: 610; OHLC screened: 24.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | ZEC/USD | 764.92 | 81.903 | 65.649 | +1.93% | +0.25% | 4.62x | 5.8 | 2026-11-30T20:00:48.958435+00:00 | Not calibrated | STRONG 96/100 | HIGH 55/100 | Consider small entry | WATCH |
-| 2 | 2Z/USD | 0.01672 | 76.778 | 61.778 | +6.63% | +0.00% | 4.92x | 29.9 | 2026-11-30T20:00:48.958435+00:00 | Not calibrated | STRONG 73/100 | VERY_HIGH 72/100 | Watch | WATCH |
-| 3 | BASED/USD | 0.04246 | 67.500 | 67.653 | +7.79% | -0.38% | 1.17x | 16.5 | 2026-11-30T20:00:48.958435+00:00 | Not calibrated | WEAK 39/100 | EXTREME 86/100 | Do nothing | WATCH |
-| 4 | TRUMP/USD | 0.741 | 56.653 | 64.096 | +4.51% | -0.01% | 0.26x | 6.7 | 2026-11-30T20:00:48.958435+00:00 | Not calibrated | WEAK 33/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
-| 5 | AAVE/USD | 92.29 | 51.167 | 37.519 | +0.74% | -0.27% | 9.81x | 7.6 | 2026-11-30T20:00:48.958435+00:00 | Not calibrated | MODERATE 56/100 | HIGH 66/100 | Watch | WATCH |
-| 6 | DOT/USD | 0.6339 | 40.062 | 35.866 | +0.51% | -0.33% | 1.58x | 1.6 | 2026-11-30T20:00:48.958435+00:00 | Not calibrated | WEAK 40/100 | HIGH 66/100 | Watch | WATCH |
-| 7 | SHIB/USD | 3.608e-06 | 32.436 | 33.282 | +0.53% | -0.17% | 1.00x | 5.5 | 2026-11-30T20:00:48.958435+00:00 | Not calibrated | WEAK 21/100 | VERY_HIGH 73/100 | Do nothing | WATCH |
+| 1 | 2Z/USD | 0.01664 | 73.737 | 65.554 | +6.12% | -1.36% | 3.15x | 18.1 | 2026-11-30T20:11:09.480832+00:00 | Not calibrated | MODERATE 62/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 2 | BASED/USD | 0.04211 | 69.352 | 67.603 | +6.91% | -0.85% | 1.60x | 16.6 | 2026-11-30T20:11:09.480832+00:00 | Not calibrated | MODERATE 50/100 | VERY_HIGH 79/100 | Watch | WATCH |
+| 3 | ZEC/USD | 761.3 | 68.257 | 62.326 | +1.45% | -0.72% | 1.95x | 5.6 | 2026-11-30T20:11:09.480832+00:00 | Not calibrated | MODERATE 54/100 | HIGH 61/100 | Watch | WATCH |
+| 4 | TRUMP/USD | 0.7445 | 65.460 | 65.509 | +5.01% | +1.03% | 0.48x | 10.8 | 2026-11-30T20:11:09.480832+00:00 | Not calibrated | MODERATE 58/100 | VERY_HIGH 81/100 | Watch | WATCH |
+| 5 | AAVE/USD | 92.35 | 54.538 | 38.021 | +0.81% | +0.30% | 5.23x | 7.6 | 2026-11-30T20:11:09.480832+00:00 | Not calibrated | STRONG 82/100 | HIGH 60/100 | Watch | WATCH |
+| 6 | ME/USD | 0.03284 | 28.015 | 32.900 | +1.99% | -0.09% | 0.56x | 24.4 | 2026-11-30T20:11:09.480832+00:00 | Not calibrated | WEAK 9/100 | EXTREME 100/100 | Do nothing | WATCH |
+| 7 | SHIB/USD | 3.603e-06 | 26.840 | 33.678 | +0.39% | -0.25% | 0.44x | 2.8 | 2026-11-30T20:11:09.480832+00:00 | Not calibrated | WEAK 18/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | BASED/USD | 67.653 | 0.04246 | -0.38% | 1.17x |
-| 2 | ZEC/USD | 65.649 | 764.92 | +0.25% | 4.62x |
-| 3 | TRUMP/USD | 64.096 | 0.741 | -0.01% | 0.26x |
-| 4 | 2Z/USD | 61.778 | 0.01672 | +0.00% | 4.92x |
-| 5 | AAVE/USD | 37.519 | 92.29 | -0.27% | 9.81x |
-| 6 | DOT/USD | 35.866 | 0.6339 | -0.33% | 1.58x |
-| 7 | SHIB/USD | 33.282 | 3.608e-06 | -0.17% | 1.00x |
+| 1 | BASED/USD | 67.603 | 0.04211 | -0.85% | 1.60x |
+| 2 | 2Z/USD | 65.554 | 0.01664 | -1.36% | 3.15x |
+| 3 | TRUMP/USD | 65.509 | 0.7445 | +1.03% | 0.48x |
+| 4 | ZEC/USD | 62.326 | 761.3 | -0.72% | 1.95x |
+| 5 | AAVE/USD | 38.021 | 92.35 | +0.30% | 5.23x |
+| 6 | SHIB/USD | 33.678 | 3.603e-06 | -0.25% | 0.44x |
+| 7 | ME/USD | 32.900 | 0.03284 | -0.09% | 0.56x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -50,8 +50,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2487; predictions: 22173; observations: 1507018.
-- Matured sampled outcomes across 1/6/24/48h: 57703; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 2488; predictions: 22180; observations: 1507628.
+- Matured sampled outcomes across 1/6/24/48h: 57748; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 194 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -67,26 +67,26 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 46501218094 · **Generation:** 2487 · **Legacy run:** 46501218094
-**Main quote time:** 2026-11-30T20:00:56.840419+00:00 · **Legacy report time:** 2026-11-30T20:01:43.479113+00:00
+**Writer:** 46503051899 · **Generation:** 2488 · **Legacy run:** 46503051899
+**Main quote time:** 2026-11-30T20:11:16.034378+00:00 · **Legacy report time:** 2026-11-30T20:12:03.502058+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | ZEC/USD ⭐ | 764.92 | 81.90 | +0.25% | 4.62x | STRONG 100/100 | HIGH 55/100 | Consider small entry |
-| 2 | 2Z/USD | 0.01672 | 76.78 | +0.00% | 4.92x | STRONG 73/100 | VERY_HIGH 72/100 | Watch |
-| 3 | BASED/USD | 0.04246 | 67.50 | -0.38% | 1.17x | WEAK 39/100 | EXTREME 86/100 | Do nothing |
-| 4 | TRUMP/USD | 0.741 | 56.65 | -0.01% | 0.26x | WEAK 33/100 | VERY_HIGH 81/100 | Do nothing |
-| 5 | AAVE/USD | 92.29 | 51.17 | -0.27% | 9.81x | MODERATE 56/100 | HIGH 66/100 | Watch |
-| 6 | DOT/USD | 0.6339 | 40.06 | -0.33% | 1.58x | WEAK 40/100 | HIGH 66/100 | Watch |
-| 7 | SHIB/USD | 3.608e-06 | 32.44 | -0.17% | 1.00x | WEAK 21/100 | VERY_HIGH 73/100 | Do nothing |
+| 1 | 2Z/USD | 0.01664 | 73.74 | -1.36% | 3.15x | MODERATE 62/100 | VERY_HIGH 76/100 | Do nothing |
+| 2 | BASED/USD | 0.04211 | 69.35 | -0.85% | 1.60x | MODERATE 50/100 | VERY_HIGH 79/100 | Watch |
+| 3 | ZEC/USD | 761.3 | 68.26 | -0.72% | 1.95x | MODERATE 54/100 | HIGH 61/100 | Watch |
+| 4 | TRUMP/USD | 0.7445 | 65.46 | +1.03% | 0.48x | MODERATE 58/100 | VERY_HIGH 81/100 | Watch |
+| 5 | AAVE/USD | 92.35 | 54.54 | +0.30% | 5.23x | STRONG 82/100 | HIGH 60/100 | Watch |
+| 6 | ME/USD | 0.03284 | 28.01 | -0.09% | 0.56x | WEAK 9/100 | EXTREME 100/100 | Do nothing |
+| 7 | SHIB/USD | 3.603e-06 | 26.84 | -0.25% | 0.44x | WEAK 18/100 | VERY_HIGH 81/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | ZEC/USD ⭐ | 766.2 | 74.76 | +0.25% | 4.62x | 24201 | STRONG 100/100 | HIGH 55/100 | Consider small entry |
+| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
 
-**Same-run overlap:** ZEC/USD
+**Same-run overlap:** None
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
