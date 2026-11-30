@@ -2,47 +2,47 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-11-30T01:49:17.888553+00:00
+**UTC as-of:** 2026-11-30T01:59:23.576163+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46336668736
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46337633644
 **Source SHA:** 858c8bc8ec5d7641ddb39cacd8aca91719f855b1
-**Previous ledger commit:** db8e9e1a606881370a570674fab75d97329cbc98 (atomic ledger/results publication)
-**Ledger generation:** 2381 (remote push/readback verified)
+**Previous ledger commit:** e332be03398209d1e9fca7aeb4e0937ee9ea67e1 (atomic ledger/results publication)
+**Ledger generation:** 2382 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 9s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Freshness:** Kraken public ticker client-observed, max quote age 7s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 609; OHLC screened: 24.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | SENT/USD | 0.024872 | 56.665 | 57.283 | +4.26% | +0.49% | 0.69x | 7.2 | 2026-11-30T01:49:09.329388+00:00 | Not calibrated | MODERATE 58/100 | VERY_HIGH 82/100 | Watch | WATCH |
-| 2 | ZEC/USD | 765.11 | 56.267 | 66.612 | +1.96% | -0.71% | 0.32x | 4.2 | 2026-11-30T01:49:09.329388+00:00 | Not calibrated | WEAK 33/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 3 | PEPE/USD | 3.52e-06 | 45.327 | 53.981 | +1.41% | -0.31% | 0.29x | 5.7 | 2026-11-30T01:49:09.329388+00:00 | Not calibrated | WEAK 28/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 4 | XTZ/USD | 0.22801 | 39.436 | 42.281 | +2.99% | +0.73% | 0.35x | 19.3 | 2026-11-30T01:49:09.329388+00:00 | Not calibrated | MODERATE 45/100 | EXTREME 88/100 | Do nothing | WATCH |
-| 5 | PONS/USD | 0.1216 | 38.191 | 31.148 | +1.67% | +0.25% | 1.58x | 24.7 | 2026-11-30T01:49:09.329388+00:00 | Not calibrated | MODERATE 54/100 | VERY_HIGH 72/100 | Watch | WATCH |
-| 6 | QNT/USD | 136.82 | 38.146 | 37.194 | +0.57% | -0.32% | 1.26x | 8.8 | 2026-11-30T01:49:09.329388+00:00 | Not calibrated | WEAK 29/100 | HIGH 61/100 | Do nothing | WATCH |
-| 7 | USELESS/USD | 0.07337 | 31.334 | 34.109 | +1.54% | -1.11% | 1.28x | 20.4 | 2026-11-30T01:49:09.329388+00:00 | Not calibrated | WEAK 16/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
-| 8 | 2Z/USD | 0.01576 | 30.147 | 31.589 | +0.51% | -0.57% | 1.14x | 6.3 | 2026-11-30T01:49:09.329388+00:00 | Not calibrated | WEAK 25/100 | VERY_HIGH 80/100 | Do nothing | WATCH |
-| 9 | CRV/USD | 0.17017 | 24.610 | 33.328 | +0.26% | -0.38% | 0.32x | 10.0 | 2026-11-30T01:49:09.329388+00:00 | Not calibrated | WEAK 17/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
-| 10 | SPACE/USD | 0.005426 | 21.907 | 27.717 | +0.26% | -0.11% | 0.47x | 11.0 | 2026-11-30T01:49:09.329388+00:00 | Not calibrated | WEAK 11/100 | EXTREME 94/100 | Do nothing | WATCH |
-| 11 | FUN/USD | 0.01137 | 18.858 | 33.136 | +0.71% | -1.14% | 0.14x | 8.8 | 2026-11-30T01:49:09.329388+00:00 | Not calibrated | WEAK 14/100 | EXTREME 85/100 | Do nothing | WATCH |
+| 1 | ZEC/USD | 764.57 | 68.503 | 64.209 | +1.89% | +2.20% | 0.33x | 8.0 | 2026-11-30T01:59:17.023226+00:00 | Not calibrated | MODERATE 64/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 2 | XMR/USD | 411.75 | 66.985 | 57.261 | +0.98% | +0.71% | 1.62x | 9.2 | 2026-11-30T01:59:17.023226+00:00 | Not calibrated | STRONG 78/100 | HIGH 55/100 | Watch | WATCH |
+| 3 | SENT/USD | 0.024577 | 53.106 | 49.385 | +3.02% | +0.38% | 1.18x | 5.7 | 2026-11-30T01:59:17.023226+00:00 | Not calibrated | MODERATE 62/100 | VERY_HIGH 74/100 | Watch | WATCH |
+| 4 | PEPE/USD | 3.5e-06 | 47.648 | 51.263 | +0.84% | +1.00% | 0.14x | 2.9 | 2026-11-30T01:59:17.023226+00:00 | Not calibrated | MODERATE 54/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 5 | XTZ/USD | 0.2268 | 39.385 | 43.513 | +2.45% | +0.47% | 0.35x | 9.3 | 2026-11-30T01:59:17.023226+00:00 | Not calibrated | MODERATE 50/100 | VERY_HIGH 82/100 | Watch | WATCH |
+| 6 | QNT/USD | 136.41 | 39.309 | 35.452 | +0.27% | +0.59% | 1.09x | 8.1 | 2026-11-30T01:59:17.023226+00:00 | Not calibrated | MODERATE 55/100 | HIGH 62/100 | Watch | WATCH |
+| 7 | USELESS/USD | 0.07302 | 34.520 | 32.794 | +1.05% | +1.22% | 0.56x | 16.4 | 2026-11-30T01:59:17.023226+00:00 | Not calibrated | WEAK 42/100 | VERY_HIGH 81/100 | Watch | WATCH |
+| 8 | FUN/USD | 0.01136 | 28.171 | 32.524 | +0.62% | +0.71% | 0.21x | 8.8 | 2026-11-30T01:59:17.023226+00:00 | Not calibrated | WEAK 44/100 | VERY_HIGH 75/100 | Watch | WATCH |
+| 9 | ZEREBRO/USD | 0.02075 | 24.776 | 23.692 | +0.73% | +0.34% | 0.94x | 24.2 | 2026-11-30T01:59:17.023226+00:00 | Not calibrated | WEAK 32/100 | EXTREME 86/100 | Do nothing | WATCH |
+| 10 | BAT/USD | 0.07376 | 23.333 | 19.606 | +0.31% | +0.79% | 0.98x | 27.2 | 2026-11-30T01:59:17.023226+00:00 | Not calibrated | WEAK 32/100 | EXTREME 86/100 | Do nothing | WATCH |
+| 11 | SPACE/USD | 0.005433 | 17.292 | 28.622 | +0.39% | -1.04% | 0.39x | 11.0 | 2026-11-30T01:59:17.023226+00:00 | Not calibrated | WEAK 9/100 | EXTREME 98/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | ZEC/USD | 66.612 | 765.11 | -0.71% | 0.32x |
-| 2 | SENT/USD | 57.283 | 0.024872 | +0.49% | 0.69x |
-| 3 | PEPE/USD | 53.981 | 3.52e-06 | -0.31% | 0.29x |
-| 4 | XTZ/USD | 42.281 | 0.22801 | +0.73% | 0.35x |
-| 5 | QNT/USD | 37.194 | 136.82 | -0.32% | 1.26x |
-| 6 | USELESS/USD | 34.109 | 0.07337 | -1.11% | 1.28x |
-| 7 | CRV/USD | 33.328 | 0.17017 | -0.38% | 0.32x |
-| 8 | FUN/USD | 33.136 | 0.01137 | -1.14% | 0.14x |
-| 9 | 2Z/USD | 31.589 | 0.01576 | -0.57% | 1.14x |
-| 10 | PONS/USD | 31.148 | 0.1216 | +0.25% | 1.58x |
-| 11 | SPACE/USD | 27.717 | 0.005426 | -0.11% | 0.47x |
+| 1 | ZEC/USD | 64.209 | 764.57 | +2.20% | 0.33x |
+| 2 | XMR/USD | 57.261 | 411.75 | +0.71% | 1.62x |
+| 3 | PEPE/USD | 51.263 | 3.5e-06 | +1.00% | 0.14x |
+| 4 | SENT/USD | 49.385 | 0.024577 | +0.38% | 1.18x |
+| 5 | XTZ/USD | 43.513 | 0.2268 | +0.47% | 0.35x |
+| 6 | QNT/USD | 35.452 | 136.41 | +0.59% | 1.09x |
+| 7 | USELESS/USD | 32.794 | 0.07302 | +1.22% | 0.56x |
+| 8 | FUN/USD | 32.524 | 0.01136 | +0.71% | 0.21x |
+| 9 | SPACE/USD | 28.622 | 0.005433 | -1.04% | 0.39x |
+| 10 | ZEREBRO/USD | 23.692 | 0.02075 | +0.34% | 0.94x |
+| 11 | BAT/USD | 19.606 | 0.07376 | +0.79% | 0.98x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -58,8 +58,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2381; predictions: 20926; observations: 1442443.
-- Matured sampled outcomes across 1/6/24/48h: 53616; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 2382; predictions: 20937; observations: 1443052.
+- Matured sampled outcomes across 1/6/24/48h: 53649; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 177 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -75,32 +75,31 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 46336668736 · **Generation:** 2381 · **Legacy run:** 46336668736
-**Main quote time:** 2026-11-30T01:49:17.888553+00:00 · **Legacy report time:** 2026-11-30T01:50:10.970370+00:00
+**Writer:** 46337633644 · **Generation:** 2382 · **Legacy run:** 46337633644
+**Main quote time:** 2026-11-30T01:59:23.576163+00:00 · **Legacy report time:** 2026-11-30T02:00:26.030677+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | SENT/USD ⭐ | 0.024872 | 56.67 | +0.49% | 0.69x | MODERATE 68/100 | VERY_HIGH 82/100 | Watch |
-| 2 | ZEC/USD | 765.11 | 56.27 | -0.71% | 0.32x | WEAK 33/100 | VERY_HIGH 76/100 | Do nothing |
-| 3 | PEPE/USD | 3.52e-06 | 45.33 | -0.31% | 0.29x | WEAK 28/100 | VERY_HIGH 76/100 | Do nothing |
-| 4 | XTZ/USD | 0.22801 | 39.44 | +0.73% | 0.35x | MODERATE 45/100 | EXTREME 88/100 | Do nothing |
-| 5 | PONS/USD ⭐ | 0.1216 | 38.19 | +0.25% | 1.58x | MODERATE 64/100 | VERY_HIGH 72/100 | Watch |
-| 6 | QNT/USD | 136.82 | 38.15 | -0.32% | 1.26x | WEAK 29/100 | HIGH 61/100 | Do nothing |
-| 7 | USELESS/USD | 0.07337 | 31.33 | -1.11% | 1.28x | WEAK 16/100 | VERY_HIGH 82/100 | Do nothing |
-| 8 | 2Z/USD | 0.01576 | 30.15 | -0.57% | 1.14x | WEAK 25/100 | VERY_HIGH 80/100 | Do nothing |
-| 9 | CRV/USD | 0.17017 | 24.61 | -0.38% | 0.32x | WEAK 17/100 | VERY_HIGH 81/100 | Do nothing |
-| 10 | SPACE/USD | 0.005426 | 21.91 | -0.11% | 0.47x | WEAK 11/100 | EXTREME 94/100 | Do nothing |
-| 11 | FUN/USD | 0.01137 | 18.86 | -1.14% | 0.14x | WEAK 14/100 | EXTREME 85/100 | Do nothing |
+| 1 | ZEC/USD | 764.57 | 68.50 | +2.20% | 0.33x | MODERATE 64/100 | VERY_HIGH 70/100 | Watch |
+| 2 | XMR/USD ⭐ | 411.75 | 66.99 | +0.71% | 1.62x | STRONG 88/100 | HIGH 55/100 | Consider small entry |
+| 3 | SENT/USD | 0.024577 | 53.11 | +0.38% | 1.18x | MODERATE 62/100 | VERY_HIGH 74/100 | Watch |
+| 4 | PEPE/USD | 3.5e-06 | 47.65 | +1.00% | 0.14x | MODERATE 54/100 | VERY_HIGH 70/100 | Watch |
+| 5 | XTZ/USD | 0.2268 | 39.38 | +0.47% | 0.35x | MODERATE 50/100 | VERY_HIGH 82/100 | Watch |
+| 6 | QNT/USD | 136.41 | 39.31 | +0.59% | 1.09x | MODERATE 55/100 | HIGH 62/100 | Watch |
+| 7 | USELESS/USD ⭐ | 0.07302 | 34.52 | +1.22% | 0.56x | MODERATE 52/100 | VERY_HIGH 81/100 | Watch |
+| 8 | FUN/USD | 0.01136 | 28.17 | +0.71% | 0.21x | WEAK 44/100 | VERY_HIGH 75/100 | Watch |
+| 9 | ZEREBRO/USD | 0.02075 | 24.78 | +0.34% | 0.94x | WEAK 32/100 | EXTREME 86/100 | Do nothing |
+| 10 | BAT/USD | 0.07376 | 23.33 | +0.79% | 0.98x | WEAK 32/100 | EXTREME 86/100 | Do nothing |
+| 11 | SPACE/USD | 0.005433 | 17.29 | -1.04% | 0.39x | WEAK 9/100 | EXTREME 98/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | SENT/USD ⭐ | 0.024852 | 78.30 | +0.51% | 1.20x | 5124 | STRONG 84/100 | VERY_HIGH 74/100 | Watch |
-| 2 | ETH/USD | 1656.9 | 53.84 | +0.44% | 1.25x | 40471 | MODERATE 62/100 | HIGH 62/100 | Watch |
-| 3 | PONS/USD ⭐ | 0.1219 | 50.35 | +0.50% | 1.68x | 3448 | STRONG 75/100 | HIGH 66/100 | Consider small entry |
+| 1 | XMR/USD ⭐ | 411.09 | 65.19 | +0.61% | 1.50x | 11308 | STRONG 88/100 | HIGH 55/100 | Watch |
+| 2 | USELESS/USD ⭐ | 0.07309 | 33.78 | +0.29% | 1.28x | 1898 | MODERATE 57/100 | HIGH 66/100 | Watch |
 
-**Same-run overlap:** SENT/USD, PONS/USD
+**Same-run overlap:** XMR/USD, USELESS/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
