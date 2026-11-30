@@ -75,27 +75,12 @@ class MainOnlyPaperTriggerTests(unittest.TestCase):
         self.assertNotIn("  workflow_run:", learning)
         self.assertIn("  workflow_dispatch:", learning)
         self.assertIn("  contents: read", learning)
-        # The approved one-time public research backup publisher (if still
-        # present) and daily main retention job alone have contents: write.
-        # Both are main-only and neither can write the canonical ledger.
+        # Only the explicitly enabled main research-release job may write contents.
         read_only, retention = learning.split("\n  retain-main-learning-durable-checkpoint:", 1)
-        publisher_name = "\n  publish-approved-research-backup:\n"
-        if publisher_name in read_only:
-            self.assertEqual(read_only.count(publisher_name), 1)
-            before, rest = read_only.split(publisher_name, 1)
-            publisher, after = rest.split("\n  paper-ledger-learning:", 1)
-            self.assertIn("if: github.event_name == 'push' && github.ref == 'refs/heads/main'", publisher)
-            self.assertIn("branches: [main]", before.split("\npermissions:", 1)[0])
-            self.assertIn("'scripts/publish_approved_market_research.sh'", before.split("\n  workflow_dispatch:", 1)[0])
-            self.assertEqual(len(re.findall(r"(?m)^\s*contents:\s*write", publisher)), 1)
-            self.assertIn("persist-credentials: false", publisher)
-            self.assertIn("bash scripts/publish_approved_market_research.sh publish", publisher)
-            self.assertNotIn("paper-proof-ledger", publisher)
-            read_only = before + "\n  paper-ledger-learning:" + after
         self.assertNotRegex(read_only, r"(?m)^\s*contents:\s*write")
         self.assertNotIn("gh release upload", read_only)
         self.assertEqual(len(re.findall(r"(?m)^\s*contents:\s*write", retention)), 1)
-        self.assertIn("if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && vars.MARKET_WIDE_CHECKPOINT_RELEASE_TAG != ''", retention)
+        self.assertIn("if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && vars.MARKET_WIDE_LEARNING_ENABLED != 'false'))", retention)
         self.assertIn("needs: market-wide-shadow-learning", retention)
         self.assertIn("persist-credentials: false", retention)
         self.assertNotIn("paper-proof-ledger", retention)
@@ -132,6 +117,24 @@ class MainOnlyPaperTriggerTests(unittest.TestCase):
         self.assertIn("Main checkpoint already exists; bootstrap cannot replace it", learning)
         self.assertNotIn("prior_run=44253116626", learning)
         self.assertNotIn("trade_run=44252876362", learning)
+        self.assertIn("'docs/market-wide-bootstrap-20261119.json'", learning)
+        self.assertIn('python -m paper_pov.approved_market_bootstrap verify', learning)
+        self.assertIn('Bootstrap marker already existed; never reset main', learning)
+        self.assertIn("github.event_name == 'push' || inputs.market_learning_bootstrap || false", learning)
+        self.assertIn("github.event_name == 'push' && '44529882265' || inputs.market_learning_bootstrap_run_id", learning)
+        self.assertNotIn("publish-approved-research-backup:", learning)
+
+    def test_approved_push_bootstraps_historical_cursor_and_durable_release(self):
+        learning = (PIPELINE.parent / "paper-ledger-learning.yml").read_text()
+        history = learning.split("\n  historical-trade-recovery-pilot:", 1)[1].split("\n  stage-learning-durable-backup:", 1)[0]
+        self.assertIn("(github.event_name == 'push' && github.ref == 'refs/heads/main')", history.split("\n    runs-on:", 1)[0])
+        self.assertIn("Bootstrap marker already existed; never reset main", history)
+        self.assertIn("python -m paper_pov.approved_market_bootstrap verify", history)
+        self.assertLess(history.index("Verify one-time approved historical bootstrap"), history.index("Recover bounded historical windows"))
+        self.assertIn('"completed:success:$BOOTSTRAP_RUN:$BOOTSTRAP_SHA"', history)
+        retention = learning.split("\n  retain-main-learning-durable-checkpoint:", 1)[1]
+        self.assertIn("CHECKPOINT_RELEASE: ${{ vars.MARKET_WIDE_CHECKPOINT_RELEASE_TAG || 'market-wide-research-v1' }}", retention)
+
 
     def test_legacy_workflow_publishes_same_run_challenger_and_shadow(self):
         text = (PIPELINE.parent / "paper-legacy-shadow.yml").read_text()
