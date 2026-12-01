@@ -2,39 +2,39 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-01T01:52:54.421435+00:00
+**UTC as-of:** 2026-12-01T02:01:31.492748+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46556378933
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46557639436
 **Source SHA:** 858c8bc8ec5d7641ddb39cacd8aca91719f855b1
-**Previous ledger commit:** d4bf7225003d056085e48619348d2b3525c6ab8c (atomic ledger/results publication)
-**Ledger generation:** 2522 (remote push/readback verified)
+**Previous ledger commit:** b4b3be8c4de4fd5e358a13a8c31b8768af823205 (atomic ledger/results publication)
+**Ledger generation:** 2523 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 7s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 629; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 611; valid market observations: 610; OHLC screened: 19.
+**Freshness:** Kraken public ticker client-observed, max quote age 6s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 629; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 611; valid market observations: 610; OHLC screened: 21.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | XTEN/USD | 0.1409 | 71.793 | 83.085 | +6.02% | -0.91% | 0.33x | 21.3 | 2026-12-01T01:52:47.661498+00:00 | Not calibrated | WEAK 31/100 | EXTREME 88/100 | Do nothing | WATCH |
-| 2 | ICNT/USD | 0.3283 | 70.214 | 58.738 | +11.93% | +0.58% | 1.86x | 39.7 | 2026-12-01T01:52:47.661498+00:00 | Not calibrated | MODERATE 65/100 | VERY_HIGH 72/100 | Watch | WATCH |
-| 3 | SYRUP/USD | 0.07189 | 60.772 | 43.883 | +2.64% | +0.38% | 13.84x | 12.5 | 2026-12-01T01:52:47.661498+00:00 | Not calibrated | STRONG 80/100 | VERY_HIGH 73/100 | Watch | WATCH |
-| 4 | ADA/USD | 0.147709 | 53.761 | 48.467 | +0.36% | +0.49% | 1.29x | 2.9 | 2026-12-01T01:52:47.661498+00:00 | Not calibrated | MODERATE 62/100 | HIGH 55/100 | Watch | WATCH |
-| 5 | NIGHT/USD | 0.05206 | 53.022 | 50.324 | +0.39% | +0.54% | 1.00x | 1.9 | 2026-12-01T01:52:47.661498+00:00 | Not calibrated | MODERATE 57/100 | HIGH 62/100 | Watch | WATCH |
-| 6 | XTZ/USD | 0.22869 | 42.168 | 28.041 | +0.56% | -0.17% | 3.93x | 14.0 | 2026-12-01T01:52:47.661498+00:00 | Not calibrated | MODERATE 46/100 | VERY_HIGH 79/100 | Watch | WATCH |
-| 7 | ALGO/USD | 0.08024 | 33.681 | 40.208 | +1.30% | +0.31% | 0.19x | 5.0 | 2026-12-01T01:52:47.661498+00:00 | Not calibrated | MODERATE 47/100 | VERY_HIGH 75/100 | Watch | WATCH |
+| 1 | ADA/USD | 0.148208 | 67.444 | 50.565 | +0.70% | +0.38% | 6.37x | 4.5 | 2026-12-01T02:01:25.281684+00:00 | Not calibrated | STRONG 89/100 | HIGH 55/100 | Watch | WATCH |
+| 2 | VVV/USD | 24.454 | 55.935 | 50.516 | +0.32% | -0.47% | 1.78x | 13.5 | 2026-12-01T02:01:25.281684+00:00 | Not calibrated | WEAK 43/100 | HIGH 67/100 | Watch | WATCH |
+| 3 | NIGHT/USD | 0.05228 | 53.558 | 53.369 | +0.81% | +0.60% | 0.72x | 1.9 | 2026-12-01T02:01:25.281684+00:00 | Not calibrated | MODERATE 57/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 4 | SYRUP/USD | 0.07159 | 51.407 | 40.144 | +2.21% | -0.75% | 4.66x | 14.0 | 2026-12-01T02:01:25.281684+00:00 | Not calibrated | MODERATE 51/100 | VERY_HIGH 79/100 | Watch | WATCH |
+| 5 | WLFI/USD | 0.0138 | 35.626 | 51.590 | +5.50% | -2.46% | 0.64x | 43.5 | 2026-12-01T02:01:25.281684+00:00 | Not calibrated | WEAK 8/100 | EXTREME 100/100 | Do nothing | WATCH |
+| 6 | XTZ/USD | 0.23004 | 29.316 | 33.075 | +1.15% | +0.34% | 0.46x | 12.2 | 2026-12-01T02:01:25.281684+00:00 | Not calibrated | WEAK 40/100 | EXTREME 88/100 | Do nothing | WATCH |
+| 7 | ALGO/USD | 0.08037 | 28.904 | 38.848 | +1.46% | -0.22% | 0.12x | 10.0 | 2026-12-01T02:01:25.281684+00:00 | Not calibrated | WEAK 19/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | XTEN/USD | 83.085 | 0.1409 | -0.91% | 0.33x |
-| 2 | ICNT/USD | 58.738 | 0.3283 | +0.58% | 1.86x |
-| 3 | NIGHT/USD | 50.324 | 0.05206 | +0.54% | 1.00x |
-| 4 | ADA/USD | 48.467 | 0.147709 | +0.49% | 1.29x |
-| 5 | SYRUP/USD | 43.883 | 0.07189 | +0.38% | 13.84x |
-| 6 | ALGO/USD | 40.208 | 0.08024 | +0.31% | 0.19x |
-| 7 | XTZ/USD | 28.041 | 0.22869 | -0.17% | 3.93x |
+| 1 | NIGHT/USD | 53.369 | 0.05228 | +0.60% | 0.72x |
+| 2 | WLFI/USD | 51.590 | 0.0138 | -2.46% | 0.64x |
+| 3 | ADA/USD | 50.565 | 0.148208 | +0.38% | 6.37x |
+| 4 | VVV/USD | 50.516 | 24.454 | -0.47% | 1.78x |
+| 5 | SYRUP/USD | 40.144 | 0.07159 | -0.75% | 4.66x |
+| 6 | ALGO/USD | 38.848 | 0.08037 | -0.22% | 0.12x |
+| 7 | XTZ/USD | 33.075 | 0.23004 | +0.34% | 0.46x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -50,15 +50,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2522; predictions: 22465; observations: 1528367.
-- Matured sampled outcomes across 1/6/24/48h: 59042; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 2523; predictions: 22472; observations: 1528977.
+- Matured sampled outcomes across 1/6/24/48h: 59061; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 195 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 12; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 14; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -67,28 +67,27 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 46556378933 · **Generation:** 2522 · **Legacy run:** 46556378933
-**Main quote time:** 2026-12-01T01:52:54.421435+00:00 · **Legacy report time:** 2026-12-01T01:54:06.407484+00:00
+**Writer:** 46557639436 · **Generation:** 2523 · **Legacy run:** 46557639436
+**Main quote time:** 2026-12-01T02:01:31.492748+00:00 · **Legacy report time:** 2026-12-01T02:02:28.803882+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | XTEN/USD | 0.1409 | 71.79 | -0.91% | 0.33x | WEAK 31/100 | EXTREME 88/100 | Do nothing |
-| 2 | ICNT/USD ⭐ | 0.3283 | 70.21 | +0.58% | 1.86x | STRONG 75/100 | VERY_HIGH 72/100 | Watch |
-| 3 | SYRUP/USD ⭐ | 0.07189 | 60.77 | +0.38% | 13.84x | STRONG 90/100 | VERY_HIGH 73/100 | Watch |
-| 4 | ADA/USD ⭐ | 0.147709 | 53.76 | +0.49% | 1.29x | STRONG 72/100 | HIGH 55/100 | Watch |
-| 5 | NIGHT/USD | 0.05206 | 53.02 | +0.54% | 1.00x | MODERATE 57/100 | HIGH 62/100 | Watch |
-| 6 | XTZ/USD | 0.22869 | 42.17 | -0.17% | 3.93x | MODERATE 46/100 | VERY_HIGH 79/100 | Watch |
-| 7 | ALGO/USD | 0.08024 | 33.68 | +0.31% | 0.19x | MODERATE 47/100 | VERY_HIGH 75/100 | Watch |
+| 1 | ADA/USD ⭐ | 0.148208 | 67.44 | +0.38% | 6.37x | STRONG 99/100 | HIGH 55/100 | Consider small entry |
+| 2 | VVV/USD | 24.454 | 55.94 | -0.47% | 1.78x | WEAK 43/100 | HIGH 67/100 | Watch |
+| 3 | NIGHT/USD | 0.05228 | 53.56 | +0.60% | 0.72x | MODERATE 57/100 | VERY_HIGH 70/100 | Watch |
+| 4 | SYRUP/USD | 0.07159 | 51.41 | -0.75% | 4.66x | MODERATE 51/100 | VERY_HIGH 79/100 | Watch |
+| 5 | WLFI/USD | 0.0138 | 35.63 | -2.46% | 0.64x | WEAK 8/100 | EXTREME 100/100 | Do nothing |
+| 6 | XTZ/USD | 0.23004 | 29.32 | +0.34% | 0.46x | WEAK 40/100 | EXTREME 88/100 | Do nothing |
+| 7 | ALGO/USD | 0.08037 | 28.90 | -0.22% | 0.12x | WEAK 19/100 | VERY_HIGH 81/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | ICNT/USD ⭐ | 0.3307 | 72.63 | +0.58% | 1.86x | 2076 | STRONG 81/100 | VERY_HIGH 72/100 | Watch |
-| 2 | SYRUP/USD ⭐ | 0.07196 | 64.62 | +0.38% | 13.84x | 2592 | STRONG 92/100 | VERY_HIGH 73/100 | Watch |
-| 3 | ADA/USD ⭐ | 0.147792 | 46.80 | +0.49% | 1.29x | 7262 | MODERATE 68/100 | HIGH 55/100 | Watch |
+| 1 | ADA/USD ⭐ | 0.148127 | 51.41 | +0.38% | 6.37x | 7370 | STRONG 91/100 | HIGH 55/100 | Consider small entry |
+| 2 | AUD/USD | 0.66237 | 42.59 | +0.09% | 1.57x | 4167 | MODERATE 56/100 | HIGH 55/100 | Watch |
 
-**Same-run overlap:** ICNT/USD, SYRUP/USD, ADA/USD
+**Same-run overlap:** ADA/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
