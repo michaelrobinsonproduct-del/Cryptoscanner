@@ -16,18 +16,26 @@ HORIZON = timedelta(hours=48)
 MIN_LEAD = timedelta(hours=1)
 TARGET = 1.30
 
-def first_crossing(at, price, timeline):
-    """Only observed future bids in a gap-bounded path count."""
+def crossing_status(at, price, timeline):
+    """Separate a gap-bounded observed crossing, complete miss and unknown."""
     times, rows = timeline
     i = bisect_right(times, at)
     prior = at
-    for t, bid, _ in rows[i:bisect_right(times, at+HORIZON)]:
+    target = at + HORIZON
+    for t, bid, _ in rows[i:bisect_right(times, target)]:
         if t-prior > GAP:
-            return None
+            return "unknown_gap", None
         if bid >= TARGET*price:
-            return t
+            return "observed_crossing", t
         prior = t
-    return None
+    if target-prior > GAP:
+        return "unknown_gap", None
+    return "complete_no_crossing", None
+
+
+def first_crossing(at, price, timeline):
+    """Only observed future bids in a gap-bounded path count."""
+    return crossing_status(at, price, timeline)[1]
 
 def prior_move(at, price, timeline):
     times, rows = timeline
@@ -51,24 +59,34 @@ def census(scans,timelines):
     latest=scans[-1][1]
     names=("actual_old_watch","old_raw_gate","no_utc_gate_raw_score","quiet_sampled_research")
     anchors=defaultdict(list)
-    batch_count=checked=0
+    all_anchors=defaultdict(list)
+    all_status={"observed_crossing":0,"complete_no_crossing":0,"unknown_gap":0}
+    comparable_status=dict(all_status)
+    batch_count=checked=mature_batches=0
     for _,at,quotes,watch,_ in scans:
         if at+HORIZON>latest:
             continue
         picks=select(at,quotes,watch,timelines)
-        if any(len(picks[n])!=K for n in names):
-            continue
-        batch_count+=1
+        mature_batches+=1
+        comparable=all(len(picks[n])==K for n in names)
+        batch_count+=int(comparable)
         sets={n:set(v) for n,v in picks.items()}
         spread_qualified=sorted((q for q in quotes.values() if q["spread_bps"]<=40),
                                 key=lambda q:(-q["score"],q["pair"]))
         for rank,q in enumerate(spread_qualified,1):
             pair=q["pair"]
-            checked+=1
-            cross=first_crossing(at,q["price"],timelines[pair])
+            status,cross=crossing_status(at,q["price"],timelines[pair])
+            all_status[status]+=1
+            if comparable:
+                checked+=1
+                comparable_status[status]+=1
             if cross is None:
                 continue
             move=prior_move(at,q["price"],timelines[pair])
+            early=move is not None and abs(move)<=3 and cross-at>=MIN_LEAD
+            all_anchors[pair].append({"at":at,"cross":cross,"comparable":comparable,"early":early})
+            if not comparable:
+                continue
             opening=q["move24_pct"]
             rejected=[]
             if q["score"]<35:
@@ -82,6 +100,17 @@ def census(scans,timelines):
                 "old_raw_rejection":rejected,
                 "selected":[n for n in names if pair in sets[n]],
                 "early":move is not None and abs(move)<=3 and cross-at>=MIN_LEAD})
+    all_clusters=[g for rows in all_anchors.values() for g in cluster(rows)]
+    coverage={"mature_batches":mature_batches,
+              "excluded_non_equal_budget_batches":mature_batches-batch_count,
+              "all_mature_spread_qualified_anchors":sum(all_status.values()),
+              "all_mature_anchor_outcome_status":all_status,
+              "equal_budget_anchor_outcome_status":comparable_status,
+              "all_observed_distinct_crossing_clusters":len(all_clusters),
+              "all_observed_clusters_with_early_anchor":sum(any(a["early"] for a in g) for g in all_clusters),
+              "all_observed_clusters_without_equal_budget_anchor":sum(not any(a["comparable"] for a in g) for g in all_clusters),
+              "all_observed_clusters_without_equal_budget_early_anchor":sum(
+                  any(a["early"] for a in g) and not any(a["early"] and a["comparable"] for a in g) for g in all_clusters)}
     events=[]
     totals={n:{"events_detected":0,"early_events_detected":0,"lead_hours":[]} for n in names}
     for pair,rows in sorted(anchors.items()):
@@ -117,6 +146,7 @@ def census(scans,timelines):
             "equal_budget_batches":batch_count,"spread_qualified_anchors_examined":checked,
             "observed_positive_anchors":sum(len(v) for v in anchors.values()),
             "distinct_crossing_clusters":len(events),"strategy_metrics":totals,"events":events,
+            "market_coverage_audit":coverage,
             "definition":"Observed future bid >=1.30 times entry last within 48h, no gap >45m before crossing; spread <=40bps at entry; same-pair crossings grouped within 48h of first; early = >=1h lead and abs 30–90m sampled prior move <=3%",
             "limitations":["Spread qualification is not proof of liquidity; retained raw score is composite",
                            "Unknown gaps and unobserved highs mean this is a lower-bound observed census, not complete exchange recall",
