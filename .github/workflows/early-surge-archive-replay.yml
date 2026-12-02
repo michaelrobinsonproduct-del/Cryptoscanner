@@ -56,7 +56,12 @@ jobs:
               print("SPECIALIST_REPLAY",quarter,json.dumps(s,sort_keys=True))
               e=r["learned_objective_replay"]
               assert e["production_applied"] is False and e["measured_lift_verified"] is False
-              print("LEARNED_OBJECTIVE_REPLAY",quarter,json.dumps(e,sort_keys=True))
+              event=e["distinct_event_replay"]
+              assert event["production_applied"] is False and event["measured_lift_verified"] is False
+              assert event["common_batches"] > 0 and event["known_events"] > 0
+              assert len({m["selected_alerts"] for m in event["metrics"].values()}) == 1
+              print("DISTINCT_EVENT_REPLAY",quarter,json.dumps({k:v for k,v in event.items() if k!="events"},sort_keys=True))
+              print("LEARNED_OBJECTIVE_REPLAY",quarter,json.dumps({k:v for k,v in e.items() if k!="distinct_event_replay"},sort_keys=True))
           PY
           (cd evidence/results && sha256sum q2.json q3.json > SHA256SUMS)
       - uses: actions/upload-artifact@v4
