@@ -304,7 +304,7 @@ jobs:
           fi
           python -m paper_pov.approved_market_bootstrap verify --marker docs/market-wide-bootstrap-20261119.json
       - name: Focused market learning acceptance
-        run: python -m unittest paper_pov.test_market_wide_learning paper_pov.test_learning_retention -v
+        run: python -m unittest paper_pov.test_market_wide_learning paper_pov.test_learning_retention paper_pov.test_shadow_watch_delivery -v
       - name: Select latest persisted public paper ledger
         env:
           REQUESTED_RUN: ${{ inputs.paper_run_id }}
@@ -581,7 +581,9 @@ jobs:
               return json.loads(Path("evidence",name).read_text())
           d=build_learning_receipt(load("market-wide-observed.json"),load("market-wide-training-report.json"),
                load("market-wide-model.json"),writer=json.loads(Path("/tmp/market-canonical.json").read_text()),
-               learning_scope=os.environ["LEARNING_SCOPE"])
+               learning_scope=os.environ["LEARNING_SCOPE"],ledger=load("ledger.json"),
+               scoring_model=load("market-wide-scoring-model.json"),
+               scoring_model_available=Path("evidence/market-wide-scoring-model-available.txt").read_text().strip())
           Path("evidence/market-wide-learning-receipt.json").write_text(json.dumps(d,sort_keys=True)+chr(10))
           print("MARKET_WIDE_LEARNING_RECEIPT",json.dumps(d,sort_keys=True))
           with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as summary:
