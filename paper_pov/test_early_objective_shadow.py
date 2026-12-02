@@ -91,3 +91,36 @@ class EarlyObjectiveTests(unittest.TestCase):
         self.assertEqual(r["metrics"]["learned"]["detected_events"],1)
         self.assertEqual(r["metrics"]["learned"]["missed_early_opportunities"],1)
         self.assertFalse(r["measured_lift_verified"])
+
+    def test_partial_crossings_remain_separate_from_confirmed_early_labels(self):
+        start=datetime(2026,1,1,tzinfo=timezone.utc)
+        at=lambda h:(start+timedelta(hours=h)).isoformat()
+        def p(k,pair,h):
+            return dict(prediction_id=k,pair=pair,entry_utc=at(h),features=self.features())
+        a,b,c,d,e,f=[p(*args) for args in (("a","A",0),("b","B",0),("c","A",1),
+                   ("d","C",1),("e","D",2),("f","E",2))]
+        def partial(h):
+            return dict(coverage_complete=False,hit=None,crossing_evidence="PARTIAL_WINDOW",
+                        observed_crossing_candle_close_utc=at(h))
+        labels={"a":dict(coverage_complete=True,hit=True,observed_crossing_candle_close_utc=at(5)),
+                "b":partial(8),"c":partial(5.5),"d":dict(coverage_complete=True,hit=False),
+                "e":partial(60),"f":dict(coverage_complete=False,hit=None)}
+        batches=[([a,b],{"baseline":["a"],"learned":["b"]}),
+                 ([c,d],{"baseline":["d"],"learned":["c"]}),
+                 ([e,f],{"baseline":["e"],"learned":["f"]})]
+        complete=common_event_metrics(batches,labels,("baseline","learned"))
+        self.assertEqual(complete["known_events"],1)
+        self.assertEqual(complete["metrics"]["learned"]["early_events"],0)
+        r=common_event_metrics(batches,labels,("baseline","learned"),include_partial=True)
+        self.assertEqual(r["observed_crossing_clusters"],2)
+        self.assertEqual(r["partial_only_clusters"],1)
+        self.assertEqual(r["mixed_clusters"],1)
+        self.assertEqual(r["partial_positive_anchors"],2)
+        self.assertEqual(r["positive_anchors_missing_event_timing"],1)
+        self.assertEqual(r["metrics"]["learned"]["observed_clusters_detected"],2)
+        self.assertEqual(r["metrics"]["learned"]["quiet_lead_proxy_events"],2)
+        self.assertEqual(r["metrics"]["learned"]["unknown_alerts"],3)
+        self.assertEqual(r["metrics"]["learned"]["partial_observed_crossing_alerts_subset_of_unknown"],2)
+        self.assertNotIn("early_events",r["metrics"]["learned"])
+        self.assertNotIn("mean_lead_hours_lower_bound",r["metrics"]["learned"])
+        self.assertFalse(r["measured_lift_verified"])
