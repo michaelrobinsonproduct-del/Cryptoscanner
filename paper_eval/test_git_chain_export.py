@@ -5,6 +5,7 @@ import shutil
 import subprocess
 import tempfile
 import unittest
+from unittest.mock import patch
 
 from paper_eval.git_chain_export import export_chain
 from paper_eval.chain import verify_chain
@@ -54,7 +55,9 @@ class GitChainExportTests(unittest.TestCase):
             root=Path(d)
             gitdir,git,first,second=self.fixture(root)
             tip=git("rev-parse","HEAD")
-            rows=export_chain(gitdir,tip,root/"export")
+            with patch.object(repo,"read_git_state",wraps=repo.read_git_state) as read:
+                rows=export_chain(gitdir,tip,root/"export")
+                self.assertEqual(read.call_count,4)  # Three distinct packed states and legacy genesis.
             entries=[{"commit":sha,"state":json.loads(path.read_bytes())} for sha,path in rows]
             self.assertEqual([e["state"]["generation"] for e in entries],[2,1,0])
             self.assertEqual(rows[0][0],tip)
@@ -65,10 +68,12 @@ class GitChainExportTests(unittest.TestCase):
             root=Path(d)
             gitdir,git,_,_=self.fixture(root)
             path=gitdir/repo.SNAPSHOT
-            path.write_bytes(path.read_bytes()+b" ")
+            original=path.read_bytes()
+            path.write_bytes(original+b" ")
             git("add","-A");git("commit","-qm","corrupt snapshot")
-            # Add an additional result-only commit above the corruption.
-            (gitdir/"results.json").write_text("bad")
-            git("add","-A");git("commit","-qm","results only")
+            # Restore exact valid bytes at the tip: an intervening corrupt
+            # same-generation commit must still be independently rejected.
+            path.write_bytes(original)
+            git("add","-A");git("commit","-qm","restore valid snapshot")
             with self.assertRaises(ValueError):
                 export_chain(gitdir,git("rev-parse","HEAD"),root/"export")
