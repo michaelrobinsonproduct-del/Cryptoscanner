@@ -107,6 +107,107 @@ def early_label(p, o):
     return lead >= 1+5/60
 
 
+
+def common_event_metrics(batches, labels, names):
+    """Compare unique complete-positive event proxies on identical ranked batches.
+
+    The denominator is the scored archive subset, not exchange-wide coverage.
+    Use the same six-hour crossing-cluster rule as prospective evaluation.
+    Count an alert only before the first cluster crossing's candle open.
+    """
+    from collections import defaultdict
+    selected = {n:set() for n in names}
+    by_pair = defaultdict(list)
+    seen = set()
+    missing_timing = common = excluded = 0
+    for rows, ranks in batches:
+        if any(n not in ranks for n in names):
+            excluded += 1
+            continue
+        ids = {p["prediction_id"] for p in rows}
+        budget = len(ranks[names[0]])
+        if not budget or any(len(ranks[n]) != budget or len(set(ranks[n])) != budget
+                             or not set(ranks[n]) <= ids for n in names):
+            raise ValueError("Non-comparable event alert budget")
+        if len(ids) != len(rows) or ids & seen:
+            raise ValueError("Duplicate event candidate")
+        seen.update(ids)
+        common += 1
+        for n in names:
+            selected[n].update(ranks[n])
+        for p in rows:
+            k = p["prediction_id"]
+            o = labels.get(k, {})
+            if o.get("coverage_complete") is not True or o.get("hit") is not True:
+                continue
+            try:
+                pair = p["pair"]
+                entry = utc_time(p["entry_utc"])
+                cross = utc_time(o["observed_crossing_candle_close_utc"])
+                if not isinstance(pair,str) or not pair or not entry < cross <= entry+timedelta(hours=48):
+                    raise ValueError("Invalid event timing")
+            except (KeyError, TypeError, ValueError):
+                missing_timing += 1
+                continue
+            by_pair[pair].append((cross, entry, k, p.get("features",{}).get("momentum_60m")))
+    clusters = []
+    for pair, records in sorted(by_pair.items()):
+        previous = None
+        for row in sorted(records, key=lambda r:(r[0],r[1],r[2])):
+            if previous is None or row[0]-previous > timedelta(hours=6):
+                clusters.append((pair, []))
+            clusters[-1][1].append(row)
+            previous = row[0]
+    metrics = {n:dict(selected_alerts=len(selected[n]), known_false_alerts=0, unknown_alerts=0,
+                      detected_events=0, early_events=0, lead_hours=[]) for n in names}
+    for n in names:
+        for k in selected[n]:
+            o = labels.get(k,{})
+            if o.get("coverage_complete") is not True or type(o.get("hit")) is not bool:
+                metrics[n]["unknown_alerts"] += 1
+            elif not o["hit"]:
+                metrics[n]["known_false_alerts"] += 1
+    opportunities = 0
+    event_rows = []
+    for pair, group in clusters:
+        first = group[0][0]
+        bound = first-timedelta(minutes=5)
+        valid = [r for r in group if r[1]<bound]
+        early = {r[2] for r in valid if bound-r[1]>=timedelta(hours=1)
+                 and type(r[3]) in (int,float) and math.isfinite(r[3]) and abs(r[3])<=.03}
+        opportunities += bool(early)
+        detections = {}
+        for n in names:
+            hits = [r for r in valid if r[2] in selected[n]]
+            if not hits:
+                continue
+            lead = (bound-min(r[1] for r in hits)).total_seconds()/3600
+            is_early = bool(early & selected[n])
+            m = metrics[n]
+            m["detected_events"] += 1
+            m["early_events"] += int(is_early)
+            m["lead_hours"].append(lead)
+            detections[n] = {"lead_hours_lower_bound":lead,"early":is_early}
+        event_rows.append({"pair":pair,"first_crossing_close_utc":first.isoformat(),
+                           "positive_anchors":len(group),"early_opportunity":bool(early),
+                           "detections":detections})
+    for m in metrics.values():
+        leads = m.pop("lead_hours")
+        m["missed_events"] = len(clusters)-m["detected_events"]
+        m["missed_early_opportunities"] = opportunities-m["early_events"]
+        m["event_recall_observed_only"] = m["detected_events"]/len(clusters) if clusters else None
+        m["early_opportunity_recall"] = m["early_events"]/opportunities if opportunities else None
+        m["mean_lead_hours_lower_bound"] = sum(leads)/len(leads) if leads else None
+    return dict(scope="COMMON_HELDOUT_ARCHIVE_BATCHES_NOT_FULL_MARKET",
+                baseline="ABS_60M_MOMENTUM_PROXY_NOT_ACTUAL_PRODUCTION",
+                event_definition="COMPLETE_POSITIVE_PAIR_CONSECUTIVE_CROSSINGS_WITHIN_6H",
+                common_batches=common, excluded_batches_missing_model=excluded,
+                common_candidate_anchors=len(seen), known_events=len(clusters),
+                early_opportunities=opportunities, positive_anchors_missing_event_timing=missing_timing,
+                metrics=metrics, events=event_rows, measured_lift_verified=False,
+                production_applied=False, promotion_authorized=False)
+
+
 def learned_replay(predictions, outcomes, batches, *, training_end_utc, holdout_start_utc):
     """Fit two frozen hypotheses, compare only on identical candidate batches.
 
@@ -170,6 +271,9 @@ def learned_replay(predictions, outcomes, batches, *, training_end_utc, holdout_
                     paired_hits=0,paired_challenger_hits=0,
                     paired_early_alerts_each=0,paired_early_hits=0,paired_challenger_early_hits=0)
     metrics={n:empty() for n in names}
+    from .specialist_shadow import SPECIALISTS, specialist_scores
+    event_names=names+SPECIALISTS
+    event_batches=[]
     for rows,base,control in batches:
         ids=[p["prediction_id"] for p in rows]
         budget=len(control)
@@ -183,6 +287,12 @@ def learned_replay(predictions, outcomes, batches, *, training_end_utc, holdout_
         for name,(fit,scores) in fitted.items():
             if fit["status"]=="SHADOW_ONLY" and all(k in scores for k in ids):
                 ranks[name]=sorted(ids,key=lambda k:(-scores[k],k))[:budget]
+        event_ranks=dict(ranks)
+        specialist={k:specialist_scores(by_id[k].get("features",{})) for k in ids}
+        if all(v is not None for v in specialist.values()):
+            for n in SPECIALISTS:
+                event_ranks[n]=sorted(ids,key=lambda k:(-specialist[k][n],k))[:budget]
+        event_batches.append((rows,event_ranks))
         known={k:labels[k]["hit"] for k in ids if k in labels
                and labels[k].get("coverage_complete") is True and type(labels[k].get("hit")) is bool}
         early_known={k:v for k in known if (v:=early_label(by_id[k],labels[k])) is not None}
@@ -232,6 +342,7 @@ def learned_replay(predictions, outcomes, batches, *, training_end_utc, holdout_
     result=dict(schema="learned_early_objectives_replay_v1",
                 models={n:fit for n,(fit,_) in fitted.items()},metrics=metrics,
                 contextual_feature_coverage=context_coverage,
+                distinct_event_replay=common_event_metrics(event_batches,labels,event_names),
                 scope="RETROSPECTIVE_ARCHIVE_FEATURE_COMPLETE_UNIVERSE",
                 early_definition="COMPLETE_30PCT_48H_60M_ABS_LE_3PCT_LEAD_LOWER_BOUND_GE_1H",
                 calibrated_probability=False,measured_lift_verified=False,
