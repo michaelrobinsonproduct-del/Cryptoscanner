@@ -109,6 +109,28 @@ class BoundedFetchTests(unittest.TestCase):
             finally:
                 os.chdir(previous)
 
+
+    @patch.object(f,"_checkpoint_needs_fetch",return_value=True)
+    @patch.object(f,"_required_blob")
+    @patch.object(f,"_packed_layout",side_effect=[True,False])
+    @patch.object(f,"_git")
+    def test_missing_checkpoint_refetch_preserves_depth(self,git,layout,required,needs):
+        manifest=json.dumps({"checkpoint":{"git_commit":CHECKPOINT}}).encode()
+        git.side_effect=[b"", (HEAD+"\n").encode(), manifest,b"",b""]
+        self.assertEqual(f.fetch_bounded(),HEAD)
+        self.assertIn(("fetch","--no-tags","--depth=4096",f.BLOB_FILTER,"origin",CHECKPOINT),
+                      [c.args for c in git.call_args_list])
+        self.assertIn((CHECKPOINT,f.LEGACY,300),[c.args for c in required.call_args_list])
+
+    @patch.object(f,"_required_blob")
+    @patch.object(f,"_packed_layout",return_value=True)
+    @patch.object(f,"_git")
+    def test_malformed_checkpoint_fails_before_fetch(self,git,layout,required):
+        git.side_effect=[b"", (HEAD+"\n").encode(),b'{"checkpoint":{"git_commit":"bad"}}']
+        with self.assertRaisesRegex(ValueError,"Invalid segmented checkpoint"):
+            f.fetch_bounded()
+        self.assertEqual(len(git.call_args_list),3)
+
     def test_timeout_bounds(self):
         for bad in (119,601,True):
             with self.assertRaises(ValueError):
