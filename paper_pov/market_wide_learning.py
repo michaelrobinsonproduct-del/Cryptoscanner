@@ -1217,7 +1217,8 @@ def choose_fitted_candidate(current, previous=None):
 
 
 def build_learning_receipt(observed, training, candidate, *, writer, learning_scope,
-                           ledger=None, scoring_model=None, scoring_model_available=None):
+                           ledger=None, scoring_model=None, scoring_model_available=None,
+                           source_report=None):
     """Compact read-only delivery evidence; never modify the production result."""
     if learning_scope not in ("pr","main"):
         raise ValueError("Invalid learning scope")
@@ -1259,7 +1260,8 @@ def build_learning_receipt(observed, training, candidate, *, writer, learning_sc
     if ledger is not None:
         from .shadow_watch_delivery import compact_shadow_watch
         try:
-            receipt["shadow_watch"]=compact_shadow_watch(observed,writer,ledger,scoring_model,scoring_model_available)
+            receipt["shadow_watch"]=compact_shadow_watch(observed,writer,ledger,scoring_model,scoring_model_available,
+                                                       source_report=source_report)
         except (ValueError, KeyError, TypeError, OverflowError) as exc:
             # A bad or missing research watch never blocks valid learning or prices.
             receipt["shadow_watch"]={"status":"UNAVAILABLE","candidates":[],

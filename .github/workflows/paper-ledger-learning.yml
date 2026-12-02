@@ -583,7 +583,8 @@ jobs:
                load("market-wide-model.json"),writer=json.loads(Path("/tmp/market-canonical.json").read_text()),
                learning_scope=os.environ["LEARNING_SCOPE"],ledger=load("ledger.json"),
                scoring_model=load("market-wide-scoring-model.json"),
-               scoring_model_available=Path("evidence/market-wide-scoring-model-available.txt").read_text().strip())
+               scoring_model_available=Path("evidence/market-wide-scoring-model-available.txt").read_text().strip(),
+               source_report=load("latest.json"))
           Path("evidence/market-wide-learning-receipt.json").write_text(json.dumps(d,sort_keys=True)+chr(10))
           print("MARKET_WIDE_LEARNING_RECEIPT",json.dumps(d,sort_keys=True))
           with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as summary:

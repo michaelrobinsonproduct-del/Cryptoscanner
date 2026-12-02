@@ -18,6 +18,11 @@ class ShadowWatchDeliveryTests(unittest.TestCase):
         self.ledger=dict(generation=10,sha256="b"*64,
                          runs=[dict(id="ledger-run",as_of=self.at,source_sha="a"*40)],
                          observations=[dict(run_id="ledger-run",pair="AUSD",price=1.,at=self.at)])
+        self.source_report=dict(mode="PAPER_ONLY",production_applied=False,buy_approved=False,
+             as_of=self.at,observed_markets=1,observations=[dict(pair="AUSD",price=1.,
+             observed_at=self.at,source="kraken_public_ticker_client_observed",
+             spread_bps=10.,notional_24h_usd=150000.)])
+        self.ledger["runs"][-1].update(report_sha256=canonical_digest(self.source_report),observation_count=1)
         self.p=dict(pair="AUSD",run_id="ledger-run",batch_id="batch",
                     model_version=m["version"],model_available_utc=self.ready,
                     feature_asof_utc=self.at,entry_price=1.,shadow_score=2.,
@@ -33,7 +38,8 @@ class ShadowWatchDeliveryTests(unittest.TestCase):
                 promotion_authorized=False,model_version=m["version"],batch_id="batch",predictions=[self.p])))
 
     def produce(self):
-        return compact_shadow_watch(self.observed,self.writer,self.ledger,self.model,self.ready)
+        return compact_shadow_watch(self.observed,self.writer,self.ledger,self.model,self.ready,
+                                    source_report=self.source_report)
 
     def test_exact_current_quote_and_immutable_prediction(self):
         a=self.produce()
@@ -50,6 +56,20 @@ class ShadowWatchDeliveryTests(unittest.TestCase):
         self.assertEqual(a["candidates"][0]["recorded_at_utc"],"2026-12-01T12:01:00Z")
         self.observed["continuity_state"]["shadow_predictions"][0]["recording_scope"]="ASOF_REPLAY_ONLY"
         self.assertEqual(self.produce()["status"],"NO_TIMELY_CANDIDATES")
+
+    def test_report_checksum_and_low_notional_remain_explicit(self):
+        self.assertTrue(self.produce()["candidates"][0]["source_ticker_screen_pass"])
+        self.source_report["observations"][0]["notional_24h_usd"]=62923.6
+        with self.assertRaisesRegex(ValueError,"exact ledger run"):
+            self.produce()
+        self.ledger["runs"][-1]["report_sha256"]=canonical_digest(self.source_report)
+        row=self.produce()["candidates"][0]
+        self.assertFalse(row["source_ticker_screen_pass"])
+        self.assertEqual(row["source_ticker_screen_reasons"],["NOTIONAL_BELOW_100000_USD"])
+        self.assertEqual(row["rank"],1)
+        self.assertFalse(row["liquidity_qualified"])
+        absent=compact_shadow_watch(self.observed,self.writer,self.ledger,self.model,self.ready)
+        self.assertEqual(absent["reason"],"NO_SOURCE_TICKER_REPORT")
 
     def test_ineligible_or_changed_model(self):
         self.model["model"]["training_end_utc"]="2026-12-01T00:00:00Z"
@@ -75,7 +95,9 @@ class ShadowWatchDeliveryTests(unittest.TestCase):
         def verify(at,delivered=source):
             return verify_shadow_watch_delivery(receipt,run,job,artifact,source,writer,delivered,
                                                 delivered_at=at)
-        self.assertEqual(len(verify("2026-12-01T12:05:00Z")["candidates"]),1)
+        current=verify("2026-12-01T12:05:00Z")
+        self.assertEqual(len(current["candidates"]),1)
+        self.assertTrue(current["candidates"][0]["source_ticker_screen_pass"])
         self.assertEqual(verify("2026-12-01T12:10:01Z")["status"],"STALE_SHADOW_WATCH")
         self.assertEqual(verify("2026-12-01T12:00:30Z")["candidates"],[])
         newer=dict(source,ledger_generation=11,as_of="2026-12-01T12:02:00Z")

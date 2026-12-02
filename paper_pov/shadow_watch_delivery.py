@@ -15,7 +15,20 @@ def _number(x):
     return type(x) in (int, float) and isfinite(x)
 
 
-def compact_shadow_watch(observed, writer, ledger, scoring_model, available):
+def _ticker_screen(spread, notional):
+    """Descriptive source-ticker screen, not executable liquidity proof."""
+    if (not _number(spread) or spread < 0
+            or not _number(notional) or notional < 0):
+        raise ValueError("Invalid source ticker liquidity evidence")
+    reasons = []
+    if spread > 45:
+        reasons.append("SPREAD_ABOVE_45_BPS")
+    if notional < 100000:
+        reasons.append("NOTIONAL_BELOW_100000_USD")
+    return reasons
+
+
+def compact_shadow_watch(observed, writer, ledger, scoring_model, available, *, source_report=None):
     """Bind the original retained top-five predictions to exact writer quotes.
 
     No replacement picks if a top-five row is untimely. A missing model or
@@ -52,6 +65,23 @@ def compact_shadow_watch(observed, writer, ledger, scoring_model, available):
         raise ValueError("Shadow watch source writer mismatch")
     if not train <= ready < asof or asof < train + timedelta(hours=48):
         raise ValueError("Shadow model not available before purged scan")
+    # The canonical writer's exact report preserves spread/notional even for
+    # rejected markets; the compact ledger alone retains only the price.
+    if source_report is None:
+        return dict(out, reason="NO_SOURCE_TICKER_REPORT")
+    report_sha = canonical_digest(source_report)
+    if (report_sha != latest.get("report_sha256")
+            or source_report.get("mode") != "PAPER_ONLY"
+            or source_report.get("production_applied") is not False
+            or source_report.get("buy_approved") is not False
+            or utc_time(source_report["as_of"]) != asof):
+        raise ValueError("Source ticker report does not match exact ledger run")
+    observations = source_report["observations"]
+    ticker_by_pair = {q["pair"]:q for q in observations}
+    if (len(ticker_by_pair) != len(observations)
+            or len(observations) != source_report.get("observed_markets")
+            or len(observations) != latest.get("observation_count")):
+        raise ValueError("Source ticker report inventory mismatch")
     if (snapshot.get("scope") != SCOPE
             or snapshot.get("production_applied") is not False
             or snapshot.get("promotion_authorized") is not False
@@ -99,17 +129,28 @@ def compact_shadow_watch(observed, writer, ledger, scoring_model, available):
                 or recorded-quote>timedelta(minutes=10)
                 or utc_time(old["entry_utc"])!=recorded):
             continue
+        ticker = ticker_by_pair[old["pair"]]
+        if (ticker["price"] != old["entry_price"]
+                or utc_time(ticker["observed_at"]) != quote
+                or ticker.get("source") != "kraken_public_ticker_client_observed"):
+            raise ValueError("Source ticker quote does not match prediction")
+        spread, notional = ticker["spread_bps"], ticker["notional_24h_usd"]
+        reasons = _ticker_screen(spread, notional)
         out["candidates"].append(dict(pair=old["pair"], rank=rank,
             prediction_id=old["prediction_id"], score=old["shadow_score"],
             price_reference_usd=old["entry_price"], quote_observed_at=old["quote_observed_at"],
             recorded_at_utc=old["recorded_at_utc"], feature_asof_utc=old["feature_asof_utc"],
-            baseline_watch=old["baseline_watch"], liquidity_qualified=False))
+            baseline_watch=old["baseline_watch"], liquidity_qualified=False,
+            source_ticker_spread_bps=spread, source_ticker_notional_24h_usd=notional,
+            source_ticker_screen_reasons=reasons, source_ticker_screen_pass=not reasons))
     out.update(status="PAPER_WATCH_REFERENCES" if out["candidates"] else "NO_TIMELY_CANDIDATES",
                model_version=model["version"], model_available_utc=available,
                model_training_end_utc=model["training_end_utc"], ledger_run_id=latest["id"],
                writer_run_id=str(writer["run_id"]), source_sha=writer["source_sha"],
                ledger_generation=writer["ledger_generation"], ledger_sha256=writer["ledger_sha256"],
-               batch_id=snapshot["batch_id"], scored_markets=len(rows))
+               batch_id=snapshot["batch_id"], scored_markets=len(rows),
+               source_report_sha256=report_sha,
+               source_ticker_screen_scope="SAMPLED_TICKER_45BPS_100K_NOT_EXECUTABLE_LIQUIDITY")
     return out
 
 
@@ -133,6 +174,11 @@ def verify_shadow_watch_delivery(receipt, learning_run, owner_job, artifact,
             or watch.get("calibrated_probability") is not False or watch.get("liquidity_qualified") is not False
             or watch.get("model_version")!=receipt.get("active_model_version")):
         raise ValueError("Invalid shadow watch receipt")
+    report_sha = watch.get("source_report_sha256")
+    if (not isinstance(report_sha,str) or len(report_sha)!=64
+            or any(c not in "0123456789abcdef" for c in report_sha)
+            or watch.get("source_ticker_screen_scope")!="SAMPLED_TICKER_45BPS_100K_NOT_EXECUTABLE_LIQUIDITY"):
+        raise ValueError("Missing source ticker report evidence")
     for k in ("writer_run_id","source_sha","ledger_generation","ledger_sha256"):
         if watch.get(k)!=receipt.get(k):
             raise ValueError("Shadow watch receipt source mismatch")
@@ -158,6 +204,10 @@ def verify_shadow_watch_delivery(receipt, learning_run, owner_job, artifact,
                 or recorded-q>timedelta(minutes=10)
                 or utc_time(p["feature_asof_utc"])>q):
             raise ValueError("Invalid shadow watch row")
+        reasons = _ticker_screen(p["source_ticker_spread_bps"], p["source_ticker_notional_24h_usd"])
+        if (p["source_ticker_screen_reasons"]!=reasons
+                or p["source_ticker_screen_pass"] is not (not reasons)):
+            raise ValueError("Invalid source ticker screen result")
         previous_rank=p["rank"]
         if recorded<=now and timedelta(0)<=now-q<=timedelta(minutes=10):
             fresh.append(p)
