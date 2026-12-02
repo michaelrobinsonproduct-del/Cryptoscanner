@@ -14,6 +14,7 @@ import base64
 import binascii
 import hashlib
 import json
+import time
 import zlib
 
 from . import ledger
@@ -123,17 +124,28 @@ def replay_segments(segments, start=None):
     The caller must enumerate the complete ordered segment chain, not merely
     the segments it happens to find. Missing/duplicated generations fail closed.
     """
-    state = ledger.empty() if start is None else unpack_snapshot(start)
+    state = ledger.verify(ledger.empty(), MAX_RAW_BYTES) if start is None else unpack_snapshot(start)
+    started = time.monotonic()
+    count = 0
     for packed in segments:
         segment = read_segment(packed)
         if segment["generation"] != state["generation"] + 1:
             raise ValueError("Missing, duplicated or out-of-order segment")
         if segment["before_sha256"] != state["sha256"]:
             raise ValueError("Segment predecessor mismatch")
-        next_state = ledger.advance(state, segment["report"], segment["source_sha"], MAX_RAW_BYTES)
+        # The predecessor was fully verified by unpack_snapshot or the previous
+        # private transition, and has not been exposed to any caller.
+        next_state = ledger._advance_verified(state, segment["report"], segment["source_sha"], MAX_RAW_BYTES)
         if next_state["sha256"] != segment["after_sha256"]:
             raise ValueError("Segment transition mismatch")
         state = next_state
+        count += 1
+        if count % 100 == 0:
+            print("PAPER_FULL_REPLAY_PROGRESS", state["generation"], count,
+                  round(time.monotonic()-started,3), flush=True)
+    if count >= 100:
+        print("PAPER_FULL_REPLAY_FINISHED", state["generation"], count,
+              round(time.monotonic()-started,3), flush=True)
     return state
 
 
