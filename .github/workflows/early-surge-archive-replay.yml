@@ -61,7 +61,17 @@ jobs:
               assert event["common_batches"] > 0 and event["known_events"] > 0
               assert len({m["selected_alerts"] for m in event["metrics"].values()}) == 1
               print("DISTINCT_EVENT_REPLAY",quarter,json.dumps({k:v for k,v in event.items() if k!="events"},sort_keys=True))
-              print("LEARNED_OBJECTIVE_REPLAY",quarter,json.dumps({k:v for k,v in e.items() if k!="distinct_event_replay"},sort_keys=True))
+              sensitivity=e["observed_crossing_sensitivity"]
+              assert sensitivity["production_applied"] is False and sensitivity["measured_lift_verified"] is False
+              assert sensitivity["common_batches"] == event["common_batches"]
+              assert sensitivity["common_candidate_anchors"] == event["common_candidate_anchors"]
+              for name,m in sensitivity["metrics"].items():
+                  assert m["selected_alerts"] == event["metrics"][name]["selected_alerts"]
+                  assert m["unknown_alerts"] == event["metrics"][name]["unknown_alerts"]
+                  assert m["partial_observed_crossing_alerts_subset_of_unknown"] <= m["unknown_alerts"]
+                  assert "early_events" not in m and "mean_lead_hours_lower_bound" not in m
+              print("OBSERVED_CROSSING_SENSITIVITY",quarter,json.dumps({k:v for k,v in sensitivity.items() if k!="events"},sort_keys=True))
+              print("LEARNED_OBJECTIVE_REPLAY",quarter,json.dumps({k:v for k,v in e.items() if k not in ("distinct_event_replay","observed_crossing_sensitivity")},sort_keys=True))
           PY
           (cd evidence/results && sha256sum q2.json q3.json > SHA256SUMS)
       - uses: actions/upload-artifact@v4
