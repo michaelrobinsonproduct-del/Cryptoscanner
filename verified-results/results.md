@@ -2,49 +2,49 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-02T15:43:07.476659+00:00
+**UTC as-of:** 2026-12-02T15:54:08.695800+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46917281714
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46919312300
 **Source SHA:** 0555c102ce5305a705807175b4bc5a0d194b6f54
-**Previous ledger commit:** 22328534760f6f5fd5b210dc18a95053d1d62a54 (atomic ledger/results publication)
-**Ledger generation:** 2746 (remote push/readback verified)
+**Previous ledger commit:** 5d5b634b8deaeac14081b1c721448da3f950d003 (atomic ledger/results publication)
+**Ledger generation:** 2747 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 7s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Freshness:** Kraken public ticker client-observed, max quote age 10s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 629; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 611; valid market observations: 611; OHLC screened: 24.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | QNT/USD | 148.41 | 64.531 | 60.865 | +3.49% | +0.68% | 1.03x | 5.4 | 2026-12-02T15:43:00.698035+00:00 | Not calibrated | MODERATE 67/100 | HIGH 62/100 | Watch | WATCH |
-| 2 | PNUT/USD | 0.02867 | 61.121 | 49.405 | +3.65% | -0.66% | 4.39x | 14.0 | 2026-12-02T15:43:00.698035+00:00 | Not calibrated | MODERATE 56/100 | VERY_HIGH 79/100 | Watch | WATCH |
-| 3 | SENT/USD | 0.026948 | 59.379 | 66.894 | +5.08% | +0.09% | 0.20x | 0.4 | 2026-12-02T15:43:00.698035+00:00 | Not calibrated | MODERATE 50/100 | VERY_HIGH 82/100 | Watch | WATCH |
-| 4 | MON/USD | 0.00882 | 56.260 | 54.196 | +2.32% | +0.00% | 1.21x | 11.4 | 2026-12-02T15:43:00.698035+00:00 | Not calibrated | MODERATE 48/100 | HIGH 68/100 | Watch | WATCH |
-| 5 | CC/USD | 0.07762 | 54.574 | 56.746 | +3.48% | +0.26% | 0.65x | 6.4 | 2026-12-02T15:43:00.698035+00:00 | Not calibrated | MODERATE 57/100 | VERY_HIGH 75/100 | Watch | WATCH |
-| 6 | BILL/USD | 0.004462 | 54.404 | 58.878 | +4.64% | -0.62% | 0.86x | 9.0 | 2026-12-02T15:43:00.698035+00:00 | Not calibrated | WEAK 32/100 | VERY_HIGH 80/100 | Do nothing | WATCH |
-| 7 | ICP/USD | 1.958 | 52.758 | 36.735 | +0.82% | +0.20% | 3.28x | 10.2 | 2026-12-02T15:43:00.698035+00:00 | Not calibrated | STRONG 76/100 | HIGH 66/100 | Watch | WATCH |
-| 8 | FIL/USD | 0.5294 | 45.768 | 48.000 | +2.56% | -0.64% | 1.10x | 3.8 | 2026-12-02T15:43:00.698035+00:00 | Not calibrated | WEAK 33/100 | VERY_HIGH 73/100 | Do nothing | WATCH |
-| 9 | ATOM/USD | 1.177 | 45.558 | 30.260 | +0.27% | +0.06% | 2.62x | 12.8 | 2026-12-02T15:43:00.698035+00:00 | Not calibrated | MODERATE 63/100 | HIGH 66/100 | Watch | WATCH |
-| 10 | XAUT/USD | 3634.8 | 44.617 | 41.879 | +1.27% | -0.03% | 1.29x | 0.6 | 2026-12-02T15:43:00.698035+00:00 | Not calibrated | WEAK 32/100 | HIGH 66/100 | Do nothing | WATCH |
-| 11 | TRX/USD | 0.292229 | 44.018 | 48.186 | +1.37% | +0.06% | 0.55x | 1.3 | 2026-12-02T15:43:00.698035+00:00 | Not calibrated | WEAK 42/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 12 | WIF/USD | 0.138 | 35.074 | 33.442 | +0.88% | -0.58% | 1.45x | 7.2 | 2026-12-02T15:43:00.698035+00:00 | Not calibrated | WEAK 38/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 1 | SENT/USD | 0.02706 | 59.815 | 69.935 | +5.52% | -0.24% | 0.11x | 0.4 | 2026-12-02T15:53:59.016376+00:00 | Not calibrated | WEAK 35/100 | EXTREME 88/100 | Do nothing | WATCH |
+| 2 | BILL/USD | 0.004499 | 57.004 | 55.011 | +5.51% | +0.02% | 1.19x | 29.0 | 2026-12-02T15:53:59.016376+00:00 | Not calibrated | WEAK 44/100 | EXTREME 86/100 | Do nothing | WATCH |
+| 3 | QNT/USD | 147.57 | 51.826 | 58.181 | +2.91% | +0.19% | 0.27x | 2.7 | 2026-12-02T15:53:59.016376+00:00 | Not calibrated | MODERATE 46/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 4 | CC/USD | 0.07724 | 51.068 | 53.133 | +2.97% | +0.22% | 0.68x | 6.5 | 2026-12-02T15:53:59.016376+00:00 | Not calibrated | MODERATE 56/100 | VERY_HIGH 75/100 | Watch | WATCH |
+| 5 | MON/USD | 0.0088 | 48.868 | 47.026 | +2.09% | +0.57% | 0.90x | 22.8 | 2026-12-02T15:53:59.016376+00:00 | Not calibrated | WEAK 44/100 | VERY_HIGH 74/100 | Watch | WATCH |
+| 6 | CAP/USD | 0.094742 | 48.697 | 38.883 | +1.05% | +1.35% | 1.31x | 6.0 | 2026-12-02T15:53:59.016376+00:00 | Not calibrated | MODERATE 69/100 | HIGH 60/100 | Watch | WATCH |
+| 7 | TRX/USD | 0.29232 | 45.234 | 48.541 | +1.40% | +0.11% | 0.62x | 1.0 | 2026-12-02T15:53:59.016376+00:00 | Not calibrated | WEAK 43/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 8 | PNUT/USD | 0.02855 | 40.990 | 46.336 | +3.22% | -0.87% | 0.90x | 14.0 | 2026-12-02T15:53:59.016376+00:00 | Not calibrated | WEAK 20/100 | EXTREME 86/100 | Do nothing | WATCH |
+| 9 | UNI/USD | 4.83 | 39.531 | 36.949 | +0.38% | -0.15% | 1.33x | 4.3 | 2026-12-02T15:53:59.016376+00:00 | Not calibrated | WEAK 40/100 | HIGH 66/100 | Watch | WATCH |
+| 10 | CSPR/USD | 0.0017199 | 39.391 | 40.874 | +1.49% | -0.78% | 1.24x | 0.6 | 2026-12-02T15:53:59.016376+00:00 | Not calibrated | WEAK 30/100 | VERY_HIGH 80/100 | Do nothing | WATCH |
+| 11 | XAUT/USD | 3635.3 | 38.171 | 42.090 | +1.28% | +0.11% | 0.55x | 0.3 | 2026-12-02T15:53:59.016376+00:00 | Not calibrated | WEAK 39/100 | VERY_HIGH 75/100 | Watch | WATCH |
+| 12 | FARTCOIN/USD | 0.08396 | 34.327 | 30.121 | +0.36% | +0.04% | 1.40x | 10.7 | 2026-12-02T15:53:59.016376+00:00 | Not calibrated | MODERATE 47/100 | HIGH 66/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | SENT/USD | 66.894 | 0.026948 | +0.09% | 0.20x |
-| 2 | QNT/USD | 60.865 | 148.41 | +0.68% | 1.03x |
-| 3 | BILL/USD | 58.878 | 0.004462 | -0.62% | 0.86x |
-| 4 | CC/USD | 56.746 | 0.07762 | +0.26% | 0.65x |
-| 5 | MON/USD | 54.196 | 0.00882 | +0.00% | 1.21x |
-| 6 | PNUT/USD | 49.405 | 0.02867 | -0.66% | 4.39x |
-| 7 | TRX/USD | 48.186 | 0.292229 | +0.06% | 0.55x |
-| 8 | FIL/USD | 48.000 | 0.5294 | -0.64% | 1.10x |
-| 9 | XAUT/USD | 41.879 | 3634.8 | -0.03% | 1.29x |
-| 10 | ICP/USD | 36.735 | 1.958 | +0.20% | 3.28x |
-| 11 | WIF/USD | 33.442 | 0.138 | -0.58% | 1.45x |
-| 12 | ATOM/USD | 30.260 | 1.177 | +0.06% | 2.62x |
+| 1 | SENT/USD | 69.935 | 0.02706 | -0.24% | 0.11x |
+| 2 | QNT/USD | 58.181 | 147.57 | +0.19% | 0.27x |
+| 3 | BILL/USD | 55.011 | 0.004499 | +0.02% | 1.19x |
+| 4 | CC/USD | 53.133 | 0.07724 | +0.22% | 0.68x |
+| 5 | TRX/USD | 48.541 | 0.29232 | +0.11% | 0.62x |
+| 6 | MON/USD | 47.026 | 0.0088 | +0.57% | 0.90x |
+| 7 | PNUT/USD | 46.336 | 0.02855 | -0.87% | 0.90x |
+| 8 | XAUT/USD | 42.090 | 3635.3 | +0.11% | 0.55x |
+| 9 | CSPR/USD | 40.874 | 0.0017199 | -0.78% | 1.24x |
+| 10 | CAP/USD | 38.883 | 0.094742 | +1.35% | 1.31x |
+| 11 | UNI/USD | 36.949 | 4.83 | -0.15% | 1.33x |
+| 12 | FARTCOIN/USD | 30.121 | 0.08396 | +0.04% | 1.40x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -60,8 +60,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2746; predictions: 25018; observations: 1665142.
-- Matured sampled outcomes across 1/6/24/48h: 68746; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 2747; predictions: 25030; observations: 1665753.
+- Matured sampled outcomes across 1/6/24/48h: 68782; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 327 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -77,31 +77,33 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 46917281714 · **Generation:** 2746 · **Legacy run:** 46917281714
-**Main quote time:** 2026-12-02T15:43:07.476659+00:00 · **Legacy report time:** 2026-12-02T15:44:07.813461+00:00
+**Writer:** 46919312300 · **Generation:** 2747 · **Legacy run:** 46919312300
+**Main quote time:** 2026-12-02T15:54:08.695800+00:00 · **Legacy report time:** 2026-12-02T15:55:23.325722+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | QNT/USD ⭐ | 148.41 | 64.53 | +0.68% | 1.03x | STRONG 77/100 | HIGH 62/100 | Watch |
-| 2 | PNUT/USD | 0.02867 | 61.12 | -0.66% | 4.39x | MODERATE 56/100 | VERY_HIGH 79/100 | Watch |
-| 3 | SENT/USD | 0.026948 | 59.38 | +0.09% | 0.20x | MODERATE 50/100 | VERY_HIGH 82/100 | Watch |
-| 4 | MON/USD | 0.00882 | 56.26 | +0.00% | 1.21x | MODERATE 48/100 | HIGH 68/100 | Watch |
-| 5 | CC/USD | 0.07762 | 54.57 | +0.26% | 0.65x | MODERATE 57/100 | VERY_HIGH 75/100 | Watch |
-| 6 | BILL/USD | 0.004462 | 54.40 | -0.62% | 0.86x | WEAK 32/100 | VERY_HIGH 80/100 | Do nothing |
-| 7 | ICP/USD | 1.958 | 52.76 | +0.20% | 3.28x | STRONG 76/100 | HIGH 66/100 | Watch |
-| 8 | FIL/USD | 0.5294 | 45.77 | -0.64% | 1.10x | WEAK 33/100 | VERY_HIGH 73/100 | Do nothing |
-| 9 | ATOM/USD | 1.177 | 45.56 | +0.06% | 2.62x | MODERATE 63/100 | HIGH 66/100 | Watch |
-| 10 | XAUT/USD | 3634.8 | 44.62 | -0.03% | 1.29x | WEAK 32/100 | HIGH 66/100 | Do nothing |
-| 11 | TRX/USD | 0.292229 | 44.02 | +0.06% | 0.55x | WEAK 42/100 | VERY_HIGH 70/100 | Watch |
-| 12 | WIF/USD | 0.138 | 35.07 | -0.58% | 1.45x | WEAK 38/100 | VERY_HIGH 73/100 | Watch |
+| 1 | SENT/USD | 0.02706 | 59.82 | -0.24% | 0.11x | WEAK 35/100 | EXTREME 88/100 | Do nothing |
+| 2 | BILL/USD ⭐ | 0.004499 | 57.00 | +0.02% | 1.19x | MODERATE 54/100 | EXTREME 86/100 | Do nothing |
+| 3 | QNT/USD | 147.57 | 51.83 | +0.19% | 0.27x | MODERATE 46/100 | VERY_HIGH 70/100 | Watch |
+| 4 | CC/USD | 0.07724 | 51.07 | +0.22% | 0.68x | MODERATE 56/100 | VERY_HIGH 75/100 | Watch |
+| 5 | MON/USD | 0.0088 | 48.87 | +0.57% | 0.90x | WEAK 44/100 | VERY_HIGH 74/100 | Watch |
+| 6 | CAP/USD | 0.094742 | 48.70 | +1.35% | 1.31x | MODERATE 69/100 | HIGH 60/100 | Watch |
+| 7 | TRX/USD | 0.29232 | 45.23 | +0.11% | 0.62x | WEAK 43/100 | VERY_HIGH 70/100 | Watch |
+| 8 | PNUT/USD | 0.02855 | 40.99 | -0.87% | 0.90x | WEAK 20/100 | EXTREME 86/100 | Do nothing |
+| 9 | UNI/USD | 4.83 | 39.53 | -0.15% | 1.33x | WEAK 40/100 | HIGH 66/100 | Watch |
+| 10 | CSPR/USD | 0.0017199 | 39.39 | -0.78% | 1.24x | WEAK 30/100 | VERY_HIGH 80/100 | Do nothing |
+| 11 | XAUT/USD | 3635.3 | 38.17 | +0.11% | 0.55x | WEAK 39/100 | VERY_HIGH 75/100 | Watch |
+| 12 | FARTCOIN/USD | 0.08396 | 34.33 | +0.04% | 1.40x | MODERATE 47/100 | HIGH 66/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | QNT/USD ⭐ | 148.4 | 71.45 | +0.68% | 1.03x | 6186 | STRONG 81/100 | HIGH 62/100 | Watch |
+| 1 | BILL/USD ⭐ | 0.004498 | 69.73 | +0.69% | 1.35x | 2123 | STRONG 85/100 | VERY_HIGH 73/100 | Watch |
+| 2 | VVV/USD | 25.019 | 56.14 | +0.56% | 3.61x | 4522 | STRONG 83/100 | HIGH 55/100 | Watch |
+| 3 | ETH/USD | 1663.34 | 51.34 | +0.24% | 1.37x | 41980 | STRONG 71/100 | HIGH 55/100 | Watch |
 
-**Same-run overlap:** QNT/USD
+**Same-run overlap:** BILL/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
