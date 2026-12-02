@@ -44,6 +44,10 @@ on:
       - 'paper_pov/public_ledger_learning.py'
       - 'paper_pov/market_wide_learning.py'
       - 'paper_pov/learning_retention.py'
+      - 'paper_pov/learning_checkpoint_discovery.py'
+      - 'paper_pov/test_learning_checkpoint_discovery.py'
+      - 'paper_pov/shadow_watch_delivery.py'
+      - 'paper_pov/test_shadow_watch_delivery.py'
       - 'paper_pov/approved_market_bootstrap.py'
       - 'paper_pov/test_learning_retention.py'
       - 'paper_pov/test_market_wide_learning.py'
@@ -304,7 +308,7 @@ jobs:
           fi
           python -m paper_pov.approved_market_bootstrap verify --marker docs/market-wide-bootstrap-20261119.json
       - name: Focused market learning acceptance
-        run: python -m unittest paper_pov.test_market_wide_learning paper_pov.test_learning_retention paper_pov.test_shadow_watch_delivery -v
+        run: python -m unittest paper_pov.test_market_wide_learning paper_pov.test_learning_retention paper_pov.test_learning_checkpoint_discovery paper_pov.test_shadow_watch_delivery -v
       - name: Select latest persisted public paper ledger
         env:
           REQUESTED_RUN: ${{ inputs.paper_run_id }}
@@ -353,26 +357,9 @@ jobs:
           mkdir -p evidence/market-prior
           # Normal ancestry is branch-isolated. Main has one explicit research
           # bootstrap receipt; it never searches arbitrary PR artifacts.
-          prior_run=""
           prior_prefix="market-wide-learning-continuity-$LEARNING_SCOPE-"
           prior_branch="$LEARNING_BRANCH"
-          while read -r candidate; do
-            test -n "$candidate" || continue
-            # A completed market-wide job owns the checkpoint. Other parallel
-            # research jobs may still be running; don't lose this state.
-            jobs=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$candidate/jobs?per_page=100")
-            owner=$(jq -r '[.jobs[] | select(.name=="market-wide-shadow-learning") | .status+":"+(.conclusion//"")] | first // empty' <<< "$jobs")
-            if [ "$owner" = "completed:success" ]; then
-              prior_run="$candidate"
-              break
-            fi
-            # Old-format PR artifacts predate extraction into the separate job.
-            if [ -z "$owner" ] && [ "$LEARNING_SCOPE" = "pr" ] && [ "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$candidate" --jq '.status + ":" + (.conclusion // "")')" = "completed:success" ]; then
-              prior_run="$candidate"
-              break
-            fi
-          done < <(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --paginate \
-            --jq '.artifacts[] | select(.expired == false and (.name | startswith("market-wide-learning-continuity-"))) | [.workflow_run.head_branch,.workflow_run.id,.name] | @tsv' | awk -v branch="$LEARNING_BRANCH" -v prefix="$prior_prefix" '$1 == branch && index($3,prefix)==1 {print $2}' | sort -unr)
+          prior_run=$(python -m paper_pov.learning_checkpoint_discovery learning "$LEARNING_BRANCH")
           restored=false
           if [ "$LEARNING_SCOPE" = "main" ] && [ "$ALLOW_MAIN_BOOTSTRAP" = "true" ] && [ -n "$prior_run" ]; then
             echo "::error::Main checkpoint already exists; bootstrap cannot replace it"
@@ -508,16 +495,11 @@ jobs:
           fi
           python -c 'import json; d=json.load(open("evidence/historical-compact/strict-training-seed/manifest.json")); assert d["digest"]=="98059c9e5019a125202ccbe71dcc23cfeed60f88587a3bb4332d9c1a0e67b6e5"'
           mkdir -p evidence/historical-trades
-          trade_run=""
           learning_branch=${GITHUB_HEAD_REF:-${GITHUB_REF_NAME}}
-          while read -r candidate; do
-            test -n "$candidate" || continue
-            owner=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$candidate/jobs?per_page=100" --jq '.jobs[] | select(.name=="historical-trade-recovery-pilot") | .status+":"+(.conclusion//"")')
-            if [ "$owner" = "completed:success" ]; then
-              trade_run="$candidate"
-              break
-            fi
-          done < <(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --paginate --jq '.artifacts[] | select(.expired==false and (.name|startswith("historical-trade-batch-"))) | [.workflow_run.head_branch,.workflow_run.id] | @tsv' | awk -v branch="$learning_branch" '$1 == branch {print $2}' | sort -unr)
+          if ! trade_run=$(python -m paper_pov.learning_checkpoint_discovery trades "$learning_branch" --include-current); then
+            echo "::warning::Historical research discovery failed; strict training continues without optional research"
+            trade_run=""
+          fi
           # Historical trades are separate research, not an input to the strict
           # fit. Do not stop continuous strict training when research expires.
           trade_args=()
@@ -728,14 +710,7 @@ jobs:
           )
           gh run download "$RUN_ID" -n "public-paper-ledger-$RUN_ID" -D evidence/trades-ledger
           (cd evidence/trades-ledger && sha256sum -c SHA256SUMS)
-          prior=""
-          while read -r candidate; do
-            owner=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$candidate/jobs?per_page=100" --jq '.jobs[]|select(.name=="historical-trade-recovery-pilot")|.status+":"+(.conclusion//"")')
-            if [ "$owner" = "completed:success" ]; then
-              prior="$candidate"
-              break
-            fi
-          done < <(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --paginate --jq '.artifacts[] | select(.expired==false and (.name|startswith("historical-trade-batch-"))) | [.workflow_run.head_branch,.workflow_run.id] | @tsv' | awk -v branch="$PR_BRANCH" '$1 == branch {print $2}' | sort -unr)
+          prior=$(python -m paper_pov.learning_checkpoint_discovery trades "$PR_BRANCH")
           if [ -n "$prior" ]; then
             gh run download "$prior" -n "historical-trade-batch-$prior" -D evidence/trades-prior
             args=(--prior evidence/trades-prior)
@@ -763,91 +738,70 @@ jobs:
           retention-days: 90
 
   stage-learning-durable-backup:
+    # The one-time staging/publishing operation completed and remote bytes were
+    # read back in run 44666481725, job 136056898120. Reuse that immutable
+    # approved release instead of reconstructing it on every research PR.
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 5
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Reuse an already staged identical backup
-        id: reuse
+      - name: Authenticate already published immutable research backup
         run: |
           set -euo pipefail
-          echo "reuse=false" >> "$GITHUB_OUTPUT"
-          # A successful immutable backup is sufficient for this pinned set.
-          old=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --jq '.artifacts[]|select(.expired==false and .name=="market-wide-durable-backup-44244937090-v1")|.workflow_run.id' | sed -n '1p')
-          if [ -n "$old" ]; then
-            status=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$old/jobs?per_page=100" --jq '.jobs[]|select(.name=="stage-learning-durable-backup")|.status+":"+(.conclusion//"")')
-            if [ "$status" = "completed:success" ]; then
-              echo "reuse=true" >> "$GITHUB_OUTPUT"
-              echo "DURABLE_BACKUP_STAGED_PRIOR_RUN=$old"
-            fi
-          fi
-      - name: Stage exact verified historical and current learning evidence
-        if: steps.reuse.outputs.reuse != 'true'
-        run: |
-          set -euo pipefail
-          mkdir -p backup/{q2,q3,november,compact,live,trades,verify}
-          gh run download 44220694310 -n market-wide-q2-9caa513fe54a2e31559b1b8dc4eb61be771c04c7eb944c8cd02237ee9291224c -D backup/q2
-          (cd backup/q2 && sha256sum -c Q2-MARKET-WIDE-SHA256SUMS)
-          gh run download 44220694272 -n kraken-q3-frozen-48h-shadow-44220694272 -D backup/q3
-          (cd backup/q3 && sha256sum -c MARKET-WIDE-SHA256SUMS)
-          gh run download 44227877790 -n post-q3-observed-recovery-44227877790 -D backup/november
-          (cd backup/november && sha256sum -c POST-Q3-SHA256SUMS)
-          printf '%s\n' \
-            '8c4d7e86d170b17a7a6a3d4ebf9fae1d5cd5f4844f5b1c33a1605f0650823d63  backup/q2/q2-market-wide-cohorts.jsonl.gz' \
-            '5d883b8252b7a0a3186296801c3293060198481a13c67d0a384e9a41818241e5  backup/q3/market-wide-cohorts.jsonl.gz' \
-            '287a405ba7f99c61df3075737e24e3f24e30137a9c45fbcee1671f257b35474c  backup/november/post-q3-cohorts.jsonl.gz' | sha256sum -c -
-          gh run download 44244545891 -n market-wide-strict-seed-44244545891 -D backup/compact
-          python -m paper_pov.learning_retention pack-seed --directory backup/compact/strict-training-seed --archive backup/market-wide-strict-seed.tar.gz
-          python -m paper_pov.learning_retention unpack-seed --archive backup/market-wide-strict-seed.tar.gz --directory backup/verify/strict-training-seed
-          python -c 'import json; d=json.load(open("backup/verify/strict-training-seed/manifest.json")); assert d["digest"]=="98059c9e5019a125202ccbe71dcc23cfeed60f88587a3bb4332d9c1a0e67b6e5"'
-          test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/44244937090" --jq '.status + ":" + (.conclusion // "") + ":" + .head_sha')" = "completed:success:fa9911d6fa5feb635ced2a27e31ae2af08110d0a"
-          gh run download 44244937090 -n market-wide-learning-continuity-pr-44244937090 -D backup/live
-          gh run download 44244937090 -n historical-trade-batch-44244937090 -D backup/trades
-          python -m paper_pov.learning_retention restore --directory backup/live/market-state-checkpoint --state backup/verify/state.json
+          mkdir -p durable-stage
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/market-wide-research-v1" > durable-stage/release.json
           python - <<'PY'
           import json
           from pathlib import Path
-          from paper_pov.shadow_learning_evidence import canonical_digest
-          from paper_pov.historical_trade_batch import verified_trade_cohorts
-          state=json.load(open("backup/verify/state.json"))
-          receipt=json.load(open("backup/live/market-wide-learning-receipt.json"))
-          assert receipt["digest"]==canonical_digest({k:v for k,v in receipt.items() if k!="digest"})
-          assert receipt["state_digest"]==state["digest"] and receipt["ledger_generation"]==state["ledger_generation"]
-          receipts=list(verified_trade_cohorts(Path("backup/trades")))
-          print("BACKUP_RESTORE_VERIFIED",state["ledger_generation"],len(state["anchors"]),len(state["shadow_predictions"]),len(receipts))
+          release=json.loads(Path("durable-stage/release.json").read_text())
+          assert release["tag_name"]=="market-wide-research-v1" and release["draft"] is False
+          expected={
+              "market-wide-research-backup.tar.gz":(770255893,153456293,"aefc1fe3a2756d9b730d8ab30ce2159e7962668458f762e0dae980a7bc604c5d"),
+              "market-wide-strict-seed.tar.gz":(770255679,17548705,"177851f0929de8a015355641419097197b0fa9867a7b0516619422c1fd31434f"),
+              "SHA256SUMS":(770256486,198,"ed43d98431b0ca5f88be7cd21f53c41e0202ae2b35fa99f8dce5eacd1ff8e7e4"),
+          }
+          for name,(asset_id,size,digest) in expected.items():
+              matches=[a for a in release["assets"] if a["name"]==name]
+              assert len(matches)==1, name
+              a=matches[0]
+              assert (a["id"],a["size"],a["digest"],a["state"])==(asset_id,size,"sha256:"+digest,"uploaded"),name
+          receipt={"status":"EXACT_PREVIOUSLY_READBACK_VERIFIED_RELEASE_ASSETS",
+                   "release_tag":release["tag_name"],"original_readback_run":44666481725,
+                   "original_readback_job":136056898120,"assets":expected}
+          Path("durable-stage/reuse-receipt.json").write_text(json.dumps(receipt,sort_keys=True))
           PY
-          cp docs/market-wide-learning-retention.md backup/RECOVERY.md
-          rm -r backup/verify backup/compact
-          mkdir -p durable-stage
-          cp backup/market-wide-strict-seed.tar.gz durable-stage/
-          cd backup
-          find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS
-          sha256sum -c SHA256SUMS >/dev/null
-          tar -czf ../durable-stage/market-wide-research-backup.tar.gz .
-          cd ../durable-stage
-          sha256sum market-wide-strict-seed.tar.gz market-wide-research-backup.tar.gz > SHA256SUMS
-          sha256sum -c SHA256SUMS
-          mkdir -p /tmp/learning-backup-readback
-          tar -xzf market-wide-research-backup.tar.gz -C /tmp/learning-backup-readback
-          (cd /tmp/learning-backup-readback && sha256sum -c SHA256SUMS >/dev/null)
-          echo "DURABLE_BACKUP_LOCAL_READBACK_VERIFIED"
-      - name: Retain staged backup for owner-approved durable publication
-        if: steps.reuse.outputs.reuse != 'true'
+          # Read the original small checksum manifest back; the immutable asset
+          # IDs, lengths and server SHA256 above must match the original release.
+          gh release download market-wide-research-v1 --repo "$GITHUB_REPOSITORY" --pattern SHA256SUMS --dir durable-stage
+          printf '%s  %s\n' ed43d98431b0ca5f88be7cd21f53c41e0202ae2b35fa99f8dce5eacd1ff8e7e4 durable-stage/SHA256SUMS | sha256sum -c -
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          receipt=json.loads(Path("durable-stage/reuse-receipt.json").read_text())
+          expected={name:row[2] for name,row in receipt["assets"].items() if name!="SHA256SUMS"}
+          actual={}
+          for line in Path("durable-stage/SHA256SUMS").read_text().splitlines():
+              digest,name=line.split(maxsplit=1)
+              name=name.strip().removeprefix("*")
+              assert name not in actual
+              actual[name]=digest
+          assert actual==expected
+          print("DURABLE_BACKUP_PREVIOUS_VERIFIED_RELEASE_REUSED",json.dumps(receipt,sort_keys=True))
+          PY
+      - name: Preserve exact release reuse evidence
         uses: actions/upload-artifact@v4
         with:
-          name: market-wide-durable-backup-44244937090-v1
-          path: durable-stage/
+          name: market-wide-durable-backup-reuse-${{ github.run_id }}
+          path: |
+            durable-stage/reuse-receipt.json
+            durable-stage/SHA256SUMS
           if-no-files-found: error
           retention-days: 90
-          compression-level: 0
 
   retain-main-learning-durable-checkpoint:
     # At most one verified daily research archive on ordinary writer dispatch; explicit opt-out supported. No canonical ledger writes.
