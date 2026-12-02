@@ -44,6 +44,8 @@ on:
       - 'paper_pov/public_ledger_learning.py'
       - 'paper_pov/market_wide_learning.py'
       - 'paper_pov/learning_retention.py'
+      - 'paper_pov/learning_checkpoint_discovery.py'
+      - 'paper_pov/test_learning_checkpoint_discovery.py'
       - 'paper_pov/approved_market_bootstrap.py'
       - 'paper_pov/test_learning_retention.py'
       - 'paper_pov/test_market_wide_learning.py'
@@ -304,7 +306,7 @@ jobs:
           fi
           python -m paper_pov.approved_market_bootstrap verify --marker docs/market-wide-bootstrap-20261119.json
       - name: Focused market learning acceptance
-        run: python -m unittest paper_pov.test_market_wide_learning paper_pov.test_learning_retention -v
+        run: python -m unittest paper_pov.test_market_wide_learning paper_pov.test_learning_retention paper_pov.test_learning_checkpoint_discovery -v
       - name: Select latest persisted public paper ledger
         env:
           REQUESTED_RUN: ${{ inputs.paper_run_id }}
@@ -353,26 +355,9 @@ jobs:
           mkdir -p evidence/market-prior
           # Normal ancestry is branch-isolated. Main has one explicit research
           # bootstrap receipt; it never searches arbitrary PR artifacts.
-          prior_run=""
           prior_prefix="market-wide-learning-continuity-$LEARNING_SCOPE-"
           prior_branch="$LEARNING_BRANCH"
-          while read -r candidate; do
-            test -n "$candidate" || continue
-            # A completed market-wide job owns the checkpoint. Other parallel
-            # research jobs may still be running; don't lose this state.
-            jobs=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$candidate/jobs?per_page=100")
-            owner=$(jq -r '[.jobs[] | select(.name=="market-wide-shadow-learning") | .status+":"+(.conclusion//"")] | first // empty' <<< "$jobs")
-            if [ "$owner" = "completed:success" ]; then
-              prior_run="$candidate"
-              break
-            fi
-            # Old-format PR artifacts predate extraction into the separate job.
-            if [ -z "$owner" ] && [ "$LEARNING_SCOPE" = "pr" ] && [ "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$candidate" --jq '.status + ":" + (.conclusion // "")')" = "completed:success" ]; then
-              prior_run="$candidate"
-              break
-            fi
-          done < <(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --paginate \
-            --jq '.artifacts[] | select(.expired == false and (.name | startswith("market-wide-learning-continuity-"))) | [.workflow_run.head_branch,.workflow_run.id,.name] | @tsv' | awk -v branch="$LEARNING_BRANCH" -v prefix="$prior_prefix" '$1 == branch && index($3,prefix)==1 {print $2}' | sort -unr)
+          prior_run=$(python -m paper_pov.learning_checkpoint_discovery learning "$LEARNING_BRANCH")
           restored=false
           if [ "$LEARNING_SCOPE" = "main" ] && [ "$ALLOW_MAIN_BOOTSTRAP" = "true" ] && [ -n "$prior_run" ]; then
             echo "::error::Main checkpoint already exists; bootstrap cannot replace it"
@@ -503,16 +488,11 @@ jobs:
           fi
           python -c 'import json; d=json.load(open("evidence/historical-compact/strict-training-seed/manifest.json")); assert d["digest"]=="98059c9e5019a125202ccbe71dcc23cfeed60f88587a3bb4332d9c1a0e67b6e5"'
           mkdir -p evidence/historical-trades
-          trade_run=""
           learning_branch=${GITHUB_HEAD_REF:-${GITHUB_REF_NAME}}
-          while read -r candidate; do
-            test -n "$candidate" || continue
-            owner=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$candidate/jobs?per_page=100" --jq '.jobs[] | select(.name=="historical-trade-recovery-pilot") | .status+":"+(.conclusion//"")')
-            if [ "$owner" = "completed:success" ]; then
-              trade_run="$candidate"
-              break
-            fi
-          done < <(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --paginate --jq '.artifacts[] | select(.expired==false and (.name|startswith("historical-trade-batch-"))) | [.workflow_run.head_branch,.workflow_run.id] | @tsv' | awk -v branch="$learning_branch" '$1 == branch {print $2}' | sort -unr)
+          if ! trade_run=$(python -m paper_pov.learning_checkpoint_discovery trades "$learning_branch" --include-current); then
+            echo "::warning::Historical research discovery failed; strict training continues without optional research"
+            trade_run=""
+          fi
           # Historical trades are separate research, not an input to the strict
           # fit. Do not stop continuous strict training when research expires.
           trade_args=()
@@ -720,14 +700,7 @@ jobs:
           )
           gh run download "$RUN_ID" -n "public-paper-ledger-$RUN_ID" -D evidence/trades-ledger
           (cd evidence/trades-ledger && sha256sum -c SHA256SUMS)
-          prior=""
-          while read -r candidate; do
-            owner=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$candidate/jobs?per_page=100" --jq '.jobs[]|select(.name=="historical-trade-recovery-pilot")|.status+":"+(.conclusion//"")')
-            if [ "$owner" = "completed:success" ]; then
-              prior="$candidate"
-              break
-            fi
-          done < <(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?per_page=100" --paginate --jq '.artifacts[] | select(.expired==false and (.name|startswith("historical-trade-batch-"))) | [.workflow_run.head_branch,.workflow_run.id] | @tsv' | awk -v branch="$PR_BRANCH" '$1 == branch {print $2}' | sort -unr)
+          prior=$(python -m paper_pov.learning_checkpoint_discovery trades "$PR_BRANCH")
           if [ -n "$prior" ]; then
             gh run download "$prior" -n "historical-trade-batch-$prior" -D evidence/trades-prior
             args=(--prior evidence/trades-prior)
