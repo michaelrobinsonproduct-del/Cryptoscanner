@@ -1,6 +1,6 @@
 import unittest
 from datetime import datetime, timedelta, timezone
-from paper_pov.early_objective_shadow import early_label, interaction_features, learned_replay, historical_context
+from paper_pov.early_objective_shadow import early_label, interaction_features, learned_replay, historical_context, common_event_metrics
 
 
 class EarlyObjectiveTests(unittest.TestCase):
@@ -63,3 +63,31 @@ class EarlyObjectiveTests(unittest.TestCase):
         self.assertFalse(report["production_applied"])
         with self.assertRaisesRegex(ValueError,"purge"):
             learned_replay(rows,outcomes,[],training_end_utc=at(3),holdout_start_utc=at(4))
+
+    def test_common_event_replay_counts_unique_early_opportunities(self):
+        start=datetime(2026,1,1,tzinfo=timezone.utc)
+        at=lambda h:(start+timedelta(hours=h)).isoformat()
+        def p(key,pair,h):
+            return dict(prediction_id=key,pair=pair,entry_utc=at(h),features=self.features())
+        def o(h):
+            return dict(coverage_complete=True,hit=True,observed_crossing_candle_close_utc=at(h))
+        a,b,c,d,e,f,g=[p(*args) for args in (("a","A",0),("b","A",1),("c","B",1),
+                  ("d","D",0),("e","E",2),("f","F",2),("g","G",3))]
+        labels={"a":o(5),"b":o(5.5),"c":o(10),"d":dict(coverage_complete=True,hit=False),
+                "e":dict(coverage_complete=False,hit=None),"f":o(2.05),"g":o(8)}
+        batches=[([a,d],{"baseline":["a"],"learned":["d"]}),
+                 ([b,c],{"baseline":["b"],"learned":["c"]}),
+                 ([e,f],{"baseline":["e"],"learned":["f"]}),
+                 ([g],{"baseline":["g"]})]
+        r=common_event_metrics(batches,labels,("baseline","learned"))
+        self.assertEqual(r["common_batches"],3)
+        self.assertEqual(r["excluded_batches_missing_model"],1)
+        self.assertEqual(r["known_events"],3)
+        self.assertEqual(r["early_opportunities"],2)
+        self.assertEqual(r["metrics"]["baseline"]["detected_events"],1)
+        self.assertEqual(r["metrics"]["baseline"]["early_events"],1)
+        self.assertEqual(r["metrics"]["baseline"]["unknown_alerts"],1)
+        self.assertEqual(r["metrics"]["learned"]["known_false_alerts"],1)
+        self.assertEqual(r["metrics"]["learned"]["detected_events"],1)
+        self.assertEqual(r["metrics"]["learned"]["missed_early_opportunities"],1)
+        self.assertFalse(r["measured_lift_verified"])
