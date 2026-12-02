@@ -25,7 +25,7 @@ concurrency:
 jobs:
   synthetic-contracts:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
@@ -56,7 +56,7 @@ jobs:
       - name: Independently fetch and audit current public ledger (read-only)
         run: |
           set -euo pipefail
-          python -m paper_pov.git_ledger_fetch
+          python -m paper_pov.git_ledger_fetch --fetch-timeout 600
           LEDGER_COMMIT="$(git rev-parse refs/remotes/origin/paper-proof-ledger)"
           python -m paper_pov.segmented_repository export-git --repository . --commit "${LEDGER_COMMIT}" --output /tmp/public-paper-ledger.json
           # Audit immutable first-parent *ledger generations*, not Git commits.

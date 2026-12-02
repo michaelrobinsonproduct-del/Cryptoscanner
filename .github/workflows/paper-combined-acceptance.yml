@@ -13,7 +13,7 @@ concurrency:
 jobs:
   combined-acceptance:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
@@ -43,7 +43,7 @@ jobs:
       - name: Independently verify latest real remote ledger without writing
         run: |
           set -euo pipefail
-          python -m paper_pov.git_ledger_fetch
+          python -m paper_pov.git_ledger_fetch --fetch-timeout 600
           LEDGER_COMMIT="$(git rev-parse refs/remotes/origin/paper-proof-ledger)"
           python -m paper_pov.segmented_repository export-git --repository . --commit "${LEDGER_COMMIT}" --output /tmp/public-paper-ledger.json
           mkdir -p paper_pov/acceptance
