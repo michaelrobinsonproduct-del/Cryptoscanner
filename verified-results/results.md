@@ -2,12 +2,12 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-02T01:53:00.480857+00:00
+**UTC as-of:** 2026-12-02T02:03:09.055136+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46790275004
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46791588026
 **Source SHA:** 0555c102ce5305a705807175b4bc5a0d194b6f54
-**Previous ledger commit:** b61054ce7f07cb29d27c4eb804c5000bf2994c58 (atomic ledger/results publication)
-**Ledger generation:** 2666 (remote push/readback verified)
+**Previous ledger commit:** 0f4c23f7d2bafd8437249e1a6ef6fe77bcae7ff8 (atomic ledger/results publication)
+**Ledger generation:** 2667 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 6s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 629; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 611; valid market observations: 611; OHLC screened: 17.
@@ -16,31 +16,31 @@
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | XMR/USD | 390.6 | 53.265 | 56.692 | +0.63% | +0.53% | 0.39x | 5.4 | 2026-12-02T01:52:54.182239+00:00 | Not calibrated | MODERATE 57/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 2 | PIEVERSE/USD | 2.9167 | 43.704 | 36.207 | +2.76% | +1.67% | 0.91x | 37.7 | 2026-12-02T01:52:54.182239+00:00 | Not calibrated | WEAK 37/100 | VERY_HIGH 79/100 | Watch | WATCH |
-| 3 | TRX/USD | 0.289178 | 43.398 | 47.150 | +0.31% | +0.09% | 0.58x | 0.0 | 2026-12-02T01:52:54.182239+00:00 | Not calibrated | WEAK 42/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 4 | SKY/USD | 0.05139 | 42.554 | 39.772 | +1.20% | -0.25% | 1.40x | 7.8 | 2026-12-02T01:52:54.182239+00:00 | Not calibrated | WEAK 41/100 | HIGH 66/100 | Watch | WATCH |
-| 5 | WLFI/USD | 0.0148 | 41.804 | 55.293 | +4.01% | -1.60% | 0.45x | 20.3 | 2026-12-02T01:52:54.182239+00:00 | Not calibrated | WEAK 16/100 | EXTREME 92/100 | Do nothing | WATCH |
-| 6 | AKE/USD | 0.00095059 | 41.748 | 38.581 | +2.06% | +1.35% | 0.64x | 21.6 | 2026-12-02T01:52:54.182239+00:00 | Not calibrated | WEAK 41/100 | EXTREME 87/100 | Do nothing | WATCH |
-| 7 | CSPR/USD | 0.0017408 | 39.301 | 43.845 | +2.72% | -1.16% | 1.13x | 12.1 | 2026-12-02T01:52:54.182239+00:00 | Not calibrated | WEAK 25/100 | EXTREME 90/100 | Do nothing | WATCH |
-| 8 | DRV/USD | 0.42231 | 29.029 | 26.846 | +1.19% | +0.79% | 0.82x | 43.0 | 2026-12-02T01:52:54.182239+00:00 | Not calibrated | WEAK 30/100 | VERY_HIGH 84/100 | Do nothing | WATCH |
-| 9 | BILL/USD | 0.004288 | 22.802 | 25.593 | +0.56% | +0.42% | 0.51x | 18.7 | 2026-12-02T01:52:54.182239+00:00 | Not calibrated | WEAK 36/100 | EXTREME 88/100 | Do nothing | WATCH |
-| 10 | SYRUP/USD | 0.07477 | 22.771 | 28.533 | +0.46% | +0.03% | 0.41x | 13.4 | 2026-12-02T01:52:54.182239+00:00 | Not calibrated | WEAK 26/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
+| 1 | WLFI/USD | 0.01518 | 77.834 | 72.680 | +6.68% | +0.87% | 1.08x | 19.7 | 2026-12-02T02:03:03.090797+00:00 | Not calibrated | MODERATE 69/100 | HIGH 68/100 | Watch | WATCH |
+| 2 | ZEUS/USD | 0.00544 | 65.249 | 70.781 | +7.94% | +0.00% | 0.45x | 18.3 | 2026-12-02T02:03:03.090797+00:00 | Not calibrated | MODERATE 48/100 | VERY_HIGH 81/100 | Watch | WATCH |
+| 3 | TRUMP/USD | 0.83 | 55.834 | 59.837 | +0.78% | +0.13% | 0.53x | 1.2 | 2026-12-02T02:03:03.090797+00:00 | Not calibrated | MODERATE 48/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 4 | XMR/USD | 390.81 | 49.999 | 55.663 | +0.68% | +0.03% | 0.42x | 8.2 | 2026-12-02T02:03:03.090797+00:00 | Not calibrated | MODERATE 45/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 5 | TRX/USD | 0.289817 | 47.920 | 48.309 | +0.53% | -0.03% | 0.97x | 0.0 | 2026-12-02T02:03:03.090797+00:00 | Not calibrated | WEAK 29/100 | HIGH 68/100 | Do nothing | WATCH |
+| 6 | DRV/USD | 0.41999 | 37.688 | 38.054 | +0.63% | -0.07% | 1.00x | 12.6 | 2026-12-02T02:03:03.090797+00:00 | Not calibrated | WEAK 19/100 | VERY_HIGH 74/100 | Do nothing | WATCH |
+| 7 | PIEVERSE/USD | 2.9048 | 36.618 | 41.034 | +2.34% | +0.77% | 0.18x | 22.1 | 2026-12-02T02:03:03.090797+00:00 | Not calibrated | WEAK 38/100 | EXTREME 87/100 | Do nothing | WATCH |
+| 8 | SYRUP/USD | 0.07471 | 29.251 | 29.281 | +0.38% | +0.39% | 0.80x | 10.7 | 2026-12-02T02:03:03.090797+00:00 | Not calibrated | WEAK 40/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 9 | CSPR/USD | 0.0017263 | 20.614 | 34.309 | +1.86% | -2.53% | 0.89x | 19.2 | 2026-12-02T02:03:03.090797+00:00 | Not calibrated | WEAK 10/100 | EXTREME 90/100 | Do nothing | WATCH |
+| 10 | AKE/USD | 0.00093482 | 17.086 | 16.799 | +0.37% | +0.54% | 0.76x | 41.3 | 2026-12-02T02:03:03.090797+00:00 | Not calibrated | WEAK 24/100 | EXTREME 89/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | XMR/USD | 56.692 | 390.6 | +0.53% | 0.39x |
-| 2 | WLFI/USD | 55.293 | 0.0148 | -1.60% | 0.45x |
-| 3 | TRX/USD | 47.150 | 0.289178 | +0.09% | 0.58x |
-| 4 | CSPR/USD | 43.845 | 0.0017408 | -1.16% | 1.13x |
-| 5 | SKY/USD | 39.772 | 0.05139 | -0.25% | 1.40x |
-| 6 | AKE/USD | 38.581 | 0.00095059 | +1.35% | 0.64x |
-| 7 | PIEVERSE/USD | 36.207 | 2.9167 | +1.67% | 0.91x |
-| 8 | SYRUP/USD | 28.533 | 0.07477 | +0.03% | 0.41x |
-| 9 | DRV/USD | 26.846 | 0.42231 | +0.79% | 0.82x |
-| 10 | BILL/USD | 25.593 | 0.004288 | +0.42% | 0.51x |
+| 1 | WLFI/USD | 72.680 | 0.01518 | +0.87% | 1.08x |
+| 2 | ZEUS/USD | 70.781 | 0.00544 | +0.00% | 0.45x |
+| 3 | TRUMP/USD | 59.837 | 0.83 | +0.13% | 0.53x |
+| 4 | XMR/USD | 55.663 | 390.81 | +0.03% | 0.42x |
+| 5 | TRX/USD | 48.309 | 0.289817 | -0.03% | 0.97x |
+| 6 | PIEVERSE/USD | 41.034 | 2.9048 | +0.77% | 0.18x |
+| 7 | DRV/USD | 38.054 | 0.41999 | -0.07% | 1.00x |
+| 8 | CSPR/USD | 34.309 | 0.0017263 | -2.53% | 0.89x |
+| 9 | SYRUP/USD | 29.281 | 0.07471 | +0.39% | 0.80x |
+| 10 | AKE/USD | 16.799 | 0.00093482 | +0.54% | 0.76x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -56,8 +56,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2666; predictions: 24140; observations: 1616262.
-- Matured sampled outcomes across 1/6/24/48h: 65093; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 2667; predictions: 24150; observations: 1616873.
+- Matured sampled outcomes across 1/6/24/48h: 65127; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 262 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -73,29 +73,29 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 46790275004 · **Generation:** 2666 · **Legacy run:** 46790275004
-**Main quote time:** 2026-12-02T01:53:00.480857+00:00 · **Legacy report time:** 2026-12-02T01:53:59.699596+00:00
+**Writer:** 46791588026 · **Generation:** 2667 · **Legacy run:** 46791588026
+**Main quote time:** 2026-12-02T02:03:09.055136+00:00 · **Legacy report time:** 2026-12-02T02:04:15.784471+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | XMR/USD | 390.6 | 53.27 | +0.53% | 0.39x | MODERATE 57/100 | VERY_HIGH 70/100 | Watch |
-| 2 | PIEVERSE/USD | 2.9167 | 43.70 | +1.67% | 0.91x | WEAK 37/100 | VERY_HIGH 79/100 | Watch |
-| 3 | TRX/USD | 0.289178 | 43.40 | +0.09% | 0.58x | WEAK 42/100 | VERY_HIGH 70/100 | Watch |
-| 4 | SKY/USD | 0.05139 | 42.55 | -0.25% | 1.40x | WEAK 41/100 | HIGH 66/100 | Watch |
-| 5 | WLFI/USD | 0.0148 | 41.80 | -1.60% | 0.45x | WEAK 16/100 | EXTREME 92/100 | Do nothing |
-| 6 | AKE/USD | 0.00095059 | 41.75 | +1.35% | 0.64x | WEAK 41/100 | EXTREME 87/100 | Do nothing |
-| 7 | CSPR/USD | 0.0017408 | 39.30 | -1.16% | 1.13x | WEAK 25/100 | EXTREME 90/100 | Do nothing |
-| 8 | DRV/USD | 0.42231 | 29.03 | +0.79% | 0.82x | WEAK 30/100 | VERY_HIGH 84/100 | Do nothing |
-| 9 | BILL/USD | 0.004288 | 22.80 | +0.42% | 0.51x | WEAK 36/100 | EXTREME 88/100 | Do nothing |
-| 10 | SYRUP/USD | 0.07477 | 22.77 | +0.03% | 0.41x | WEAK 26/100 | VERY_HIGH 81/100 | Do nothing |
+| 1 | WLFI/USD ⭐ | 0.01518 | 77.83 | +0.87% | 1.08x | STRONG 79/100 | HIGH 68/100 | Watch |
+| 2 | ZEUS/USD | 0.00544 | 65.25 | +0.00% | 0.45x | MODERATE 48/100 | VERY_HIGH 81/100 | Watch |
+| 3 | TRUMP/USD | 0.83 | 55.83 | +0.13% | 0.53x | MODERATE 48/100 | VERY_HIGH 70/100 | Watch |
+| 4 | XMR/USD | 390.81 | 50.00 | +0.03% | 0.42x | MODERATE 45/100 | VERY_HIGH 70/100 | Watch |
+| 5 | TRX/USD | 0.289817 | 47.92 | -0.03% | 0.97x | WEAK 29/100 | HIGH 68/100 | Do nothing |
+| 6 | DRV/USD | 0.41999 | 37.69 | -0.07% | 1.00x | WEAK 19/100 | VERY_HIGH 74/100 | Do nothing |
+| 7 | PIEVERSE/USD | 2.9048 | 36.62 | +0.77% | 0.18x | WEAK 38/100 | EXTREME 87/100 | Do nothing |
+| 8 | SYRUP/USD | 0.07471 | 29.25 | +0.39% | 0.80x | WEAK 40/100 | VERY_HIGH 73/100 | Watch |
+| 9 | CSPR/USD | 0.0017263 | 20.61 | -2.53% | 0.89x | WEAK 10/100 | EXTREME 90/100 | Do nothing |
+| 10 | AKE/USD | 0.00093482 | 17.09 | +0.54% | 0.76x | WEAK 24/100 | EXTREME 89/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
+| 1 | WLFI/USD ⭐ | 0.01516 | 77.46 | +0.87% | 1.08x | 8843 | STRONG 79/100 | HIGH 68/100 | Watch |
 
-**Same-run overlap:** None
+**Same-run overlap:** WLFI/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
