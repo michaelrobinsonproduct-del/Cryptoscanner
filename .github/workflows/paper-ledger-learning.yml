@@ -772,7 +772,7 @@ jobs:
           PY
           # Read the original small checksum manifest back; the immutable asset
           # IDs, lengths and server SHA256 above must match the original release.
-          gh release download market-wide-research-v1 --pattern SHA256SUMS --dir durable-stage
+          gh release download market-wide-research-v1 --repo "$GITHUB_REPOSITORY" --pattern SHA256SUMS --dir durable-stage
           printf '%s  %s\n' ed43d98431b0ca5f88be7cd21f53c41e0202ae2b35fa99f8dce5eacd1ff8e7e4 durable-stage/SHA256SUMS | sha256sum -c -
           python - <<'PY'
           import json
