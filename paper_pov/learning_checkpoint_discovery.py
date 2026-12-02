@@ -70,10 +70,10 @@ def discover(api, branch, kind, current_run, *, include_current=False):
                 # Preserve the old-format PR checkpoint compatibility only.
                 return str(run_id)
         if len(runs)<100:
-            if response["total_count"]>page*100:
+            if response["total_count"]>len(seen):
                 raise ValueError("Incomplete branch workflow search")
             return ""
-    if response["total_count"]>1000:
+    if response["total_count"]>len(seen):
         raise ValueError("Branch checkpoint search limit reached; explicit recovery required")
     return ""
 
