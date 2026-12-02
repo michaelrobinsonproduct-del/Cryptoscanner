@@ -2,39 +2,35 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-02T01:22:39.790482+00:00
+**UTC as-of:** 2026-12-02T01:32:59.621014+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46786295297
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/46787629671
 **Source SHA:** 0555c102ce5305a705807175b4bc5a0d194b6f54
-**Previous ledger commit:** 7e2b2422e47f7238cd4502608bba90ba7215acbf (atomic ledger/results publication)
-**Ledger generation:** 2663 (remote push/readback verified)
+**Previous ledger commit:** 27404498b80199bd33dd3fe9818586c37ed4be73 (atomic ledger/results publication)
+**Ledger generation:** 2664 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 5s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 629; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 611; valid market observations: 611; OHLC screened: 14.
+**Freshness:** Kraken public ticker client-observed, max quote age 4s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 629; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 611; valid market observations: 611; OHLC screened: 15.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | DRV/USD | 0.42999 | 67.333 | 49.759 | +3.03% | +0.51% | 2.73x | 22.8 | 2026-12-02T01:22:35.102201+00:00 | Not calibrated | STRONG 79/100 | HIGH 67/100 | Watch | WATCH |
-| 2 | PIEVERSE/USD | 2.8709 | 54.104 | 34.703 | +1.15% | +0.88% | 3.27x | 17.7 | 2026-12-02T01:22:35.102201+00:00 | Not calibrated | STRONG 77/100 | HIGH 66/100 | Watch | WATCH |
-| 3 | WLFI/USD | 0.01463 | 49.976 | 43.321 | +2.81% | -1.67% | 6.45x | 27.4 | 2026-12-02T01:22:35.102201+00:00 | Not calibrated | MODERATE 45/100 | VERY_HIGH 77/100 | Do nothing | WATCH |
-| 4 | TRUMP/USD | 0.8319 | 48.262 | 58.447 | +1.01% | -1.92% | 0.94x | 7.2 | 2026-12-02T01:22:35.102201+00:00 | Not calibrated | WEAK 29/100 | VERY_HIGH 72/100 | Do nothing | WATCH |
-| 5 | SKY/USD | 0.0513 | 33.107 | 37.532 | +1.02% | +0.16% | 0.48x | 9.8 | 2026-12-02T01:22:35.102201+00:00 | Not calibrated | WEAK 37/100 | VERY_HIGH 75/100 | Watch | WATCH |
-| 6 | BILL/USD | 0.004305 | 30.124 | 27.241 | +0.96% | +0.00% | 1.29x | 21.0 | 2026-12-02T01:22:35.102201+00:00 | Not calibrated | WEAK 30/100 | VERY_HIGH 79/100 | Do nothing | WATCH |
-| 7 | AKE/USD | 0.00094525 | 26.569 | 27.058 | +1.49% | -0.13% | 1.01x | 36.7 | 2026-12-02T01:22:35.102201+00:00 | Not calibrated | WEAK 8/100 | EXTREME 85/100 | Do nothing | WATCH |
+| 1 | WLFI/USD | 0.01523 | 73.713 | 72.797 | +7.03% | +1.15% | 0.52x | 19.7 | 2026-12-02T01:32:55.288009+00:00 | Not calibrated | MODERATE 62/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 2 | DRV/USD | 0.42687 | 52.727 | 43.882 | +2.28% | -0.05% | 1.91x | 23.9 | 2026-12-02T01:32:55.288009+00:00 | Not calibrated | WEAK 36/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 3 | TRUMP/USD | 0.8273 | 52.075 | 55.123 | +0.45% | -0.57% | 0.98x | 6.0 | 2026-12-02T01:32:55.288009+00:00 | Not calibrated | WEAK 31/100 | HIGH 68/100 | Do nothing | WATCH |
+| 4 | SKY/USD | 0.05138 | 40.139 | 39.637 | +1.18% | +0.35% | 0.87x | 7.8 | 2026-12-02T01:32:55.288009+00:00 | Not calibrated | MODERATE 50/100 | HIGH 67/100 | Watch | WATCH |
+| 5 | BILL/USD | 0.004288 | 28.493 | 25.580 | +0.56% | -0.53% | 1.56x | 18.7 | 2026-12-02T01:32:55.288009+00:00 | Not calibrated | WEAK 29/100 | VERY_HIGH 79/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | TRUMP/USD | 58.447 | 0.8319 | -1.92% | 0.94x |
-| 2 | DRV/USD | 49.759 | 0.42999 | +0.51% | 2.73x |
-| 3 | WLFI/USD | 43.321 | 0.01463 | -1.67% | 6.45x |
-| 4 | SKY/USD | 37.532 | 0.0513 | +0.16% | 0.48x |
-| 5 | PIEVERSE/USD | 34.703 | 2.8709 | +0.88% | 3.27x |
-| 6 | BILL/USD | 27.241 | 0.004305 | +0.00% | 1.29x |
-| 7 | AKE/USD | 27.058 | 0.00094525 | -0.13% | 1.01x |
+| 1 | WLFI/USD | 72.797 | 0.01523 | +1.15% | 0.52x |
+| 2 | TRUMP/USD | 55.123 | 0.8273 | -0.57% | 0.98x |
+| 3 | DRV/USD | 43.882 | 0.42687 | -0.05% | 1.91x |
+| 4 | SKY/USD | 39.637 | 0.05138 | +0.35% | 0.87x |
+| 5 | BILL/USD | 25.580 | 0.004288 | -0.53% | 1.56x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -50,15 +46,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2663; predictions: 24118; observations: 1614429.
-- Matured sampled outcomes across 1/6/24/48h: 64983; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 2664; predictions: 24123; observations: 1615040.
+- Matured sampled outcomes across 1/6/24/48h: 65019; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 261 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 7; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 10; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -67,26 +63,24 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 46786295297 · **Generation:** 2663 · **Legacy run:** 46786295297
-**Main quote time:** 2026-12-02T01:22:39.790482+00:00 · **Legacy report time:** 2026-12-02T01:23:34.251187+00:00
+**Writer:** 46787629671 · **Generation:** 2664 · **Legacy run:** 46787629671
+**Main quote time:** 2026-12-02T01:32:59.621014+00:00 · **Legacy report time:** 2026-12-02T01:33:59.834574+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | DRV/USD ⭐ | 0.42999 | 67.33 | +0.51% | 2.73x | STRONG 89/100 | HIGH 67/100 | Consider small entry |
-| 2 | PIEVERSE/USD | 2.8709 | 54.10 | +0.88% | 3.27x | STRONG 77/100 | HIGH 66/100 | Watch |
-| 3 | WLFI/USD | 0.01463 | 49.98 | -1.67% | 6.45x | MODERATE 45/100 | VERY_HIGH 77/100 | Do nothing |
-| 4 | TRUMP/USD | 0.8319 | 48.26 | -1.92% | 0.94x | WEAK 29/100 | VERY_HIGH 72/100 | Do nothing |
-| 5 | SKY/USD | 0.0513 | 33.11 | +0.16% | 0.48x | WEAK 37/100 | VERY_HIGH 75/100 | Watch |
-| 6 | BILL/USD | 0.004305 | 30.12 | +0.00% | 1.29x | WEAK 30/100 | VERY_HIGH 79/100 | Do nothing |
-| 7 | AKE/USD | 0.00094525 | 26.57 | -0.13% | 1.01x | WEAK 8/100 | EXTREME 85/100 | Do nothing |
+| 1 | WLFI/USD | 0.01523 | 73.71 | +1.15% | 0.52x | MODERATE 62/100 | VERY_HIGH 76/100 | Watch |
+| 2 | DRV/USD | 0.42687 | 52.73 | -0.05% | 1.91x | WEAK 36/100 | VERY_HIGH 73/100 | Watch |
+| 3 | TRUMP/USD | 0.8273 | 52.07 | -0.57% | 0.98x | WEAK 31/100 | HIGH 68/100 | Do nothing |
+| 4 | SKY/USD | 0.05138 | 40.14 | +0.35% | 0.87x | MODERATE 50/100 | HIGH 67/100 | Watch |
+| 5 | BILL/USD | 0.004288 | 28.49 | -0.53% | 1.56x | WEAK 29/100 | VERY_HIGH 79/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | DRV/USD ⭐ | 0.43059 | 74.52 | +0.51% | 2.73x | 4126 | STRONG 92/100 | HIGH 67/100 | Consider small entry |
+| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
 
-**Same-run overlap:** DRV/USD
+**Same-run overlap:** None
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
