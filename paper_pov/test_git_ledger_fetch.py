@@ -22,6 +22,23 @@ class BoundedFetchTests(unittest.TestCase):
         self.assertIn("--depth=4096", git.call_args_list[0].args)
         self.assertNotIn("--unshallow", str(git.call_args_list))
 
+    @patch.object(f, "_git")
+    @patch.object(f.subprocess, "run")
+    def test_ci_fetch_timeout_preserves_ancestry_and_default(self, run, git):
+        for timeout in (120, 600):
+            git.reset_mock()
+            git.side_effect = [b"", (HEAD + "\n").encode(), b"legacy"]
+            run.side_effect = [subprocess.CompletedProcess([], 1, b"", b"missing"),
+                               subprocess.CompletedProcess([], 1, b"", b"missing")]
+            self.assertEqual(f.fetch_bounded(fetch_timeout=timeout), HEAD)
+            self.assertIn("--depth=4096", git.call_args_list[0].args)
+            self.assertEqual(git.call_args_list[0].kwargs["timeout"], timeout)
+            self.assertEqual(git.call_args_list[-1].kwargs, {})
+        with self.assertRaises(ValueError):
+            f.fetch_bounded(fetch_timeout=601)
+        with self.assertRaises(ValueError):
+            f.fetch_bounded(fetch_timeout=119)
+
     @patch.object(f, "_checkpoint_needs_fetch", return_value=False)
     @patch.object(f, "_git")
     @patch.object(f.subprocess, "run")

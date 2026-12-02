@@ -4,6 +4,7 @@ Never fetches the full historical Kraken archive, never changes a remote ref,
 and never writes the paper ledger. The immutable checkpoint is fetched by SHA
 only when the current ledger is segmented; failure is fatal, not a reset.
 """
+import argparse
 import json
 from pathlib import Path
 import re
@@ -16,9 +17,9 @@ MAX_MANIFEST_BYTES = 8_000_000
 MAX_ANCESTRY_DEPTH = 4096
 
 
-def _git(*args):
+def _git(*args, timeout=120):
     return subprocess.run(["git", *args], check=True, stdout=subprocess.PIPE,
-                          stderr=subprocess.PIPE, timeout=120).stdout
+                          stderr=subprocess.PIPE, timeout=timeout).stdout
 
 
 def _checkpoint_needs_fetch(checkpoint):
@@ -40,12 +41,16 @@ def _checkpoint_needs_fetch(checkpoint):
     return path.is_file() and checkpoint in path.read_text().splitlines()
 
 
-def fetch_bounded():
+def fetch_bounded(*, fetch_timeout=120):
+    # CI may explicitly allow a longer fetch as the ledger grows. Keep the
+    # default and ancestry requirements unchanged for all other callers.
+    if type(fetch_timeout) is not int or not 120 <= fetch_timeout <= 600:
+        raise ValueError("Invalid bounded fetch timeout")
     # Fetch a bounded but sufficiently deep ledger ancestry so the legacy
     # reader can prove no earlier packed migration was silently removed.
     # A still-shallow ancestor fails closed in read_git_state.
     _git("fetch", "--no-tags", "--depth=" + str(MAX_ANCESTRY_DEPTH), "origin",
-         SOURCE_REF + ":" + REMOTE_REF)
+         SOURCE_REF + ":" + REMOTE_REF, timeout=fetch_timeout)
     head = _git("rev-parse", REMOTE_REF).decode().strip()
     if not SHA.fullmatch(head):
         raise ValueError("Invalid fetched ledger head")
@@ -67,7 +72,7 @@ def fetch_bounded():
         # independent audit (observed after real gen13->14 migration).
         if _checkpoint_needs_fetch(checkpoint):
             _git("fetch", "--no-tags", "--depth=" + str(MAX_ANCESTRY_DEPTH),
-                 "origin", checkpoint)
+                 "origin", checkpoint, timeout=fetch_timeout)
         _git("show", checkpoint + ":paper-ledger.json")
     else:
         # A partial migration is not a legacy fallback.
@@ -81,4 +86,7 @@ def fetch_bounded():
 
 
 if __name__ == "__main__":
-    print("PAPER_BOUNDED_LEDGER_HEAD=" + fetch_bounded())
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--fetch-timeout", type=int, default=120)
+    args = parser.parse_args()
+    print("PAPER_BOUNDED_LEDGER_HEAD=" + fetch_bounded(fetch_timeout=args.fetch_timeout))
