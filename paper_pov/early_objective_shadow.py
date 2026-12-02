@@ -108,18 +108,21 @@ def early_label(p, o):
 
 
 
-def common_event_metrics(batches, labels, names):
+def common_event_metrics(batches, labels, names, *, include_partial=False):
     """Compare unique complete-positive event proxies on identical ranked batches.
 
     The denominator is the scored archive subset, not exchange-wide coverage.
     Use the same six-hour crossing-cluster rule as prospective evaluation.
     Count an alert only before the first cluster crossing's candle open.
+    In sensitivity mode a partial window may hide an earlier crossing, so
+    timings are only proxies to observed candles, never confirmed early lead.
     """
     from collections import defaultdict
     selected = {n:set() for n in names}
     by_pair = defaultdict(list)
     seen = set()
     missing_timing = common = excluded = 0
+    partial_ids = set()
     for rows, ranks in batches:
         if any(n not in ranks for n in names):
             excluded += 1
@@ -138,7 +141,10 @@ def common_event_metrics(batches, labels, names):
         for p in rows:
             k = p["prediction_id"]
             o = labels.get(k, {})
-            if o.get("coverage_complete") is not True or o.get("hit") is not True:
+            complete = o.get("coverage_complete") is True and o.get("hit") is True
+            partial = (include_partial and o.get("coverage_complete") is False
+                       and o.get("crossing_evidence") == "PARTIAL_WINDOW")
+            if not (complete or partial):
                 continue
             try:
                 pair = p["pair"]
@@ -149,6 +155,8 @@ def common_event_metrics(batches, labels, names):
             except (KeyError, TypeError, ValueError):
                 missing_timing += 1
                 continue
+            if partial:
+                partial_ids.add(k)
             by_pair[pair].append((cross, entry, k, p.get("features",{}).get("momentum_60m")))
     clusters = []
     for pair, records in sorted(by_pair.items()):
@@ -198,7 +206,7 @@ def common_event_metrics(batches, labels, names):
         m["event_recall_observed_only"] = m["detected_events"]/len(clusters) if clusters else None
         m["early_opportunity_recall"] = m["early_events"]/opportunities if opportunities else None
         m["mean_lead_hours_lower_bound"] = sum(leads)/len(leads) if leads else None
-    return dict(scope="COMMON_HELDOUT_ARCHIVE_BATCHES_NOT_FULL_MARKET",
+    report = dict(scope="COMMON_HELDOUT_ARCHIVE_BATCHES_NOT_FULL_MARKET",
                 baseline="ABS_60M_MOMENTUM_PROXY_NOT_ACTUAL_PRODUCTION",
                 event_definition="COMPLETE_POSITIVE_PAIR_CONSECUTIVE_CROSSINGS_WITHIN_6H",
                 common_batches=common, excluded_batches_missing_model=excluded,
@@ -206,6 +214,36 @@ def common_event_metrics(batches, labels, names):
                 early_opportunities=opportunities, positive_anchors_missing_event_timing=missing_timing,
                 metrics=metrics, events=event_rows, measured_lift_verified=False,
                 production_applied=False, promotion_authorized=False)
+    if include_partial:
+        # Keep unknown alert counts unchanged; observed positive anchors in
+        # incomplete windows remain a subset, not complete labels.
+        report["scope"] = "PARTIAL_WINDOW_OBSERVED_CROSSING_SENSITIVITY_NOT_CONFIRMED_EARLY"
+        report["event_definition"] = "COMPLETE_AND_PARTIAL_OBSERVED_PAIR_CROSSINGS_WITHIN_6H"
+        report["partial_positive_anchors"] = len(partial_ids)
+        report["partial_only_clusters"] = sum(all(r[2] in partial_ids for r in group) for _, group in clusters)
+        report["mixed_clusters"] = sum(any(r[2] in partial_ids for r in group) and any(r[2] not in partial_ids for r in group) for _, group in clusters)
+        report["complete_only_clusters"] = len(clusters)-report["partial_only_clusters"]-report["mixed_clusters"]
+        report["observed_crossing_clusters"] = report.pop("known_events")
+        report["quiet_lead_proxy_opportunities"] = report.pop("early_opportunities")
+        report["timing_limitation"] = "Gaps may hide an earlier crossing; lead to observed candle open is not a lower bound on true first-crossing lead."
+        for n, m in metrics.items():
+            m["partial_observed_crossing_alerts_subset_of_unknown"] = len(selected[n] & partial_ids)
+            for old,new in (("detected_events","observed_clusters_detected"),
+                            ("missed_events","observed_clusters_missed"),
+                            ("event_recall_observed_only","observed_cluster_recall"),
+                            ("early_events","quiet_lead_proxy_events"),
+                            ("missed_early_opportunities","missed_quiet_lead_proxy_opportunities"),
+                            ("early_opportunity_recall","quiet_lead_proxy_recall"),
+                            ("mean_lead_hours_lower_bound","mean_lead_to_observed_candle_open_hours")):
+                m[new] = m.pop(old)
+        for event, (_,group) in zip(event_rows,clusters):
+            event["partial_positive_anchors"] = sum(r[2] in partial_ids for r in group)
+            event["quiet_lead_proxy_opportunity"] = event.pop("early_opportunity")
+            event["first_observed_crossing_close_utc"] = event.pop("first_crossing_close_utc")
+            for d in event["detections"].values():
+                d["lead_to_observed_candle_open_hours"] = d.pop("lead_hours_lower_bound")
+                d["quiet_lead_proxy"] = d.pop("early")
+    return report
 
 
 def learned_replay(predictions, outcomes, batches, *, training_end_utc, holdout_start_utc):
@@ -343,6 +381,7 @@ def learned_replay(predictions, outcomes, batches, *, training_end_utc, holdout_
                 models={n:fit for n,(fit,_) in fitted.items()},metrics=metrics,
                 contextual_feature_coverage=context_coverage,
                 distinct_event_replay=common_event_metrics(event_batches,labels,event_names),
+                observed_crossing_sensitivity=common_event_metrics(event_batches,labels,event_names,include_partial=True),
                 scope="RETROSPECTIVE_ARCHIVE_FEATURE_COMPLETE_UNIVERSE",
                 early_definition="COMPLETE_30PCT_48H_60M_ABS_LE_3PCT_LEAD_LOWER_BOUND_GE_1H",
                 calibrated_probability=False,measured_lift_verified=False,
