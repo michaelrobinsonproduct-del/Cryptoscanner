@@ -20,7 +20,8 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: paper-forward-audit-ci
+  # Independent PRs must not replace each other's queued acceptance checks.
+  group: ${{ github.event_name == 'pull_request' && format('paper-forward-audit-ci-{0}', github.ref) || 'paper-forward-audit-ci' }}
   cancel-in-progress: false
 jobs:
   synthetic-contracts:

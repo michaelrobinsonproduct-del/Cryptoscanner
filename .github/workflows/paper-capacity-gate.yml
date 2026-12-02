@@ -13,7 +13,8 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: paper-capacity-readonly
+  # Independent PRs must not replace each other's queued acceptance checks.
+  group: ${{ github.event_name == 'pull_request' && format('paper-capacity-readonly-{0}', github.ref) || 'paper-capacity-readonly' }}
   cancel-in-progress: false
 jobs:
   forecast:
