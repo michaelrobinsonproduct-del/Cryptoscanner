@@ -1,0 +1,35 @@
+name: Legacy market-wide event census
+on:
+  pull_request:
+    paths:
+      - 'paper_pov/legacy_market_event_census.py'
+      - 'paper_pov/test_legacy_market_event_census.py'
+      - '.github/workflows/research-legacy-market-event-census.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  event-census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest paper_pov.test_legacy_market_event_census -v
+      - name: Fetch immutable historical source
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin 5c5505fe1637f78feb5679386b784f701112e76f
+          test "$(git rev-parse FETCH_HEAD:history.sqlite3)" = efb26d0172fa15e82c167a13bdbd4556d7a8ef24
+          git show FETCH_HEAD:history.sqlite3 > /tmp/legacy-history.sqlite3
+          test "$(git hash-object /tmp/legacy-history.sqlite3)" = efb26d0172fa15e82c167a13bdbd4556d7a8ef24
+      - run: python -m paper_pov.legacy_market_event_census /tmp/legacy-history.sqlite3 --output evidence/legacy-market-event-census.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: legacy-market-event-census-${{ github.run_id }}
+          path: evidence/legacy-market-event-census.json
+          if-no-files-found: error

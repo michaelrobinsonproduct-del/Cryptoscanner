@@ -1,0 +1,39 @@
+name: Actual legacy alert replay
+on:
+  pull_request:
+    paths:
+      - 'paper_pov/actual_legacy_alert_replay.py'
+      - 'paper_pov/test_actual_legacy_alert_replay.py'
+      - '.github/workflows/research-actual-legacy-alert-replay.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  actual-legacy-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test frozen benchmark semantics
+        run: python -m unittest paper_pov.test_actual_legacy_alert_replay -v
+      - name: Fetch exact original history, read only
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth=1 origin 5c5505fe1637f78feb5679386b784f701112e76f
+          test "$(git rev-parse FETCH_HEAD)" = 5c5505fe1637f78feb5679386b784f701112e76f
+          test "$(git rev-parse FETCH_HEAD:history.sqlite3)" = efb26d0172fa15e82c167a13bdbd4556d7a8ef24
+          git show FETCH_HEAD:history.sqlite3 > /tmp/legacy-history.sqlite3
+          test "$(git hash-object /tmp/legacy-history.sqlite3)" = efb26d0172fa15e82c167a13bdbd4556d7a8ef24
+      - name: Replay actual recorded alerts and frozen counterfactuals
+        run: python -m paper_pov.actual_legacy_alert_replay /tmp/legacy-history.sqlite3 --output evidence/actual-legacy-replay.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: actual-legacy-alert-replay-${{ github.run_id }}
+          path: evidence/actual-legacy-replay.json
+          if-no-files-found: error
