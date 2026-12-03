@@ -2,35 +2,37 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-03T07:33:53.169974+00:00
+**UTC as-of:** 2026-12-03T07:43:44.311458+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47058348724
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47059739189
 **Source SHA:** 86f1b9fa1c8d83cc2288ff50f704594675eec70a
-**Previous ledger commit:** 9ed3ac649f1652190b7e5136a35c261d2a02d056 (atomic ledger/results publication)
-**Ledger generation:** 2830 (remote push/readback verified)
+**Previous ledger commit:** b4526982133f54ebf83d363136ab9e857f0ec59f (atomic ledger/results publication)
+**Ledger generation:** 2831 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 1s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 610; OHLC screened: 5.
+**Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 610; OHLC screened: 6.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | ALGO/USD | 0.08639 | 105.174 | 78.540 | +8.78% | +2.33% | 3.72x | 12.8 | 2026-12-03T07:33:51.832765+00:00 | Not calibrated | STRONG 100/100 | HIGH 61/100 | Consider small entry | WATCH |
-| 2 | PAXG/USD | 3647.67 | 56.369 | 42.041 | +0.50% | -0.13% | 7.48x | 1.8 | 2026-12-03T07:33:51.832765+00:00 | Not calibrated | MODERATE 58/100 | HIGH 61/100 | Watch | WATCH |
-| 3 | CT/USD | 0.1388 | 41.272 | 46.255 | +3.20% | +0.07% | 0.47x | 14.4 | 2026-12-03T07:33:51.832765+00:00 | Not calibrated | WEAK 36/100 | EXTREME 88/100 | Do nothing | WATCH |
-| 4 | STRK/USD | 0.02556 | 32.935 | 43.258 | +2.57% | -0.98% | 0.46x | 15.6 | 2026-12-03T07:33:51.832765+00:00 | Not calibrated | WEAK 16/100 | EXTREME 87/100 | Do nothing | WATCH |
-| 5 | XAUT/USD | 3648.1 | 25.841 | 35.313 | +0.44% | -0.07% | 0.09x | 0.3 | 2026-12-03T07:33:51.832765+00:00 | Not calibrated | WEAK 18/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
+| 1 | ALGO/USD | 0.0859 | 102.325 | 79.138 | +8.16% | +4.21% | 1.21x | 12.8 | 2026-12-03T07:43:41.993360+00:00 | Not calibrated | STRONG 80/100 | VERY_HIGH 78/100 | Watch | WATCH |
+| 2 | STRK/USD | 0.02715 | 90.987 | 69.501 | +8.95% | +5.74% | 0.65x | 18.4 | 2026-12-03T07:43:41.993360+00:00 | Not calibrated | STRONG 70/100 | EXTREME 91/100 | Do nothing | WATCH |
+| 3 | CT/USD | 0.1393 | 56.717 | 45.254 | +3.57% | +0.87% | 1.71x | 21.6 | 2026-12-03T07:43:41.993360+00:00 | Not calibrated | MODERATE 63/100 | VERY_HIGH 79/100 | Watch | WATCH |
+| 4 | PAXG/USD | 3646.62 | 34.509 | 42.742 | +0.48% | -0.10% | 0.22x | 0.1 | 2026-12-03T07:43:41.993360+00:00 | Not calibrated | WEAK 22/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 5 | USELESS/USD | 0.09831 | 29.818 | 33.260 | +1.49% | +0.84% | 0.24x | 31.8 | 2026-12-03T07:43:41.993360+00:00 | Not calibrated | WEAK 35/100 | VERY_HIGH 82/100 | Watch | WATCH |
+| 6 | XAUT/USD | 3647.7 | 26.081 | 35.244 | +0.43% | -0.13% | 0.15x | 0.3 | 2026-12-03T07:43:41.993360+00:00 | Not calibrated | WEAK 18/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | ALGO/USD | 78.540 | 0.08639 | +2.33% | 3.72x |
-| 2 | CT/USD | 46.255 | 0.1388 | +0.07% | 0.47x |
-| 3 | STRK/USD | 43.258 | 0.02556 | -0.98% | 0.46x |
-| 4 | PAXG/USD | 42.041 | 3647.67 | -0.13% | 7.48x |
-| 5 | XAUT/USD | 35.313 | 3648.1 | -0.07% | 0.09x |
+| 1 | ALGO/USD | 79.138 | 0.0859 | +4.21% | 1.21x |
+| 2 | STRK/USD | 69.501 | 0.02715 | +5.74% | 0.65x |
+| 3 | CT/USD | 45.254 | 0.1393 | +0.87% | 1.71x |
+| 4 | PAXG/USD | 42.742 | 3646.62 | -0.10% | 0.22x |
+| 5 | XAUT/USD | 35.244 | 3647.7 | -0.13% | 0.15x |
+| 6 | USELESS/USD | 33.260 | 0.09831 | +0.84% | 0.24x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -46,8 +48,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2830; predictions: 25952; observations: 1716389.
-- Matured sampled outcomes across 1/6/24/48h: 72613; gap abstentions: 26156. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 2831; predictions: 25958; observations: 1716999.
+- Matured sampled outcomes across 1/6/24/48h: 72613; gap abstentions: 26181. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 390 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -63,24 +65,26 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 47058348724 · **Generation:** 2830 · **Legacy run:** 47058348724
-**Main quote time:** 2026-12-03T07:33:53.169974+00:00 · **Legacy report time:** 2026-12-03T07:34:51.365222+00:00
+**Writer:** 47059739189 · **Generation:** 2831 · **Legacy run:** 47059739189
+**Main quote time:** 2026-12-03T07:43:44.311458+00:00 · **Legacy report time:** 2026-12-03T07:44:31.626024+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | ALGO/USD ⭐ | 0.08639 | 105.17 | +2.33% | 3.72x | STRONG 100/100 | HIGH 61/100 | Consider small entry |
-| 2 | PAXG/USD | 3647.67 | 56.37 | -0.13% | 7.48x | MODERATE 58/100 | HIGH 61/100 | Watch |
-| 3 | CT/USD | 0.1388 | 41.27 | +0.07% | 0.47x | WEAK 36/100 | EXTREME 88/100 | Do nothing |
-| 4 | STRK/USD | 0.02556 | 32.94 | -0.98% | 0.46x | WEAK 16/100 | EXTREME 87/100 | Do nothing |
-| 5 | XAUT/USD | 3648.1 | 25.84 | -0.07% | 0.09x | WEAK 18/100 | VERY_HIGH 81/100 | Do nothing |
+| 1 | ALGO/USD ⭐ | 0.0859 | 102.33 | +4.21% | 1.21x | STRONG 90/100 | VERY_HIGH 78/100 | Watch |
+| 2 | STRK/USD | 0.02715 | 90.99 | +5.74% | 0.65x | STRONG 70/100 | EXTREME 91/100 | Do nothing |
+| 3 | CT/USD ⭐ | 0.1393 | 56.72 | +0.87% | 1.71x | STRONG 73/100 | VERY_HIGH 79/100 | Watch |
+| 4 | PAXG/USD | 3646.62 | 34.51 | -0.10% | 0.22x | WEAK 22/100 | VERY_HIGH 76/100 | Do nothing |
+| 5 | USELESS/USD | 0.09831 | 29.82 | +0.84% | 0.24x | WEAK 35/100 | VERY_HIGH 82/100 | Watch |
+| 6 | XAUT/USD | 3647.7 | 26.08 | -0.13% | 0.15x | WEAK 18/100 | VERY_HIGH 81/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | ALGO/USD ⭐ | 0.08606 | 90.99 | +2.33% | 3.72x | 5913 | STRONG 100/100 | HIGH 61/100 | Consider small entry |
+| 1 | ALGO/USD ⭐ | 0.08576 | 85.20 | +4.21% | 1.21x | 6344 | STRONG 73/100 | VERY_HIGH 84/100 | Watch |
+| 2 | CT/USD ⭐ | 0.1393 | 67.14 | +0.87% | 1.71x | 2187 | STRONG 79/100 | VERY_HIGH 79/100 | Watch |
 
-**Same-run overlap:** ALGO/USD
+**Same-run overlap:** ALGO/USD, CT/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
