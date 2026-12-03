@@ -2,43 +2,47 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-03T18:15:54.283796+00:00
+**UTC as-of:** 2026-12-03T18:29:28.809316+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47170592678
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47173448087
 **Source SHA:** 9c1501b87e0899bff5f9d0da9be26ac7f47b46e4
-**Previous ledger commit:** 54867f66e4f6eb9abb02e0ae0cca614f4e0e9cd3 (atomic ledger/results publication)
-**Ledger generation:** 2893 (remote push/readback verified)
+**Previous ledger commit:** bad33a0b78e7887e1f37d529213666b19f0a209b (atomic ledger/results publication)
+**Ledger generation:** 2894 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 5s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 627; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 609; valid market observations: 609; OHLC screened: 14.
+**Kraken online /USD pairs:** 627; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 609; valid market observations: 609; OHLC screened: 16.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | NEAR/USD | 3.3459 | 91.292 | 98.207 | +6.51% | -1.53% | 1.08x | 3.6 | 2026-12-03T18:15:49.603306+00:00 | Not calibrated | MODERATE 56/100 | VERY_HIGH 72/100 | Do nothing | WATCH |
-| 2 | NIGHT/USD | 0.0496 | 69.885 | 80.417 | +4.03% | -1.12% | 0.50x | 2.0 | 2026-12-03T18:15:49.603306+00:00 | Not calibrated | WEAK 40/100 | VERY_HIGH 80/100 | Watch | WATCH |
-| 3 | TRUMP/USD | 0.8154 | 63.890 | 73.427 | +5.13% | -2.09% | 1.09x | 6.1 | 2026-12-03T18:15:49.603306+00:00 | Not calibrated | WEAK 42/100 | VERY_HIGH 72/100 | Do nothing | WATCH |
-| 4 | PAXG/USD | 3723.19 | 63.149 | 72.453 | +2.59% | -0.29% | 0.21x | 1.3 | 2026-12-03T18:15:49.603306+00:00 | Not calibrated | WEAK 37/100 | VERY_HIGH 76/100 | Watch | WATCH |
-| 5 | MORPHO/USD | 1.59886 | 62.811 | 52.265 | +3.56% | -0.89% | 6.35x | 17.2 | 2026-12-03T18:15:49.603306+00:00 | Not calibrated | MODERATE 56/100 | VERY_HIGH 72/100 | Watch | WATCH |
-| 6 | XAUT/USD | 3722.4 | 54.396 | 59.928 | +2.49% | -0.21% | 0.55x | 0.3 | 2026-12-03T18:15:49.603306+00:00 | Not calibrated | WEAK 32/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 7 | INJ/USD | 6.125 | 51.492 | 62.245 | +1.68% | -0.95% | 0.40x | 6.5 | 2026-12-03T18:15:49.603306+00:00 | Not calibrated | WEAK 31/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 8 | BAT/USD | 0.0717 | 37.985 | 38.025 | +1.23% | -1.33% | 1.66x | 5.6 | 2026-12-03T18:15:49.603306+00:00 | Not calibrated | WEAK 39/100 | VERY_HIGH 70/100 | Do nothing | WATCH |
-| 9 | XPL/USD | 0.04594 | 25.293 | 37.887 | +1.08% | -2.04% | 0.76x | 6.5 | 2026-12-03T18:15:49.603306+00:00 | Not calibrated | WEAK 18/100 | VERY_HIGH 77/100 | Do nothing | WATCH |
+| 1 | NEAR/USD | 3.3255 | 97.553 | 95.849 | +5.86% | -1.39% | 1.86x | 0.3 | 2026-12-03T18:29:24.167441+00:00 | Not calibrated | MODERATE 69/100 | HIGH 65/100 | Do nothing | WATCH |
+| 2 | TRUMP/USD | 0.8191 | 80.512 | 73.995 | +5.61% | -1.70% | 2.94x | 12.2 | 2026-12-03T18:29:24.167441+00:00 | Not calibrated | MODERATE 65/100 | VERY_HIGH 71/100 | Do nothing | WATCH |
+| 3 | NIGHT/USD | 0.04941 | 73.860 | 77.679 | +3.63% | -0.94% | 1.09x | 2.0 | 2026-12-03T18:29:24.167441+00:00 | Not calibrated | MODERATE 47/100 | HIGH 68/100 | Watch | WATCH |
+| 4 | PAXG/USD | 3724.67 | 63.218 | 72.282 | +2.63% | -0.19% | 0.19x | 2.2 | 2026-12-03T18:29:24.167441+00:00 | Not calibrated | WEAK 37/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 5 | XAUT/USD | 3724.3 | 55.789 | 60.624 | +2.54% | -0.16% | 0.59x | 0.3 | 2026-12-03T18:29:24.167441+00:00 | Not calibrated | WEAK 33/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 6 | INJ/USD | 6.081 | 53.209 | 59.322 | +0.95% | -1.81% | 1.29x | 3.3 | 2026-12-03T18:29:24.167441+00:00 | Not calibrated | WEAK 37/100 | HIGH 65/100 | Do nothing | WATCH |
+| 7 | MORPHO/USD | 1.58481 | 51.321 | 46.473 | +2.65% | -1.19% | 2.08x | 16.2 | 2026-12-03T18:29:24.167441+00:00 | Not calibrated | MODERATE 51/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 8 | SHX/USD | 0.003347 | 45.858 | 49.148 | +4.59% | -1.59% | 1.46x | 29.9 | 2026-12-03T18:29:24.167441+00:00 | Not calibrated | WEAK 33/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
+| 9 | XPL/USD | 0.04591 | 45.814 | 36.415 | +1.01% | -1.12% | 7.00x | 8.7 | 2026-12-03T18:29:24.167441+00:00 | Not calibrated | MODERATE 53/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 10 | TRIA/USD | 0.00252 | 32.354 | 44.090 | +4.74% | -2.75% | 1.20x | 39.8 | 2026-12-03T18:29:24.167441+00:00 | Not calibrated | WEAK 11/100 | EXTREME 96/100 | Do nothing | WATCH |
+| 11 | BAT/USD | 0.07134 | 25.552 | 33.710 | +0.72% | -1.93% | 1.15x | 7.0 | 2026-12-03T18:29:24.167441+00:00 | Not calibrated | WEAK 23/100 | VERY_HIGH 77/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | NEAR/USD | 98.207 | 3.3459 | -1.53% | 1.08x |
-| 2 | NIGHT/USD | 80.417 | 0.0496 | -1.12% | 0.50x |
-| 3 | TRUMP/USD | 73.427 | 0.8154 | -2.09% | 1.09x |
-| 4 | PAXG/USD | 72.453 | 3723.19 | -0.29% | 0.21x |
-| 5 | INJ/USD | 62.245 | 6.125 | -0.95% | 0.40x |
-| 6 | XAUT/USD | 59.928 | 3722.4 | -0.21% | 0.55x |
-| 7 | MORPHO/USD | 52.265 | 1.59886 | -0.89% | 6.35x |
-| 8 | BAT/USD | 38.025 | 0.0717 | -1.33% | 1.66x |
-| 9 | XPL/USD | 37.887 | 0.04594 | -2.04% | 0.76x |
+| 1 | NEAR/USD | 95.849 | 3.3255 | -1.39% | 1.86x |
+| 2 | NIGHT/USD | 77.679 | 0.04941 | -0.94% | 1.09x |
+| 3 | TRUMP/USD | 73.995 | 0.8191 | -1.70% | 2.94x |
+| 4 | PAXG/USD | 72.282 | 3724.67 | -0.19% | 0.19x |
+| 5 | XAUT/USD | 60.624 | 3724.3 | -0.16% | 0.59x |
+| 6 | INJ/USD | 59.322 | 6.081 | -1.81% | 1.29x |
+| 7 | SHX/USD | 49.148 | 0.003347 | -1.59% | 1.46x |
+| 8 | MORPHO/USD | 46.473 | 1.58481 | -1.19% | 2.08x |
+| 9 | TRIA/USD | 44.090 | 0.00252 | -2.75% | 1.20x |
+| 10 | XPL/USD | 36.415 | 0.04591 | -1.12% | 7.00x |
+| 11 | BAT/USD | 33.710 | 0.07134 | -1.93% | 1.15x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -54,8 +58,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2893; predictions: 26416; observations: 1754798.
-- Matured sampled outcomes across 1/6/24/48h: 73103; gap abstentions: 27951. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 2894; predictions: 26427; observations: 1755407.
+- Matured sampled outcomes across 1/6/24/48h: 73119; gap abstentions: 27987. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 398 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -71,28 +75,31 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 47170592678 · **Generation:** 2893 · **Legacy run:** 47170592678
-**Main quote time:** 2026-12-03T18:15:54.283796+00:00 · **Legacy report time:** 2026-12-03T18:16:38.973996+00:00
+**Writer:** 47173448087 · **Generation:** 2894 · **Legacy run:** 47173448087
+**Main quote time:** 2026-12-03T18:29:28.809316+00:00 · **Legacy report time:** 2026-12-03T18:30:12.497349+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | NEAR/USD | 3.3459 | 91.29 | -1.53% | 1.08x | MODERATE 56/100 | VERY_HIGH 72/100 | Do nothing |
-| 2 | NIGHT/USD | 0.0496 | 69.88 | -1.12% | 0.50x | WEAK 40/100 | VERY_HIGH 80/100 | Watch |
-| 3 | TRUMP/USD | 0.8154 | 63.89 | -2.09% | 1.09x | WEAK 42/100 | VERY_HIGH 72/100 | Do nothing |
-| 4 | PAXG/USD | 3723.19 | 63.15 | -0.29% | 0.21x | WEAK 37/100 | VERY_HIGH 76/100 | Watch |
-| 5 | MORPHO/USD | 1.59886 | 62.81 | -0.89% | 6.35x | MODERATE 56/100 | VERY_HIGH 72/100 | Watch |
-| 6 | XAUT/USD | 3722.4 | 54.40 | -0.21% | 0.55x | WEAK 32/100 | VERY_HIGH 76/100 | Do nothing |
-| 7 | INJ/USD | 6.125 | 51.49 | -0.95% | 0.40x | WEAK 31/100 | VERY_HIGH 76/100 | Do nothing |
-| 8 | BAT/USD | 0.0717 | 37.98 | -1.33% | 1.66x | WEAK 39/100 | VERY_HIGH 70/100 | Do nothing |
-| 9 | XPL/USD | 0.04594 | 25.29 | -2.04% | 0.76x | WEAK 18/100 | VERY_HIGH 77/100 | Do nothing |
+| 1 | NEAR/USD | 3.3255 | 97.55 | -1.39% | 1.86x | MODERATE 69/100 | HIGH 65/100 | Do nothing |
+| 2 | TRUMP/USD ⭐ | 0.8191 | 80.51 | -1.70% | 2.94x | STRONG 75/100 | VERY_HIGH 71/100 | Do nothing |
+| 3 | NIGHT/USD | 0.04941 | 73.86 | -0.94% | 1.09x | MODERATE 47/100 | HIGH 68/100 | Watch |
+| 4 | PAXG/USD | 3724.67 | 63.22 | -0.19% | 0.19x | WEAK 37/100 | VERY_HIGH 76/100 | Watch |
+| 5 | XAUT/USD | 3724.3 | 55.79 | -0.16% | 0.59x | WEAK 33/100 | VERY_HIGH 76/100 | Do nothing |
+| 6 | INJ/USD | 6.081 | 53.21 | -1.81% | 1.29x | WEAK 37/100 | HIGH 65/100 | Do nothing |
+| 7 | MORPHO/USD | 1.58481 | 51.32 | -1.19% | 2.08x | MODERATE 51/100 | VERY_HIGH 76/100 | Watch |
+| 8 | SHX/USD | 0.003347 | 45.86 | -1.59% | 1.46x | WEAK 33/100 | VERY_HIGH 82/100 | Do nothing |
+| 9 | XPL/USD | 0.04591 | 45.81 | -1.12% | 7.00x | MODERATE 53/100 | VERY_HIGH 70/100 | Watch |
+| 10 | TRIA/USD | 0.00252 | 32.35 | -2.75% | 1.20x | WEAK 11/100 | EXTREME 96/100 | Do nothing |
+| 11 | BAT/USD | 0.07134 | 25.55 | -1.93% | 1.15x | WEAK 23/100 | VERY_HIGH 77/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
+| 1 | ZEC/USD | 874.05 | 92.16 | +1.42% | 1.70x | 84560 | STRONG 91/100 | HIGH 55/100 | Consider small entry |
+| 2 | TRUMP/USD ⭐ | 0.8208 | 83.47 | +0.63% | 2.27x | 7213 | STRONG 97/100 | HIGH 67/100 | Consider small entry |
 
-**Same-run overlap:** None
+**Same-run overlap:** TRUMP/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
