@@ -2,47 +2,45 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-03T05:03:52.210313+00:00
+**UTC as-of:** 2026-12-03T05:13:51.060163+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47039281944
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47040508335
 **Source SHA:** 86f1b9fa1c8d83cc2288ff50f704594675eec70a
-**Previous ledger commit:** 0df0ce125436c6bb7dd0ad194b39ed8bc846d756 (atomic ledger/results publication)
-**Ledger generation:** 2821 (remote push/readback verified)
+**Previous ledger commit:** 85ae170a175fad3c33e8c0bca0350fb0c0c9d2dd (atomic ledger/results publication)
+**Ledger generation:** 2822 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 6s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Freshness:** Kraken public ticker client-observed, max quote age 7s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 610; OHLC screened: 24.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | USELESS/USD | 0.1022 | 70.422 | 57.399 | +5.50% | -0.40% | 4.58x | 38.2 | 2026-12-03T05:03:45.996711+00:00 | Not calibrated | MODERATE 50/100 | VERY_HIGH 73/100 | Watch | WATCH |
-| 2 | NEAR/USD | 3.2061 | 63.684 | 67.680 | +2.06% | -0.16% | 0.68x | 3.4 | 2026-12-03T05:03:45.996711+00:00 | Not calibrated | WEAK 37/100 | VERY_HIGH 76/100 | Watch | WATCH |
-| 3 | SPK/USD | 0.014011 | 61.469 | 51.654 | +4.61% | -1.04% | 3.96x | 22.9 | 2026-12-03T05:03:45.996711+00:00 | Not calibrated | MODERATE 51/100 | EXTREME 89/100 | Do nothing | WATCH |
-| 4 | NIGHT/USD | 0.04856 | 60.964 | 53.242 | +1.85% | +0.25% | 1.65x | 8.2 | 2026-12-03T05:03:45.996711+00:00 | Not calibrated | STRONG 75/100 | HIGH 55/100 | Watch | WATCH |
-| 5 | SENT/USD | 0.026774 | 51.920 | 43.928 | +2.25% | +0.52% | 1.54x | 7.1 | 2026-12-03T05:03:45.996711+00:00 | Not calibrated | STRONG 71/100 | HIGH 60/100 | Watch | WATCH |
-| 6 | TRUMP/USD | 0.7838 | 40.992 | 42.394 | +1.06% | -0.06% | 0.89x | 7.7 | 2026-12-03T05:03:45.996711+00:00 | Not calibrated | WEAK 25/100 | HIGH 68/100 | Do nothing | WATCH |
-| 7 | BILL/USD | 0.005765 | 40.644 | 38.424 | +1.34% | +0.92% | 0.76x | 17.4 | 2026-12-03T05:03:45.996711+00:00 | Not calibrated | MODERATE 45/100 | HIGH 68/100 | Watch | WATCH |
-| 8 | W/USD | 0.009006 | 40.570 | 39.125 | +1.49% | -0.21% | 1.25x | 5.6 | 2026-12-03T05:03:45.996711+00:00 | Not calibrated | WEAK 30/100 | VERY_HIGH 80/100 | Do nothing | WATCH |
-| 9 | PEPE/USD | 3.38e-06 | 36.417 | 43.224 | +0.84% | -0.47% | 0.55x | 5.9 | 2026-12-03T05:03:45.996711+00:00 | Not calibrated | WEAK 23/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 10 | CAP/USD | 0.092677 | 33.427 | 35.618 | +0.71% | +0.09% | 0.73x | 5.9 | 2026-12-03T05:03:45.996711+00:00 | Not calibrated | WEAK 37/100 | VERY_HIGH 75/100 | Watch | WATCH |
-| 11 | WLD/USD | 0.241 | 23.461 | 33.082 | +0.67% | -0.49% | 0.29x | 8.3 | 2026-12-03T05:03:45.996711+00:00 | Not calibrated | WEAK 17/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
+| 1 | USELESS/USD | 0.10217 | 64.317 | 61.585 | +5.47% | -1.28% | 1.91x | 29.4 | 2026-12-03T05:13:44.170912+00:00 | Not calibrated | WEAK 42/100 | VERY_HIGH 77/100 | Do nothing | WATCH |
+| 2 | NEAR/USD | 3.19 | 58.173 | 64.709 | +1.54% | -0.41% | 0.55x | 2.2 | 2026-12-03T05:13:44.170912+00:00 | Not calibrated | WEAK 34/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 3 | NIGHT/USD | 0.0485 | 49.714 | 54.570 | +1.72% | -0.06% | 0.55x | 4.1 | 2026-12-03T05:13:44.170912+00:00 | Not calibrated | WEAK 30/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 4 | SENT/USD | 0.026706 | 42.597 | 41.913 | +1.99% | -0.63% | 1.38x | 7.5 | 2026-12-03T05:13:44.170912+00:00 | Not calibrated | WEAK 41/100 | HIGH 66/100 | Watch | WATCH |
+| 5 | PEPE/USD | 3.383e-06 | 42.106 | 42.248 | +0.92% | -0.35% | 1.16x | 8.9 | 2026-12-03T05:13:44.170912+00:00 | Not calibrated | WEAK 31/100 | HIGH 68/100 | Do nothing | WATCH |
+| 6 | CAP/USD | 0.092808 | 42.068 | 36.514 | +0.86% | -0.34% | 1.72x | 6.1 | 2026-12-03T05:13:44.170912+00:00 | Not calibrated | WEAK 41/100 | HIGH 66/100 | Watch | WATCH |
+| 7 | W/USD | 0.008998 | 35.386 | 39.045 | +1.40% | -0.28% | 0.77x | 4.5 | 2026-12-03T05:13:44.170912+00:00 | Not calibrated | WEAK 23/100 | VERY_HIGH 80/100 | Do nothing | WATCH |
+| 8 | TRUMP/USD | 0.7837 | 34.018 | 43.573 | +1.04% | -1.19% | 0.64x | 5.1 | 2026-12-03T05:13:44.170912+00:00 | Not calibrated | WEAK 22/100 | VERY_HIGH 80/100 | Do nothing | WATCH |
+| 9 | WIF/USD | 0.1382 | 33.327 | 33.484 | +0.88% | +0.07% | 0.95x | 7.2 | 2026-12-03T05:13:44.170912+00:00 | Not calibrated | WEAK 37/100 | VERY_HIGH 74/100 | Watch | WATCH |
+| 10 | TIA/USD | 0.329 | 30.589 | 37.529 | +1.32% | -0.12% | 0.37x | 6.1 | 2026-12-03T05:13:44.170912+00:00 | Not calibrated | WEAK 20/100 | EXTREME 88/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | NEAR/USD | 67.680 | 3.2061 | -0.16% | 0.68x |
-| 2 | USELESS/USD | 57.399 | 0.1022 | -0.40% | 4.58x |
-| 3 | NIGHT/USD | 53.242 | 0.04856 | +0.25% | 1.65x |
-| 4 | SPK/USD | 51.654 | 0.014011 | -1.04% | 3.96x |
-| 5 | SENT/USD | 43.928 | 0.026774 | +0.52% | 1.54x |
-| 6 | PEPE/USD | 43.224 | 3.38e-06 | -0.47% | 0.55x |
-| 7 | TRUMP/USD | 42.394 | 0.7838 | -0.06% | 0.89x |
-| 8 | W/USD | 39.125 | 0.009006 | -0.21% | 1.25x |
-| 9 | BILL/USD | 38.424 | 0.005765 | +0.92% | 0.76x |
-| 10 | CAP/USD | 35.618 | 0.092677 | +0.09% | 0.73x |
-| 11 | WLD/USD | 33.082 | 0.241 | -0.49% | 0.29x |
+| 1 | NEAR/USD | 64.709 | 3.19 | -0.41% | 0.55x |
+| 2 | USELESS/USD | 61.585 | 0.10217 | -1.28% | 1.91x |
+| 3 | NIGHT/USD | 54.570 | 0.0485 | -0.06% | 0.55x |
+| 4 | TRUMP/USD | 43.573 | 0.7837 | -1.19% | 0.64x |
+| 5 | PEPE/USD | 42.248 | 3.383e-06 | -0.35% | 1.16x |
+| 6 | SENT/USD | 41.913 | 0.026706 | -0.63% | 1.38x |
+| 7 | W/USD | 39.045 | 0.008998 | -0.28% | 0.77x |
+| 8 | TIA/USD | 37.529 | 0.329 | -0.12% | 0.37x |
+| 9 | CAP/USD | 36.514 | 0.092808 | -0.34% | 1.72x |
+| 10 | WIF/USD | 33.484 | 0.1382 | +0.07% | 0.95x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -58,15 +56,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2821; predictions: 25892; observations: 1710899.
-- Matured sampled outcomes across 1/6/24/48h: 72167; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
-- Observed +30% hits: 381 (sampled only; not a success-rate estimate).
+- Persisted scans: 2822; predictions: 25902; observations: 1711509.
+- Matured sampled outcomes across 1/6/24/48h: 72203; gap abstentions: 25968. Per-horizon counts require independent audit; do not infer held-out lift.
+- Observed +30% hits: 382 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 13; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 14; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -75,31 +73,29 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 47039281944 · **Generation:** 2821 · **Legacy run:** 47039281944
-**Main quote time:** 2026-12-03T05:03:52.210313+00:00 · **Legacy report time:** 2026-12-03T05:04:49.418990+00:00
+**Writer:** 47040508335 · **Generation:** 2822 · **Legacy run:** 47040508335
+**Main quote time:** 2026-12-03T05:13:51.060163+00:00 · **Legacy report time:** 2026-12-03T05:14:49.226773+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | USELESS/USD | 0.1022 | 70.42 | -0.40% | 4.58x | MODERATE 50/100 | VERY_HIGH 73/100 | Watch |
-| 2 | NEAR/USD | 3.2061 | 63.68 | -0.16% | 0.68x | WEAK 37/100 | VERY_HIGH 76/100 | Watch |
-| 3 | SPK/USD | 0.014011 | 61.47 | -1.04% | 3.96x | MODERATE 51/100 | EXTREME 89/100 | Do nothing |
-| 4 | NIGHT/USD ⭐ | 0.04856 | 60.96 | +0.25% | 1.65x | STRONG 85/100 | HIGH 55/100 | Consider small entry |
-| 5 | SENT/USD ⭐ | 0.026774 | 51.92 | +0.52% | 1.54x | STRONG 81/100 | HIGH 60/100 | Consider small entry |
-| 6 | TRUMP/USD | 0.7838 | 40.99 | -0.06% | 0.89x | WEAK 25/100 | HIGH 68/100 | Do nothing |
-| 7 | BILL/USD | 0.005765 | 40.64 | +0.92% | 0.76x | MODERATE 45/100 | HIGH 68/100 | Watch |
-| 8 | W/USD | 0.009006 | 40.57 | -0.21% | 1.25x | WEAK 30/100 | VERY_HIGH 80/100 | Do nothing |
-| 9 | PEPE/USD | 3.38e-06 | 36.42 | -0.47% | 0.55x | WEAK 23/100 | VERY_HIGH 76/100 | Do nothing |
-| 10 | CAP/USD | 0.092677 | 33.43 | +0.09% | 0.73x | WEAK 37/100 | VERY_HIGH 75/100 | Watch |
-| 11 | WLD/USD | 0.241 | 23.46 | -0.49% | 0.29x | WEAK 17/100 | VERY_HIGH 81/100 | Do nothing |
+| 1 | USELESS/USD | 0.10217 | 64.32 | -1.28% | 1.91x | WEAK 42/100 | VERY_HIGH 77/100 | Do nothing |
+| 2 | NEAR/USD | 3.19 | 58.17 | -0.41% | 0.55x | WEAK 34/100 | VERY_HIGH 76/100 | Do nothing |
+| 3 | NIGHT/USD | 0.0485 | 49.71 | -0.06% | 0.55x | WEAK 30/100 | VERY_HIGH 76/100 | Do nothing |
+| 4 | SENT/USD | 0.026706 | 42.60 | -0.63% | 1.38x | WEAK 41/100 | HIGH 66/100 | Watch |
+| 5 | PEPE/USD | 3.383e-06 | 42.11 | -0.35% | 1.16x | WEAK 31/100 | HIGH 68/100 | Do nothing |
+| 6 | CAP/USD | 0.092808 | 42.07 | -0.34% | 1.72x | WEAK 41/100 | HIGH 66/100 | Watch |
+| 7 | W/USD | 0.008998 | 35.39 | -0.28% | 0.77x | WEAK 23/100 | VERY_HIGH 80/100 | Do nothing |
+| 8 | TRUMP/USD | 0.7837 | 34.02 | -1.19% | 0.64x | WEAK 22/100 | VERY_HIGH 80/100 | Do nothing |
+| 9 | WIF/USD | 0.1382 | 33.33 | +0.07% | 0.95x | WEAK 37/100 | VERY_HIGH 74/100 | Watch |
+| 10 | TIA/USD | 0.329 | 30.59 | -0.12% | 0.37x | WEAK 20/100 | EXTREME 88/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | NIGHT/USD ⭐ | 0.04851 | 57.51 | +0.25% | 1.65x | 13735 | STRONG 84/100 | HIGH 55/100 | Consider small entry |
-| 2 | SENT/USD ⭐ | 0.02677 | 54.33 | +0.52% | 1.54x | 7455 | STRONG 82/100 | HIGH 60/100 | Consider small entry |
+| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
 
-**Same-run overlap:** NIGHT/USD, SENT/USD
+**Same-run overlap:** None
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
