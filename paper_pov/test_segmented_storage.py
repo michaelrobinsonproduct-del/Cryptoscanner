@@ -4,6 +4,7 @@ import datetime as dt
 import hashlib
 import json
 import unittest
+from unittest.mock import patch
 import zlib
 import base64
 import tempfile
@@ -32,6 +33,33 @@ class StorageTests(unittest.TestCase):
         self.assertEqual(storage.replay_segments(segments), state)
         entries = [storage.manifest_entry(s) for s in segments]
         self.assertEqual(storage.verify_manifest_chain(entries, segments), state)
+
+    def test_replay_verifies_each_state_once_without_changing_digests(self):
+        state = ledger.empty()
+        segments = []
+        # Include missing-window abstentions, matured labels and eviction.
+        for offset in (0, 30, 60, 120, 360, 51*60, 52*60):
+            state, packed = transition(state, offset)
+            segments.append(packed)
+        with patch.object(ledger, "verify", wraps=ledger.verify) as verify:
+            replayed = storage.replay_segments(segments)
+            self.assertEqual(verify.call_count, len(segments)+1)
+        self.assertEqual(ledger.canonical(replayed), ledger.canonical(state))
+        # An arbitrary externally supplied state cannot bypass verification.
+        damaged = copy.deepcopy(state)
+        damaged["observations"][0]["price"] = 12345
+        with self.assertRaisesRegex(ValueError,"checksum"):
+            ledger.advance(damaged,synthetic(53*60),SHA,storage.MAX_RAW_BYTES)
+
+    def test_checksum_capacity_exact_boundary(self):
+        state = ledger.advance(ledger.empty(),synthetic(0),SHA)
+        # Include non-ASCII strings to check canonical escaping too.
+        state["fixture_extra"] = "é/\\u2603"
+        ledger.seal(state)
+        exact = len(ledger.canonical(state))
+        self.assertEqual(ledger.verify(state,exact),state)
+        with self.assertRaisesRegex(ValueError,"capacity"):
+            ledger.verify(state,exact-1)
 
     def test_archive_survives_50h_eviction(self):
         before = ledger.empty()
