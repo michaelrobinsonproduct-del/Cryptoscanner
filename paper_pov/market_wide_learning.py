@@ -1121,7 +1121,7 @@ def train_archive_shadow(cohort_path, *, training_end_utc, holdout_start_utc,
 
 
 
-def train_cumulative_market_model(cohort_path, state, *, expected_archive_sha256, additional_archives=(), retained_observed=(), historical_trade_directory=None, compact_seed=None, original_cohort_hashes=None, cold_state_directory=None):
+def train_cumulative_market_model(cohort_path, state, *, expected_archive_sha256, additional_archives=(), retained_observed=(), historical_trade_directory=None, compact_seed=None, original_cohort_hashes=None, cold_state_directory=None, historical_trade_summary=None, historical_trade_summary_run=None, historical_trade_summary_branch=None):
     """Refit on archived and newly matured independent labels, then freeze.
 
     This is a new prospective model, not a repeat of the historical holdout.
@@ -1210,6 +1210,12 @@ def train_cumulative_market_model(cohort_path, state, *, expected_archive_sha256
     # Admit only randomly/outcome-independently sampled windows to the main
     # fit once that sampling provenance is recorded and verified.
     trade_examples=trade_positives=0
+    if historical_trade_summary is not None:
+        if historical_trade_directory is not None:
+            raise ValueError("Choose raw or compact historical research, not both")
+        from .historical_trade_summary import research_at_cutoff
+        trade_receipts,trade_examples,trade_positives=research_at_cutoff(
+            historical_trade_summary,cutoff,run_id=historical_trade_summary_run,branch=historical_trade_summary_branch)
     if historical_trade_directory is not None:
         from .historical_trade_batch import verified_trade_cohorts
         for c, receipt in verified_trade_cohorts(historical_trade_directory):
@@ -1249,7 +1255,7 @@ def train_cumulative_market_model(cohort_path, state, *, expected_archive_sha256
             "source_counts":counts,"training_data_cutoff_utc":cutoff.isoformat(),
             "historical_trade_research":{"complete_window_receipts":trade_receipts,
                 "feature_complete_mature_48h_examples":trade_examples,"positive_examples":trade_positives,
-                "included_in_strict_fit":False,"reason":("OUTCOME_ENRICHED_SAMPLING_NOT_YET_QUALIFIED" if historical_trade_directory is not None else "HISTORICAL_TRADE_EVIDENCE_NOT_AVAILABLE")},
+                "included_in_strict_fit":False,"reason":("OUTCOME_ENRICHED_SAMPLING_NOT_YET_QUALIFIED" if historical_trade_directory is not None or historical_trade_summary is not None else "HISTORICAL_TRADE_EVIDENCE_NOT_AVAILABLE")},
             "state_asof_utc":observed_asof.isoformat(),"purge_hours":48,
             "comparison_status":"FUTURE_HOLDOUT_NOT_YET_MATURE",
             "source_authenticated":False,"production_applied":False,
@@ -1362,6 +1368,9 @@ def main(argv=None):
     parser.add_argument("--additional-archive",action="append",nargs=2,metavar=("COHORT_PATH","SHA256"),default=[])
     parser.add_argument("--retained-observed",action="append",nargs=2,metavar=("COHORT_PATH","SNAPSHOT_SET_SHA256"),default=[])
     parser.add_argument("--historical-trade-directory",type=Path)
+    parser.add_argument("--historical-trade-summary",type=Path)
+    parser.add_argument("--historical-trade-summary-run")
+    parser.add_argument("--historical-trade-summary-branch")
     parser.add_argument("--compact-seed",type=Path)
     parser.add_argument("--cold-state-directory",type=Path)
     parser.add_argument("--prior-cold-directory",type=Path)
@@ -1380,7 +1389,9 @@ def main(argv=None):
         report=train_cumulative_market_model(args.ledger,json.loads(args.cumulative_state.read_text()),
                                              expected_archive_sha256=args.cumulative_archive_sha256,
                                              additional_archives=args.additional_archive,retained_observed=args.retained_observed,historical_trade_directory=args.historical_trade_directory,compact_seed=args.compact_seed,
-                                             original_cohort_hashes=args.original_cohort_hash,cold_state_directory=args.cold_state_directory)
+                                             original_cohort_hashes=args.original_cohort_hash,cold_state_directory=args.cold_state_directory,
+                                             historical_trade_summary=json.loads(args.historical_trade_summary.read_text()) if args.historical_trade_summary else None,
+                                             historical_trade_summary_run=args.historical_trade_summary_run,historical_trade_summary_branch=args.historical_trade_summary_branch)
         args.output.parent.mkdir(parents=True,exist_ok=True)
         args.output.write_text(json.dumps(report,sort_keys=True)+"\n")
         print(json.dumps(report,sort_keys=True))

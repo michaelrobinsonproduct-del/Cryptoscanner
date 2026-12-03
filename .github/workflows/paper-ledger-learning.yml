@@ -54,6 +54,8 @@ on:
       - 'paper_pov/post_q3_observed_recovery.py'
       - 'paper_pov/historical_trade_recovery.py'
       - 'paper_pov/historical_trade_batch.py'
+      - 'paper_pov/historical_trade_summary.py'
+      - 'paper_pov/test_historical_trade_summary.py'
       - 'paper_pov/historical_coarse_discovery.py'
       - 'paper_pov/test_historical_coarse_discovery.py'
       - 'paper_pov/test_historical_trade_batch.py'
@@ -308,7 +310,7 @@ jobs:
           fi
           python -m paper_pov.approved_market_bootstrap verify --marker docs/market-wide-bootstrap-20261119.json
       - name: Focused market learning acceptance
-        run: python -m unittest paper_pov.test_market_wide_learning paper_pov.test_learning_retention paper_pov.test_learning_checkpoint_discovery paper_pov.test_shadow_watch_delivery -v
+        run: python -m unittest paper_pov.test_market_wide_learning paper_pov.test_learning_retention paper_pov.test_learning_checkpoint_discovery paper_pov.test_shadow_watch_delivery paper_pov.test_historical_trade_summary -v
       - name: Select latest persisted public paper ledger
         env:
           REQUESTED_RUN: ${{ inputs.paper_run_id }}
@@ -494,30 +496,24 @@ jobs:
             gh run download 44244545891 -n market-wide-strict-seed-44244545891 -D evidence/historical-compact
           fi
           python -c 'import json; d=json.load(open("evidence/historical-compact/strict-training-seed/manifest.json")); assert d["digest"]=="98059c9e5019a125202ccbe71dcc23cfeed60f88587a3bb4332d9c1a0e67b6e5"'
-          mkdir -p evidence/historical-trades
-          learning_branch=${GITHUB_HEAD_REF:-${GITHUB_REF_NAME}}
-          if ! trade_run=$(python -m paper_pov.learning_checkpoint_discovery trades "$learning_branch" --include-current); then
-            echo "::warning::Historical research discovery failed; strict training continues without optional research"
-            trade_run=""
-          fi
-          # Historical trades are separate research, not an input to the strict
-          # fit. Do not stop continuous strict training when research expires.
+          # The strict fit excludes outcome-enriched trade windows. Read only
+          # the compact verified summary from an exact successful raw owner;
+          # never download hundreds of MB of raw trade history on this path.
           trade_args=()
-          if [ -z "$trade_run" ] && [ "$ALLOW_MAIN_BOOTSTRAP" = "true" ]; then
-            [[ "$BOOTSTRAP_RUN" =~ ^[0-9]+$ ]]
-            [[ "$BOOTSTRAP_SHA" =~ ^[0-9a-f]{40}$ ]]
-            seed=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$BOOTSTRAP_RUN/artifacts?per_page=100" --jq '.artifacts[]|select(.expired==false and .name=="historical-trade-batch-'"$BOOTSTRAP_RUN"'")|.id')
-            if [ -n "$seed" ]; then
-              test "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$BOOTSTRAP_RUN/jobs?per_page=100" --jq '.jobs[]|select(.name=="historical-trade-recovery-pilot")|.status+":"+(.conclusion//"")+":"+(.run_id|tostring)+":"+.head_sha')" = "completed:success:$BOOTSTRAP_RUN:$BOOTSTRAP_SHA"
-              trade_run="$BOOTSTRAP_RUN"
+          learning_branch=${GITHUB_HEAD_REF:-${GITHUB_REF_NAME}}
+          mkdir -p evidence/historical-trade-summary
+          if trade_run=$(python -m paper_pov.learning_checkpoint_discovery trades "$learning_branch" --include-current) && [ -n "$trade_run" ]; then
+            if gh run download "$trade_run" -n "historical-trade-summary-$trade_run" -D evidence/historical-trade-summary &&
+              python -m paper_pov.historical_trade_summary --verify evidence/historical-trade-summary/summary.json --run "$trade_run" --branch "$learning_branch"; then
+              trade_args=(--historical-trade-summary evidence/historical-trade-summary/summary.json --historical-trade-summary-run "$trade_run" --historical-trade-summary-branch "$learning_branch")
+              echo "HISTORICAL_TRADE_COMPACT_RECEIPT=$trade_run"
+            else
+              echo "::notice::Compact historical research unavailable; strict fit continues unchanged"
             fi
-          fi
-          if [ -n "$trade_run" ]; then
-            gh run download "$trade_run" -n "historical-trade-batch-$trade_run" -D evidence/historical-trades
-            trade_args=(--historical-trade-directory evidence/historical-trades)
           else
-            echo "::notice::Historical trade research currently unavailable; strict fit uses independently qualified seed/live evidence"
+            echo "::notice::Historical research owner unavailable; strict fit continues unchanged"
           fi
+          echo "STRICT_TRAINING_BEGIN=$(date -u +%FT%TZ)"
           python -m paper_pov.market_wide_learning evidence/historical-seed/market-wide-cohorts.jsonl.gz \
             "${trade_args[@]}" \
             --cumulative-state evidence/market-wide-state.json \
@@ -530,6 +526,7 @@ jobs:
             --original-cohort-hash 8c4d7e86d170b17a7a6a3d4ebf9fae1d5cd5f4844f5b1c33a1605f0650823d63 \
             --original-cohort-hash 287a405ba7f99c61df3075737e24e3f24e30137a9c45fbcee1671f257b35474c \
             --output evidence/market-wide-training-report.json
+          echo "STRICT_TRAINING_FINISHED=$(date -u +%FT%TZ)"
           export PRIOR_MARKET_RUN=""
           if [ -s evidence/market-prior/market-wide-model-origin-run.txt ]; then
             PRIOR_MARKET_RUN=$(cat evidence/market-prior/market-wide-model-origin-run.txt)
@@ -658,7 +655,9 @@ jobs:
   historical-trade-recovery-pilot:
     if: github.event_name == 'pull_request' || (github.event_name == 'push' && github.ref == 'refs/heads/main') || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && vars.MARKET_WIDE_HISTORICAL_RECOVERY_ENABLED != 'false' && (vars.MARKET_WIDE_LEARNING_ENABLED != 'false' || inputs.market_learning_bootstrap == true))
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    # Initial compact summary reconstructs retained complete windows once.
+    # Subsequent runs reuse identical cursor bytes; raw recovery remains independent.
+    timeout-minutes: 25
     concurrency:
       group: market-wide-historical-recovery-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
       cancel-in-progress: false
@@ -691,7 +690,7 @@ jobs:
           fi
           python -m paper_pov.approved_market_bootstrap verify --marker docs/market-wide-bootstrap-20261119.json
       - name: Test bounded cursor replay and window reuse
-        run: python -m unittest paper_pov.test_historical_trade_recovery paper_pov.test_historical_trade_batch paper_pov.test_historical_coarse_discovery -v
+        run: python -m unittest paper_pov.test_historical_trade_recovery paper_pov.test_historical_trade_batch paper_pov.test_historical_coarse_discovery paper_pov.test_historical_trade_summary -v
       - name: Recover bounded historical windows using verified observed universe and retained cursor state
         run: |
           set -euo pipefail
@@ -714,6 +713,7 @@ jobs:
           if [ -n "$prior" ]; then
             gh run download "$prior" -n "historical-trade-batch-$prior" -D evidence/trades-prior
             args=(--prior evidence/trades-prior)
+            echo "TRADE_SUMMARY_PRIOR_RUN=$prior" >> "$GITHUB_ENV"
           elif [ "$LEARNING_SCOPE" = "main" ]; then
             test "$ALLOW_MAIN_BOOTSTRAP" = "true" || { echo "::error::Main historical cursor checkpoint unavailable; explicit recovery required"; exit 1; }
             [[ "$BOOTSTRAP_RUN" =~ ^[0-9]+$ ]]
@@ -734,6 +734,29 @@ jobs:
         with:
           name: historical-trade-batch-${{ github.run_id }}
           path: evidence/october-trades/
+          if-no-files-found: error
+          retention-days: 90
+
+      - name: Reconstruct compact historical research evidence
+        id: trade_summary
+        timeout-minutes: 12
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          mkdir -p evidence/trades-summary-prior
+          prior_args=()
+          if [ -n "${TRADE_SUMMARY_PRIOR_RUN:-}" ]; then
+            if gh run download "$TRADE_SUMMARY_PRIOR_RUN" -n "historical-trade-summary-$TRADE_SUMMARY_PRIOR_RUN" -D evidence/trades-summary-prior; then
+              prior_args=(--prior evidence/trades-summary-prior/summary.json --prior-run "$TRADE_SUMMARY_PRIOR_RUN" --prior-directory evidence/trades-prior)
+            fi
+          fi
+          python -m paper_pov.historical_trade_summary --directory evidence/october-trades --output evidence/trade-summary/summary.json --run "$GITHUB_RUN_ID" --branch "$PR_BRANCH" "${prior_args[@]}"
+      - name: Retain independently reconstructed compact trade research
+        if: steps.trade_summary.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: historical-trade-summary-${{ github.run_id }}
+          path: evidence/trade-summary/summary.json
           if-no-files-found: error
           retention-days: 90
 
