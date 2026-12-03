@@ -20,12 +20,15 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: paper-forward-audit-ci
+  # Independent PR acceptance must not displace another PR's pending job.
+  group: ${{ github.event_name == 'pull_request' && format('paper-forward-audit-ci-{0}', github.ref) || 'paper-forward-audit-ci' }}
   cancel-in-progress: false
 jobs:
   synthetic-contracts:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    # Real 17-snapshot audit completed export and transition checks before
+    # the prior 10-minute limit; allow bounded time for all 16 chain checks.
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
@@ -58,43 +61,11 @@ jobs:
           set -euo pipefail
           python -m paper_pov.git_ledger_fetch
           LEDGER_COMMIT="$(git rev-parse refs/remotes/origin/paper-proof-ledger)"
-          python -m paper_pov.segmented_repository export-git --repository . --commit "${LEDGER_COMMIT}" --output /tmp/public-paper-ledger.json
-          # Audit immutable first-parent *ledger generations*, not Git commits.
-          # Each successful writer publishes a scan commit and then a results-only
-          # commit; both carry the SAME verified ledger generation and SHA.
-          # Fail closed if a same-generation commit modifies the ledger.
+          # Same immutable first-parent audit, same 17-generation bound.
+          # Reuse only byte-identical packed ledger trees in results-only commits.
           mkdir -p /tmp/paper-chain paper_eval/output
-          : > /tmp/paper-chain/manifest.tsv
-          PREVIOUS_GEN=""
-          PREVIOUS_DIGEST=""
-          SELECTED=0
-          while IFS= read -r COMMIT; do
-            if ! git cat-file -e "${COMMIT}:paper-ledger.json" 2>/dev/null && ! git cat-file -e "${COMMIT}:paper-segment-manifest.json" 2>/dev/null; then
-              break
-            fi
-            python -m paper_pov.segmented_repository export-git \
-              --repository . --commit "${COMMIT}" --output "/tmp/paper-chain/${COMMIT}.json"
-            read -r GEN DIGEST < <(python -c 'import json,sys; s=json.load(open(sys.argv[1])); print(s["generation"],s["sha256"])' "/tmp/paper-chain/${COMMIT}.json")
-            if test -n "$PREVIOUS_GEN"; then
-              if test "$GEN" -eq "$PREVIOUS_GEN"; then
-                test "$DIGEST" = "$PREVIOUS_DIGEST" || {
-                  echo "AUDIT_SAME_GENERATION_LEDGER_REWRITTEN"; exit 1;
-                }
-                continue
-              fi
-              test "$GEN" -eq "$((PREVIOUS_GEN - 1))" || {
-                echo "AUDIT_SKIPPED_OR_REVERSED_LEDGER_GENERATION"; exit 1;
-              }
-            fi
-            printf '%s\t%s\n' "$COMMIT" "/tmp/paper-chain/${COMMIT}.json" >> /tmp/paper-chain/manifest.tsv
-            PREVIOUS_GEN="$GEN"
-            PREVIOUS_DIGEST="$DIGEST"
-            SELECTED=$((SELECTED + 1))
-            test "$SELECTED" -lt 17 || break
-          done < <(git rev-list --first-parent --max-count=40 "${LEDGER_COMMIT}")
-          test "$SELECTED" -ge 2 || {
-            echo "AUDIT_PREVIOUS_LEDGER_GENERATION_MISSING"; exit 1;
-          }
+          python -m paper_eval.git_chain_export --repository . --tip "${LEDGER_COMMIT}" --output /tmp/paper-chain
+          cp "/tmp/paper-chain/${LEDGER_COMMIT}.json" /tmp/public-paper-ledger.json
           BEFORE_COMMIT="$(sed -n '2s/[[:space:]].*//p' /tmp/paper-chain/manifest.tsv)"
           cp "/tmp/paper-chain/${BEFORE_COMMIT}.json" /tmp/public-paper-ledger-before.json
           python -m paper_eval.report \

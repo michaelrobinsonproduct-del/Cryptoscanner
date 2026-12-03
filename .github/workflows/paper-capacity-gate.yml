@@ -13,7 +13,8 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: paper-capacity-readonly
+  # Independent PR acceptance must not displace another PR's pending job.
+  group: ${{ github.event_name == 'pull_request' && format('paper-capacity-readonly-{0}', github.ref) || 'paper-capacity-readonly' }}
   cancel-in-progress: false
 jobs:
   forecast:
@@ -36,11 +37,10 @@ jobs:
       - name: Independently size genuine public Git ledger
         run: |
           set -euo pipefail
-          git fetch --no-tags --depth=4096 origin refs/heads/paper-proof-ledger:refs/remotes/origin/paper-proof-ledger
+          python -m paper_pov.git_ledger_fetch --fetch-timeout 600
           LEDGER_COMMIT="$(git rev-parse refs/remotes/origin/paper-proof-ledger)"
           echo "$LEDGER_COMMIT" > /tmp/paper-capacity-base.sha
-          CHECKPOINT="$(git show "${LEDGER_COMMIT}:paper-segment-manifest.json" | python -c 'import json,sys;print(json.load(sys.stdin)["checkpoint"]["git_commit"])')"
-          git cat-file -e "${CHECKPOINT}^{commit}" 2>/dev/null || git fetch --no-tags --depth=1 origin "$CHECKPOINT"
+          echo "PAPER_CAPACITY_FULL_REPLAY_BEGIN $LEDGER_COMMIT"
           python -m paper_pov.segmented_repository export-git \
             --repository . --commit "$LEDGER_COMMIT" \
             --output /tmp/paper-capacity-ledger.json --full-replay

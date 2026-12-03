@@ -30,13 +30,10 @@ jobs:
       - name: Authenticate actual public Git ledger and its immutable checkpoint
         run: |
           set -euo pipefail
-          git fetch --no-tags --depth=4096 origin refs/heads/paper-proof-ledger:refs/remotes/origin/paper-proof-ledger
+          python -m paper_pov.git_ledger_fetch --fetch-timeout 600
           git rev-parse refs/remotes/origin/paper-proof-ledger > /tmp/paper-base.sha
           BASE="$(cat /tmp/paper-base.sha)"
-          if git cat-file -e "${BASE}:paper-segment-manifest.json" 2>/dev/null; then
-            CHECKPOINT="$(git show "${BASE}:paper-segment-manifest.json" | python -c 'import json,sys;print(json.load(sys.stdin)["checkpoint"]["git_commit"])')"
-            git cat-file -e "${CHECKPOINT}^{commit}" 2>/dev/null || git fetch --no-tags --depth=1 origin "$CHECKPOINT"
-          fi
+          echo "PAPER_FULL_REPLAY_BEGIN $BASE"
           python -m paper_pov.segmented_repository export-git \
             --repository . --commit "$BASE" --output /tmp/paper-dryrun-before.json --full-replay
       - name: Real bounded public Kraken PAPER scan, NO ledger push
@@ -51,16 +48,41 @@ jobs:
             --report paper_pov/output/latest.json --source-sha "$(git rev-parse HEAD)" \
             --staged /tmp/paper-staged --next-ledger /tmp/paper-dryrun-after.json \
             --scoreboard /tmp/paper-dryrun-score.json
-          python -m paper_pov.segmented_repository verify \
-            --directory /tmp/paper-staged --full-replay --git-repository .
           python - <<'PY'
-          import json
+          import json, subprocess
           from pathlib import Path
           from paper_pov import ledger, segmented_repository as repo, segmented_storage as storage
           from paper_pov.retention_acceptance import verify_transition
+          # The preceding export-git --full-replay already authenticated the
+          # entire history of this exact immutable base, including archived
+          # origins. Prove the staged extension by preserving that manifest
+          # prefix and replaying the single new segment from the verified
+          # state, not by recursively redoing the entire historical audit.
           before=ledger.verify(json.loads(Path("/tmp/paper-dryrun-before.json").read_bytes()),storage.MAX_RAW_BYTES)
           after=ledger.verify(json.loads(Path("/tmp/paper-dryrun-after.json").read_bytes()),storage.MAX_RAW_BYTES)
-          assert after["sha256"]==repo.read_state("/tmp/paper-staged",True)[0]["sha256"]
+          base=Path("/tmp/paper-base.sha").read_text().strip()
+          assert subprocess.check_output(["git","rev-parse",base],text=True).strip()==base
+          base_manifest=json.loads(subprocess.check_output(["git","show",base+":"+repo.MANIFEST]))
+          assert base_manifest["head"]["generation"]==before["generation"]
+          assert base_manifest["head"]["ledger_sha256"]==before["sha256"]
+          staged=Path("/tmp/paper-staged")
+          staged_state,manifest=repo.read_state(staged,False)
+          assert staged_state==after
+          if manifest["checkpoint"]==base_manifest["checkpoint"]:
+              assert manifest["segments"][:-1]==base_manifest["segments"]
+          else:
+              checkpoint=manifest["checkpoint"]
+              assert checkpoint["git_commit"]==base
+              assert checkpoint["generation"]==before["generation"]
+              assert checkpoint["ledger_sha256"]==before["sha256"]
+              assert len(manifest["segments"])==1
+          repo.verify_checkpoint_origin(staged,".",full_replay=False)
+          entry=manifest["segments"][-1]
+          assert entry["generation"]==before["generation"]+1
+          assert entry["before_sha256"]==before["sha256"]
+          segment=(staged/repo._segment_path(entry["generation"])).read_bytes()
+          assert storage.replay_segments([segment],storage.pack_snapshot(before))==after
+          print("EXACT_VERIFIED_BASE_PLUS_NEW_TRANSITION_OK",base,before["generation"],after["generation"],flush=True)
           report=json.loads(Path("paper_pov/output/latest.json").read_bytes())
           import subprocess
           source_sha=subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()
@@ -128,6 +150,10 @@ jobs:
           base=Path("/tmp/paper-base.sha").read_text().strip()
           source=git("rev-parse", "HEAD")
           before,mode,paths=live.inventory(".",base)
+          # Compare the bounded runtime read to the exact same base already
+          # fully authenticated earlier in this job; never cache across runs.
+          verified_base=ledger.verify(json.loads(Path("/tmp/paper-dryrun-before.json").read_bytes()),storage.MAX_RAW_BYTES)
+          assert before==verified_base
           if mode!="segmented":
               raise ValueError("Actual packed ledger required for rollover rehearsal")
           report=json.loads(Path("paper_pov/output/latest.json").read_bytes())
@@ -182,7 +208,13 @@ jobs:
                   assert sorted(git("-C",str(worktree),"diff","--name-only",
                                     base,commit).splitlines())==changed
                   print("ARCHIVE_STEP_GIT_REPLAY_BEGIN", flush=True)
-                  recovered,kind=repo.read_git_state(worktree,commit,full_replay=True)
+                  # The local rollover commit's checkpoint is the exact,
+                  # previously full-replayed base. Reuse that proof within
+                  # this same audit while still fully replaying the new
+                  # Git-backed segment and comparing the recovered state.
+                  assert manifest["checkpoint"]["git_commit"]==base
+                  verified={(str(worktree.resolve()),base,True):(verified_base,"segmented")}
+                  recovered,kind=repo.read_git_state(worktree,commit,full_replay=True,_verified_git_states=verified)
                   print("ARCHIVE_STEP_GIT_REPLAY_OK", flush=True)
                   assert kind=="segmented" and recovered==after
                   for path in old_paths:

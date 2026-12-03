@@ -7,8 +7,13 @@ import datetime as dt
 import hashlib
 import json
 import math
+from functools import lru_cache
 from pathlib import Path
-from .scanner import utc, atomic_json
+from .scanner import utc as _parse_utc, atomic_json
+
+# Market snapshots repeat the same observation timestamp hundreds of times.
+# Cache immutable parse results only; invalid timestamps still fail normally.
+utc = lru_cache(maxsize=8192)(_parse_utc)
 
 HORIZONS = (1, 6, 24, 48)
 MAX_BYTES = 12_000_000
@@ -41,8 +46,14 @@ def verify(state, capacity_bytes=MAX_BYTES):
     digest = state.get("sha256")
     if not isinstance(digest, str) or len(digest) != 64:
         raise ValueError("Missing ledger checksum")
-    if seal(dict(state))["sha256"] != digest:
+    payload_bytes = canonical({k:v for k,v in state.items() if k != "sha256"})
+    if hashlib.sha256(payload_bytes).hexdigest() != digest:
         raise ValueError("Ledger checksum mismatch")
+    # canonical() writes compact JSON. Adding the verified 64-character
+    # checksum member to a nonempty object adds exactly one separator and
+    # the encoded member, irrespective of its sorted insertion position.
+    canonical_size = len(payload_bytes) + len(canonical({"sha256":digest})) - 1
+    del payload_bytes
     runs = state["runs"]
     if len({x["id"] for x in runs}) != len(runs):
         raise ValueError("Duplicate run IDs")
@@ -148,12 +159,22 @@ def verify(state, capacity_bytes=MAX_BYTES):
         raise ValueError("Nonregressing generation/scan count mismatch")
     if type(capacity_bytes) is not int or not 0 < capacity_bytes <= MAX_SEGMENTED_LOGICAL_BYTES:
         raise ValueError("Invalid logical ledger capacity")
-    if len(canonical(state)) > capacity_bytes:
+    if canonical_size > capacity_bytes:
         raise ValueError("Ledger capacity reached: archive/partition before proceeding")
     return state
 
 def advance(original, report, source_sha, capacity_bytes=MAX_BYTES):
+    """Public transition always validates its independently supplied input."""
     verify(original, capacity_bytes)
+    return _advance_verified(original, report, source_sha, capacity_bytes)
+
+
+def _advance_verified(original, report, source_sha, capacity_bytes):
+    """Private replay transition from a state already verified in this call chain.
+
+    The output still undergoes the complete ledger verification. Use only
+    with a private, unmodified verified predecessor; never an external cache.
+    """
     if not isinstance(source_sha, str) or len(source_sha) != 40 or any(c not in "0123456789abcdef" for c in source_sha):
         raise ValueError("Invalid immutable source commit SHA")
     if not isinstance(report, dict) or report.get("schema") != 1 or report.get("mode") != "PAPER_ONLY" or report.get("buy_approved") is not False or report.get("production_applied") is not False:

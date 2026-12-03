@@ -15,7 +15,15 @@ class VerifierWorkflowTests(unittest.TestCase):
         self.assertIn("cron: '21 * * * *'", self.code)
         self.assertIn("--before-commit", self.code)
         self.assertIn("--after-commit", self.code)
-        self.assertIn("paper_pov.segmented_repository export-git", self.code)
+        self.assertIn("paper_pov.git_ledger_fetch", self.code)
+        self.assertIn("paper_eval.git_chain_export --repository . --tip", self.code)
+        self.assertIn("paper_eval.chain", self.code)
+        self.assertIn("--manifest /tmp/paper-chain/manifest.tsv", self.code)
+        helper = Path("paper_eval/git_chain_export.py").read_text()
+        self.assertIn("repo.read_git_state(repository,commit)", helper)
+        self.assertIn("MAX_TRANSITIONS+1", helper)
+        self.assertIn('"--first-parent"', helper)
+        self.assertIn('"--is-ancestor", origin, older', helper)
 
     def test_pull_request_checks_use_exact_immutable_head(self):
         self.assertIn("github.event.pull_request.head.sha || github.sha", self.code)
