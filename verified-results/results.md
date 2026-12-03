@@ -2,29 +2,33 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-03T08:37:06.823715+00:00
+**UTC as-of:** 2026-12-03T08:49:18.756948+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47066983239
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47069278820
 **Source SHA:** 86f1b9fa1c8d83cc2288ff50f704594675eec70a
-**Previous ledger commit:** 1fc83f8d4ce82c4399313ce342951dd3a3202f6f (atomic ledger/results publication)
-**Ledger generation:** 2836 (remote push/readback verified)
+**Previous ledger commit:** 050f406be572d2440c5ffb0625629defd6a3cdc2 (atomic ledger/results publication)
+**Ledger generation:** 2837 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 610; OHLC screened: 6.
+**Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 610; OHLC screened: 8.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | TRUMP/USD | 0.7857 | 58.382 | 47.252 | +1.30% | -0.77% | 2.50x | 1.3 | 2026-12-03T08:37:04.743627+00:00 | Not calibrated | MODERATE 59/100 | HIGH 61/100 | Watch | WATCH |
-| 2 | PEARL/USD | 1.4831 | 38.279 | 44.353 | +1.34% | +0.05% | 0.37x | 4.7 | 2026-12-03T08:37:04.743627+00:00 | Not calibrated | WEAK 39/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 1 | NEAR/USD | 3.1594 | 77.153 | 56.138 | +0.57% | +1.20% | 2.77x | 5.7 | 2026-12-03T08:49:15.831792+00:00 | Not calibrated | STRONG 94/100 | HIGH 55/100 | Consider small entry | WATCH |
+| 2 | USELESS/USD | 0.09848 | 47.372 | 39.801 | +1.66% | +2.40% | 0.56x | 21.3 | 2026-12-03T08:49:15.831792+00:00 | Not calibrated | WEAK 44/100 | VERY_HIGH 82/100 | Watch | WATCH |
+| 3 | TRUMP/USD | 0.7792 | 41.770 | 38.160 | +0.46% | -0.70% | 1.71x | 7.7 | 2026-12-03T08:49:15.831792+00:00 | Not calibrated | WEAK 41/100 | HIGH 61/100 | Watch | WATCH |
+| 4 | PEARL/USD | 1.4781 | 29.357 | 35.559 | +1.00% | -0.38% | 0.57x | 17.6 | 2026-12-03T08:49:15.831792+00:00 | Not calibrated | WEAK 15/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | TRUMP/USD | 47.252 | 0.7857 | -0.77% | 2.50x |
-| 2 | PEARL/USD | 44.353 | 1.4831 | +0.05% | 0.37x |
+| 1 | NEAR/USD | 56.138 | 3.1594 | +1.20% | 2.77x |
+| 2 | USELESS/USD | 39.801 | 0.09848 | +2.40% | 0.56x |
+| 3 | TRUMP/USD | 38.160 | 0.7792 | -0.70% | 1.71x |
+| 4 | PEARL/USD | 35.559 | 1.4781 | -0.38% | 0.57x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -40,8 +44,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2836; predictions: 25981; observations: 1720049.
-- Matured sampled outcomes across 1/6/24/48h: 72613; gap abstentions: 26372. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 2837; predictions: 25985; observations: 1720659.
+- Matured sampled outcomes across 1/6/24/48h: 72623; gap abstentions: 26420. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 390 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -57,21 +61,23 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 47066983239 · **Generation:** 2836 · **Legacy run:** 47066983239
-**Main quote time:** 2026-12-03T08:37:06.823715+00:00 · **Legacy report time:** 2026-12-03T08:37:54.997952+00:00
+**Writer:** 47069278820 · **Generation:** 2837 · **Legacy run:** 47069278820
+**Main quote time:** 2026-12-03T08:49:18.756948+00:00 · **Legacy report time:** 2026-12-03T08:50:15.967073+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | TRUMP/USD | 0.7857 | 58.38 | -0.77% | 2.50x | MODERATE 59/100 | HIGH 61/100 | Watch |
-| 2 | PEARL/USD | 1.4831 | 38.28 | +0.05% | 0.37x | WEAK 39/100 | VERY_HIGH 70/100 | Watch |
+| 1 | NEAR/USD | 3.1594 | 77.15 | +1.20% | 2.77x | STRONG 94/100 | HIGH 55/100 | Consider small entry |
+| 2 | USELESS/USD ⭐ | 0.09848 | 47.37 | +2.40% | 0.56x | MODERATE 54/100 | VERY_HIGH 82/100 | Watch |
+| 3 | TRUMP/USD | 0.7792 | 41.77 | -0.70% | 1.71x | WEAK 41/100 | HIGH 61/100 | Watch |
+| 4 | PEARL/USD | 1.4781 | 29.36 | -0.38% | 0.57x | WEAK 15/100 | VERY_HIGH 82/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
+| 1 | USELESS/USD ⭐ | 0.09848 | 54.03 | +2.13% | 1.10x | 5333 | MODERATE 62/100 | VERY_HIGH 74/100 | Watch |
 
-**Same-run overlap:** None
+**Same-run overlap:** USELESS/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
