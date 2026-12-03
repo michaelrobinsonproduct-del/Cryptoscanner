@@ -2,33 +2,37 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-03T12:58:18.185447+00:00
+**UTC as-of:** 2026-12-03T13:08:21.777556+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47110260867
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47111951596
 **Source SHA:** 86f1b9fa1c8d83cc2288ff50f704594675eec70a
-**Previous ledger commit:** 815c490e6a5f464053463640d81e1867e4532ed6 (atomic ledger/results publication)
-**Ledger generation:** 2862 (remote push/readback verified)
+**Previous ledger commit:** 3cf2255d26feab0ce08de0d39c60f03e2c10218c (atomic ledger/results publication)
+**Ledger generation:** 2863 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 609; OHLC screened: 5.
+**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 610; OHLC screened: 7.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | XAUT/USD | 3732.5 | 72.362 | 56.249 | +2.76% | +0.22% | 8.50x | 0.3 | 2026-12-03T12:58:16.338567+00:00 | Not calibrated | STRONG 91/100 | HIGH 55/100 | Consider small entry | WATCH |
-| 2 | PAXG/USD | 3736.13 | 69.678 | 75.312 | +2.94% | +0.26% | 0.31x | 0.6 | 2026-12-03T12:58:16.338567+00:00 | Not calibrated | MODERATE 65/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 3 | CT/USD | 0.1413 | 53.833 | 56.315 | +5.06% | -1.34% | 1.42x | 21.2 | 2026-12-03T12:58:16.338567+00:00 | Not calibrated | WEAK 37/100 | EXTREME 89/100 | Do nothing | WATCH |
-| 4 | XPL/USD | 0.0459 | 21.921 | 35.228 | +0.99% | -1.17% | 0.25x | 8.7 | 2026-12-03T12:58:16.338567+00:00 | Not calibrated | WEAK 16/100 | EXTREME 85/100 | Do nothing | WATCH |
+| 1 | PAXG/USD | 3748.66 | 76.658 | 77.996 | +3.29% | +0.17% | 0.78x | 0.0 | 2026-12-03T13:08:19.836803+00:00 | Not calibrated | MODERATE 58/100 | HIGH 62/100 | Watch | WATCH |
+| 2 | CT/USD | 0.143 | 65.634 | 61.859 | +6.32% | +0.91% | 0.92x | 27.9 | 2026-12-03T13:08:19.836803+00:00 | Not calibrated | MODERATE 53/100 | EXTREME 86/100 | Do nothing | WATCH |
+| 3 | XAUT/USD | 3743.3 | 55.475 | 58.540 | +3.06% | +0.17% | 0.61x | 0.3 | 2026-12-03T13:08:19.836803+00:00 | Not calibrated | MODERATE 48/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 4 | INJ/USD | 6.11 | 54.967 | 42.716 | +1.43% | +4.21% | 0.12x | 19.7 | 2026-12-03T13:08:19.836803+00:00 | Not calibrated | MODERATE 52/100 | EXTREME 86/100 | Do nothing | WATCH |
+| 5 | XPL/USD | 0.0461 | 40.376 | 38.376 | +1.43% | +1.91% | 0.25x | 8.7 | 2026-12-03T13:08:19.836803+00:00 | Not calibrated | MODERATE 50/100 | VERY_HIGH 75/100 | Watch | WATCH |
+| 6 | BAT/USD | 0.07128 | 39.511 | 28.607 | +0.64% | +2.02% | 1.08x | 15.5 | 2026-12-03T13:08:19.836803+00:00 | Not calibrated | MODERATE 50/100 | VERY_HIGH 73/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | PAXG/USD | 75.312 | 3736.13 | +0.26% | 0.31x |
-| 2 | CT/USD | 56.315 | 0.1413 | -1.34% | 1.42x |
-| 3 | XAUT/USD | 56.249 | 3732.5 | +0.22% | 8.50x |
-| 4 | XPL/USD | 35.228 | 0.0459 | -1.17% | 0.25x |
+| 1 | PAXG/USD | 77.996 | 3748.66 | +0.17% | 0.78x |
+| 2 | CT/USD | 61.859 | 0.143 | +0.91% | 0.92x |
+| 3 | XAUT/USD | 58.540 | 3743.3 | +0.17% | 0.61x |
+| 4 | INJ/USD | 42.716 | 6.11 | +4.21% | 0.12x |
+| 5 | XPL/USD | 38.376 | 0.0461 | +1.91% | 0.25x |
+| 6 | BAT/USD | 28.607 | 0.07128 | +2.02% | 1.08x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -44,8 +48,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2862; predictions: 26064; observations: 1735907.
-- Matured sampled outcomes across 1/6/24/48h: 72717; gap abstentions: 27207. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 2863; predictions: 26070; observations: 1736517.
+- Matured sampled outcomes across 1/6/24/48h: 72719; gap abstentions: 27219. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 390 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -61,23 +65,25 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 47110260867 · **Generation:** 2862 · **Legacy run:** 47110260867
-**Main quote time:** 2026-12-03T12:58:18.185447+00:00 · **Legacy report time:** 2026-12-03T12:59:04.378307+00:00
+**Writer:** 47111951596 · **Generation:** 2863 · **Legacy run:** 47111951596
+**Main quote time:** 2026-12-03T13:08:21.777556+00:00 · **Legacy report time:** 2026-12-03T13:09:03.306819+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | XAUT/USD ⭐ | 3732.5 | 72.36 | +0.22% | 8.50x | STRONG 100/100 | HIGH 55/100 | Consider small entry |
-| 2 | PAXG/USD | 3736.13 | 69.68 | +0.26% | 0.31x | MODERATE 65/100 | VERY_HIGH 70/100 | Watch |
-| 3 | CT/USD | 0.1413 | 53.83 | -1.34% | 1.42x | WEAK 37/100 | EXTREME 89/100 | Do nothing |
-| 4 | XPL/USD | 0.0459 | 21.92 | -1.17% | 0.25x | WEAK 16/100 | EXTREME 85/100 | Do nothing |
+| 1 | PAXG/USD | 3748.66 | 76.66 | +0.17% | 0.78x | MODERATE 58/100 | HIGH 62/100 | Watch |
+| 2 | CT/USD | 0.143 | 65.63 | +0.91% | 0.92x | MODERATE 53/100 | EXTREME 86/100 | Do nothing |
+| 3 | XAUT/USD | 3743.3 | 55.48 | +0.17% | 0.61x | MODERATE 48/100 | VERY_HIGH 70/100 | Watch |
+| 4 | INJ/USD | 6.11 | 54.97 | +4.21% | 0.12x | MODERATE 52/100 | EXTREME 86/100 | Do nothing |
+| 5 | XPL/USD | 0.0461 | 40.38 | +1.91% | 0.25x | MODERATE 50/100 | VERY_HIGH 75/100 | Watch |
+| 6 | BAT/USD ⭐ | 0.07128 | 39.51 | +2.02% | 1.08x | MODERATE 60/100 | VERY_HIGH 73/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | XAUT/USD ⭐ | 3732.7 | 75.11 | +0.22% | 8.50x | 3305 | STRONG 100/100 | HIGH 55/100 | Consider small entry |
+| 1 | BAT/USD ⭐ | 0.07129 | 35.44 | +2.02% | 1.08x | 2416 | MODERATE 53/100 | VERY_HIGH 79/100 | Watch |
 
-**Same-run overlap:** XAUT/USD
+**Same-run overlap:** BAT/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
