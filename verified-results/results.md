@@ -2,33 +2,29 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-03T08:24:16.430932+00:00
+**UTC as-of:** 2026-12-03T08:37:06.823715+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47065501006
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47066983239
 **Source SHA:** 86f1b9fa1c8d83cc2288ff50f704594675eec70a
-**Previous ledger commit:** 3c7cc70b66d3f23215df81d926504ed78ab07483 (atomic ledger/results publication)
-**Ledger generation:** 2835 (remote push/readback verified)
+**Previous ledger commit:** 1fc83f8d4ce82c4399313ce342951dd3a3202f6f (atomic ledger/results publication)
+**Ledger generation:** 2836 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 610; OHLC screened: 8.
+**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 610; OHLC screened: 6.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | TRUMP/USD | 0.7911 | 45.713 | 49.672 | +2.00% | +0.31% | 0.45x | 6.3 | 2026-12-03T08:24:14.047513+00:00 | Not calibrated | MODERATE 53/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 2 | INJ/USD | 6.044 | 40.441 | 35.834 | +0.33% | +0.72% | 1.10x | 8.3 | 2026-12-03T08:24:14.047513+00:00 | Not calibrated | MODERATE 55/100 | HIGH 62/100 | Watch | WATCH |
-| 3 | PEARL/USD | 1.4873 | 38.087 | 34.224 | +1.63% | +2.07% | 0.35x | 29.0 | 2026-12-03T08:24:14.047513+00:00 | Not calibrated | WEAK 39/100 | VERY_HIGH 82/100 | Watch | WATCH |
-| 4 | USELESS/USD | 0.09753 | 25.060 | 31.197 | +0.68% | -0.30% | 0.53x | 24.7 | 2026-12-03T08:24:14.047513+00:00 | Not calibrated | WEAK 8/100 | EXTREME 88/100 | Do nothing | WATCH |
+| 1 | TRUMP/USD | 0.7857 | 58.382 | 47.252 | +1.30% | -0.77% | 2.50x | 1.3 | 2026-12-03T08:37:04.743627+00:00 | Not calibrated | MODERATE 59/100 | HIGH 61/100 | Watch | WATCH |
+| 2 | PEARL/USD | 1.4831 | 38.279 | 44.353 | +1.34% | +0.05% | 0.37x | 4.7 | 2026-12-03T08:37:04.743627+00:00 | Not calibrated | WEAK 39/100 | VERY_HIGH 70/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | TRUMP/USD | 49.672 | 0.7911 | +0.31% | 0.45x |
-| 2 | INJ/USD | 35.834 | 6.044 | +0.72% | 1.10x |
-| 3 | PEARL/USD | 34.224 | 1.4873 | +2.07% | 0.35x |
-| 4 | USELESS/USD | 31.197 | 0.09753 | -0.30% | 0.53x |
+| 1 | TRUMP/USD | 47.252 | 0.7857 | -0.77% | 2.50x |
+| 2 | PEARL/USD | 44.353 | 1.4831 | +0.05% | 0.37x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -44,8 +40,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2835; predictions: 25979; observations: 1719439.
-- Matured sampled outcomes across 1/6/24/48h: 72613; gap abstentions: 26336. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 2836; predictions: 25981; observations: 1720049.
+- Matured sampled outcomes across 1/6/24/48h: 72613; gap abstentions: 26372. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 390 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -61,24 +57,21 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 47065501006 · **Generation:** 2835 · **Legacy run:** 47065501006
-**Main quote time:** 2026-12-03T08:24:16.430932+00:00 · **Legacy report time:** 2026-12-03T08:25:09.445193+00:00
+**Writer:** 47066983239 · **Generation:** 2836 · **Legacy run:** 47066983239
+**Main quote time:** 2026-12-03T08:37:06.823715+00:00 · **Legacy report time:** 2026-12-03T08:37:54.997952+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | TRUMP/USD | 0.7911 | 45.71 | +0.31% | 0.45x | MODERATE 53/100 | VERY_HIGH 70/100 | Watch |
-| 2 | INJ/USD ⭐ | 6.044 | 40.44 | +0.72% | 1.10x | MODERATE 65/100 | HIGH 62/100 | Watch |
-| 3 | PEARL/USD | 1.4873 | 38.09 | +2.07% | 0.35x | WEAK 39/100 | VERY_HIGH 82/100 | Watch |
-| 4 | USELESS/USD | 0.09753 | 25.06 | -0.30% | 0.53x | WEAK 8/100 | EXTREME 88/100 | Do nothing |
+| 1 | TRUMP/USD | 0.7857 | 58.38 | -0.77% | 2.50x | MODERATE 59/100 | HIGH 61/100 | Watch |
+| 2 | PEARL/USD | 1.4831 | 38.28 | +0.05% | 0.37x | WEAK 39/100 | VERY_HIGH 70/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | ALGO/USD | 0.091 | 90.40 | +4.39% | 1.42x | 8562 | STRONG 85/100 | VERY_HIGH 71/100 | Watch |
-| 2 | INJ/USD ⭐ | 6.047 | 41.72 | +0.85% | 3.70x | 5271 | STRONG 86/100 | HIGH 55/100 | Consider small entry |
+| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
 
-**Same-run overlap:** INJ/USD
+**Same-run overlap:** None
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
