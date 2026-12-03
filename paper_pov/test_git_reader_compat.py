@@ -20,7 +20,15 @@ class DualFormatReaderContracts(unittest.TestCase):
         for name, outputs in WORKFLOWS.items():
             with self.subTest(name=name):
                 workflow = (ROOT / ".github/workflows" / name).read_text()
-                self.assertIn("paper_pov.segmented_repository export-git", workflow)
+                if name == "paper-forward-audit.yml":
+                    self.assertIn("paper_eval.git_chain_export --repository . --tip", workflow)
+                    exporter = (ROOT / "paper_eval/git_chain_export.py").read_text()
+                    self.assertIn("repo.read_git_state(repository,commit)", exporter)
+                    self.assertIn('"--is-ancestor", origin, older', exporter)
+                    self.assertIn("MAX_TRANSITIONS+1", exporter)
+                    self.assertIn("paper_eval.chain", workflow)
+                else:
+                    self.assertIn("paper_pov.segmented_repository export-git", workflow)
                 self.assertIn("paper_pov.git_ledger_fetch", workflow)
                 self.assertIn("contents: read", workflow)
                 self.assertNotIn("git push ", workflow)
