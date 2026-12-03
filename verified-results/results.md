@@ -2,49 +2,49 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-03T23:04:20.917262+00:00
+**UTC as-of:** 2026-12-03T23:15:40.692882+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47223041001
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47224669246
 **Source SHA:** 9c1501b87e0899bff5f9d0da9be26ac7f47b46e4
-**Previous ledger commit:** ab695ab52628876d50e03bba602385ea4d87b56a (atomic ledger/results publication)
-**Ledger generation:** 2920 (remote push/readback verified)
+**Previous ledger commit:** aeced7f074cbefcd0b805b87a082d72184cc224b (atomic ledger/results publication)
+**Ledger generation:** 2921 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 8s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Freshness:** Kraken public ticker client-observed, max quote age 9s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 627; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 609; valid market observations: 609; OHLC screened: 24.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | NEAR/USD | 3.5071 | 93.833 | 96.433 | +11.64% | -0.81% | 1.15x | 7.1 | 2026-12-03T23:04:12.726892+00:00 | Not calibrated | MODERATE 57/100 | HIGH 68/100 | Watch | WATCH |
-| 2 | NIGHT/USD | 0.05171 | 93.333 | 97.752 | +8.45% | +0.02% | 0.55x | 1.9 | 2026-12-03T23:04:12.726892+00:00 | Not calibrated | MODERATE 67/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 3 | INJ/USD | 6.331 | 84.353 | 88.306 | +5.10% | -1.17% | 1.19x | 4.7 | 2026-12-03T23:04:12.726892+00:00 | Not calibrated | MODERATE 52/100 | VERY_HIGH 72/100 | Watch | WATCH |
-| 4 | PEARL/USD | 1.5497 | 83.915 | 82.172 | +5.89% | +0.24% | 1.05x | 16.8 | 2026-12-03T23:04:12.726892+00:00 | Not calibrated | STRONG 72/100 | HIGH 68/100 | Watch | WATCH |
-| 5 | TRUMP/USD | 0.8224 | 82.328 | 80.330 | +6.03% | -0.87% | 1.64x | 7.3 | 2026-12-03T23:04:12.726892+00:00 | Not calibrated | MODERATE 61/100 | HIGH 61/100 | Watch | WATCH |
-| 6 | HYPE/USD | 65.54 | 65.608 | 68.196 | +2.10% | -0.63% | 1.06x | 3.1 | 2026-12-03T23:04:12.726892+00:00 | Not calibrated | WEAK 43/100 | HIGH 68/100 | Watch | WATCH |
-| 7 | MORPHO/USD | 1.61839 | 62.807 | 58.892 | +4.82% | -0.18% | 1.48x | 23.4 | 2026-12-03T23:04:12.726892+00:00 | Not calibrated | WEAK 41/100 | VERY_HIGH 73/100 | Watch | WATCH |
-| 8 | PAXG/USD | 3708.49 | 62.218 | 69.197 | +2.18% | +0.04% | 0.28x | 2.1 | 2026-12-03T23:04:12.726892+00:00 | Not calibrated | MODERATE 51/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 9 | HBAR/USD | 0.05037 | 61.050 | 53.583 | +0.78% | -0.55% | 2.02x | 4.0 | 2026-12-03T23:04:12.726892+00:00 | Not calibrated | MODERATE 61/100 | HIGH 61/100 | Watch | WATCH |
-| 10 | JUP/USD | 0.23802 | 55.799 | 62.169 | +4.44% | -0.30% | 0.51x | 8.4 | 2026-12-03T23:04:12.726892+00:00 | Not calibrated | WEAK 33/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
-| 11 | XAUT/USD | 3706.1 | 53.063 | 62.438 | +2.04% | -0.03% | 0.08x | 0.5 | 2026-12-03T23:04:12.726892+00:00 | Not calibrated | WEAK 32/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 12 | SHX/USD | 0.003271 | 41.034 | 44.382 | +2.22% | -0.33% | 0.83x | 6.1 | 2026-12-03T23:04:12.726892+00:00 | Not calibrated | WEAK 26/100 | VERY_HIGH 73/100 | Do nothing | WATCH |
+| 1 | NIGHT/USD | 0.05151 | 97.276 | 97.599 | +8.03% | -0.43% | 1.18x | 1.9 | 2026-12-03T23:15:31.959946+00:00 | Not calibrated | MODERATE 59/100 | HIGH 68/100 | Watch | WATCH |
+| 2 | NEAR/USD | 3.5054 | 91.161 | 99.144 | +11.58% | -0.40% | 0.40x | 1.7 | 2026-12-03T23:15:31.959946+00:00 | Not calibrated | MODERATE 51/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 3 | PEARL/USD | 1.5575 | 88.927 | 85.686 | +6.42% | +0.32% | 1.17x | 17.4 | 2026-12-03T23:15:31.959946+00:00 | Not calibrated | STRONG 74/100 | HIGH 68/100 | Watch | WATCH |
+| 4 | INJ/USD | 6.351 | 86.258 | 89.062 | +5.43% | -0.17% | 0.81x | 7.9 | 2026-12-03T23:15:31.959946+00:00 | Not calibrated | MODERATE 48/100 | HIGH 68/100 | Watch | WATCH |
+| 5 | TRUMP/USD | 0.8257 | 79.736 | 84.960 | +6.46% | -0.56% | 0.76x | 3.6 | 2026-12-03T23:15:31.959946+00:00 | Not calibrated | MODERATE 45/100 | HIGH 68/100 | Watch | WATCH |
+| 6 | XAUT/USD | 3709.2 | 77.560 | 63.502 | +2.12% | -0.19% | 8.99x | 0.3 | 2026-12-03T23:15:31.959946+00:00 | Not calibrated | MODERATE 69/100 | HIGH 61/100 | Watch | WATCH |
+| 7 | MORPHO/USD | 1.62105 | 74.025 | 65.208 | +5.00% | -0.55% | 2.16x | 13.3 | 2026-12-03T23:15:31.959946+00:00 | Not calibrated | MODERATE 62/100 | HIGH 67/100 | Watch | WATCH |
+| 8 | HYPE/USD | 65.71 | 70.590 | 70.815 | +2.37% | -0.39% | 1.17x | 1.5 | 2026-12-03T23:15:31.959946+00:00 | Not calibrated | MODERATE 45/100 | HIGH 68/100 | Watch | WATCH |
+| 9 | PAXG/USD | 3712.05 | 60.874 | 70.396 | +2.28% | -0.26% | 0.18x | 1.1 | 2026-12-03T23:15:31.959946+00:00 | Not calibrated | WEAK 35/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 10 | DGAI/USD | 0.88838 | 46.025 | 45.658 | +1.05% | +0.27% | 0.90x | 12.8 | 2026-12-03T23:15:31.959946+00:00 | Not calibrated | MODERATE 48/100 | HIGH 68/100 | Watch | WATCH |
+| 11 | JUP/USD | 0.23668 | 44.936 | 54.133 | +3.85% | -1.30% | 0.73x | 16.1 | 2026-12-03T23:15:31.959946+00:00 | Not calibrated | WEAK 22/100 | EXTREME 91/100 | Do nothing | WATCH |
+| 12 | HBAR/USD | 0.0503 | 43.387 | 52.578 | +0.64% | -0.63% | 0.40x | 4.0 | 2026-12-03T23:15:31.959946+00:00 | Not calibrated | WEAK 27/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | NIGHT/USD | 97.752 | 0.05171 | +0.02% | 0.55x |
-| 2 | NEAR/USD | 96.433 | 3.5071 | -0.81% | 1.15x |
-| 3 | INJ/USD | 88.306 | 6.331 | -1.17% | 1.19x |
-| 4 | PEARL/USD | 82.172 | 1.5497 | +0.24% | 1.05x |
-| 5 | TRUMP/USD | 80.330 | 0.8224 | -0.87% | 1.64x |
-| 6 | PAXG/USD | 69.197 | 3708.49 | +0.04% | 0.28x |
-| 7 | HYPE/USD | 68.196 | 65.54 | -0.63% | 1.06x |
-| 8 | XAUT/USD | 62.438 | 3706.1 | -0.03% | 0.08x |
-| 9 | JUP/USD | 62.169 | 0.23802 | -0.30% | 0.51x |
-| 10 | MORPHO/USD | 58.892 | 1.61839 | -0.18% | 1.48x |
-| 11 | HBAR/USD | 53.583 | 0.05037 | -0.55% | 2.02x |
-| 12 | SHX/USD | 44.382 | 0.003271 | -0.33% | 0.83x |
+| 1 | NEAR/USD | 99.144 | 3.5054 | -0.40% | 0.40x |
+| 2 | NIGHT/USD | 97.599 | 0.05151 | -0.43% | 1.18x |
+| 3 | INJ/USD | 89.062 | 6.351 | -0.17% | 0.81x |
+| 4 | PEARL/USD | 85.686 | 1.5575 | +0.32% | 1.17x |
+| 5 | TRUMP/USD | 84.960 | 0.8257 | -0.56% | 0.76x |
+| 6 | HYPE/USD | 70.815 | 65.71 | -0.39% | 1.17x |
+| 7 | PAXG/USD | 70.396 | 3712.05 | -0.26% | 0.18x |
+| 8 | MORPHO/USD | 65.208 | 1.62105 | -0.55% | 2.16x |
+| 9 | XAUT/USD | 63.502 | 3709.2 | -0.19% | 8.99x |
+| 10 | JUP/USD | 54.133 | 0.23668 | -1.30% | 0.73x |
+| 11 | HBAR/USD | 52.578 | 0.0503 | -0.63% | 0.40x |
+| 12 | DGAI/USD | 45.658 | 0.88838 | +0.27% | 0.90x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -60,15 +60,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2920; predictions: 26721; observations: 1771241.
-- Matured sampled outcomes across 1/6/24/48h: 73651; gap abstentions: 28611. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 2921; predictions: 26733; observations: 1771850.
+- Matured sampled outcomes across 1/6/24/48h: 73687; gap abstentions: 28623. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 398 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 10; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 11; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -77,31 +77,31 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 47223041001 · **Generation:** 2920 · **Legacy run:** 47223041001
-**Main quote time:** 2026-12-03T23:04:20.917262+00:00 · **Legacy report time:** 2026-12-03T23:05:16.800837+00:00
+**Writer:** 47224669246 · **Generation:** 2921 · **Legacy run:** 47224669246
+**Main quote time:** 2026-12-03T23:15:40.692882+00:00 · **Legacy report time:** 2026-12-03T23:16:33.687650+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | NEAR/USD | 3.5071 | 93.83 | -0.81% | 1.15x | MODERATE 57/100 | HIGH 68/100 | Watch |
-| 2 | NIGHT/USD | 0.05171 | 93.33 | +0.02% | 0.55x | MODERATE 67/100 | VERY_HIGH 70/100 | Watch |
-| 3 | INJ/USD | 6.331 | 84.35 | -1.17% | 1.19x | MODERATE 52/100 | VERY_HIGH 72/100 | Watch |
-| 4 | PEARL/USD | 1.5497 | 83.92 | +0.24% | 1.05x | STRONG 72/100 | HIGH 68/100 | Watch |
-| 5 | TRUMP/USD | 0.8224 | 82.33 | -0.87% | 1.64x | MODERATE 61/100 | HIGH 61/100 | Watch |
-| 6 | HYPE/USD | 65.54 | 65.61 | -0.63% | 1.06x | WEAK 43/100 | HIGH 68/100 | Watch |
-| 7 | MORPHO/USD | 1.61839 | 62.81 | -0.18% | 1.48x | WEAK 41/100 | VERY_HIGH 73/100 | Watch |
-| 8 | PAXG/USD | 3708.49 | 62.22 | +0.04% | 0.28x | MODERATE 51/100 | VERY_HIGH 70/100 | Watch |
-| 9 | HBAR/USD | 0.05037 | 61.05 | -0.55% | 2.02x | MODERATE 61/100 | HIGH 61/100 | Watch |
-| 10 | JUP/USD | 0.23802 | 55.80 | -0.30% | 0.51x | WEAK 33/100 | VERY_HIGH 81/100 | Do nothing |
-| 11 | XAUT/USD | 3706.1 | 53.06 | -0.03% | 0.08x | WEAK 32/100 | VERY_HIGH 76/100 | Do nothing |
-| 12 | SHX/USD | 0.003271 | 41.03 | -0.33% | 0.83x | WEAK 26/100 | VERY_HIGH 73/100 | Do nothing |
+| 1 | NIGHT/USD | 0.05151 | 97.28 | -0.43% | 1.18x | MODERATE 59/100 | HIGH 68/100 | Watch |
+| 2 | NEAR/USD | 3.5054 | 91.16 | -0.40% | 0.40x | MODERATE 51/100 | VERY_HIGH 76/100 | Watch |
+| 3 | PEARL/USD ⭐ | 1.5575 | 88.93 | +0.32% | 1.17x | STRONG 84/100 | HIGH 68/100 | Watch |
+| 4 | INJ/USD | 6.351 | 86.26 | -0.17% | 0.81x | MODERATE 48/100 | HIGH 68/100 | Watch |
+| 5 | TRUMP/USD | 0.8257 | 79.74 | -0.56% | 0.76x | MODERATE 45/100 | HIGH 68/100 | Watch |
+| 6 | XAUT/USD | 3709.2 | 77.56 | -0.19% | 8.99x | MODERATE 69/100 | HIGH 61/100 | Watch |
+| 7 | MORPHO/USD | 1.62105 | 74.02 | -0.55% | 2.16x | MODERATE 62/100 | HIGH 67/100 | Watch |
+| 8 | HYPE/USD | 65.71 | 70.59 | -0.39% | 1.17x | MODERATE 45/100 | HIGH 68/100 | Watch |
+| 9 | PAXG/USD | 3712.05 | 60.87 | -0.26% | 0.18x | WEAK 35/100 | VERY_HIGH 76/100 | Watch |
+| 10 | DGAI/USD | 0.88838 | 46.02 | +0.27% | 0.90x | MODERATE 48/100 | HIGH 68/100 | Watch |
+| 11 | JUP/USD | 0.23668 | 44.94 | -1.30% | 0.73x | WEAK 22/100 | EXTREME 91/100 | Do nothing |
+| 12 | HBAR/USD | 0.0503 | 43.39 | -0.63% | 0.40x | WEAK 27/100 | VERY_HIGH 76/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
+| 1 | PEARL/USD ⭐ | 1.5575 | 83.26 | +0.32% | 1.17x | 19159 | STRONG 82/100 | HIGH 68/100 | Watch |
 
-**Same-run overlap:** None
+**Same-run overlap:** PEARL/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
