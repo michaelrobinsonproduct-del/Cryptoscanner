@@ -276,6 +276,23 @@ class MarketWideLearningTest(unittest.TestCase):
             self.assertEqual(report["model"]["training_count"],3)
             self.assertEqual(report["model"]["positive_count"],2)
             self.assertEqual(report["comparison_status"],"FUTURE_HOLDOUT_NOT_YET_MATURE")
+            from paper_pov.historical_trade_summary import SCHEMA as SUMMARY_SCHEMA
+            from paper_pov.historical_trade_batch import key_name
+            window=["ACTUSD",at(0),at(3)]
+            summary=dict(schema=SUMMARY_SCHEMA,source_run_id="1",source_branch="main",
+                manifest_digest="a"*64,source_authenticated=False,production_applied=False,
+                promotion_authorized=False,windows=[dict(key=key_name(window),window=window,
+                cursor_file_sha256="b"*64,cursor_state_sha256="c"*64,
+                labels=[[at(2),True],[at(9),False]])])
+            summary["digest"]=canonical_digest(summary)
+            compact=train_cumulative_market_model(path,state,expected_archive_sha256=digest,
+                historical_trade_summary=summary,historical_trade_summary_run="1",
+                historical_trade_summary_branch="main")
+            self.assertEqual(compact["model"],report["model"])
+            self.assertEqual(compact["source_counts"],report["source_counts"])
+            self.assertEqual(compact["historical_trade_research"]["feature_complete_mature_48h_examples"],1)
+            self.assertEqual(compact["historical_trade_research"]["positive_examples"],1)
+            self.assertFalse(compact["historical_trade_research"]["included_in_strict_fit"])
             extra=Path(tmp)/"extra.jsonl.gz"
             other_a,other_o=sample("X",1,False)
             other_a["source_sha256"]=other_o["source_sha256"]="b"*64

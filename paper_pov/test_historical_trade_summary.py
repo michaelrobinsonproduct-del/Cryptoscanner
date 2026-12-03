@@ -40,7 +40,7 @@ class HistoricalTradeSummaryTest(unittest.TestCase):
                 validate_summary(summary,run_id="2",branch="main")
             path=b/prior["windows"][0]["key"]/"cursor-state.json.gz"
             path.write_bytes(path.read_bytes()+b"tamper")
-            with self.assertRaisesRegex(ValueError,"checksum"):
+            with self.assertRaisesRegex(ValueError,"Reused cursor file checksum mismatch"):
                 build_summary(b,run_id="3",branch="main",prior=prior,prior_run_id="1",prior_directory=a)
 
     def test_cutoff_and_strict_boolean_labels(self):

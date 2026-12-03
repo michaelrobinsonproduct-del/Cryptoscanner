@@ -5,6 +5,7 @@ summary only from a verified same-branch owner, for byte-identical cursor files
 in the verified current manifest. Never turn missing coverage into negatives.
 """
 import argparse
+from copy import deepcopy
 import hashlib
 import json
 from pathlib import Path
@@ -81,7 +82,7 @@ def build_summary(directory, *, run_id, branch, prior=None, prior_run_id=None, p
             path=directory/rec["key"]/"cursor-state.json.gz"
             if hashlib.sha256(path.read_bytes()).hexdigest()!=rec["sha256"]:
                 raise ValueError("Reused cursor file checksum mismatch")
-            rows.append(old)
+            rows.append(deepcopy(old))
             reused+=1
             continue
         state=checked_state(directory,rec)
