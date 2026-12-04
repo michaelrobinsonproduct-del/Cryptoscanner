@@ -2,35 +2,33 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-04T21:31:17.607912+00:00
+**UTC as-of:** 2026-12-04T21:44:40.092345+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47428328412
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47430745194
 **Source SHA:** 9c1501b87e0899bff5f9d0da9be26ac7f47b46e4
-**Previous ledger commit:** 119736ac118b25217efa2103188ddab9f24326ac (atomic ledger/results publication)
-**Ledger generation:** 3045 (remote push/readback verified)
+**Previous ledger commit:** 43debf4af5cefeabc1eba42dccfc0e0c1548f6c6 (atomic ledger/results publication)
+**Ledger generation:** 3046 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 603; OHLC screened: 10.
+**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 604; OHLC screened: 11.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | PAXG/USD | 3756.85 | 74.576 | 63.090 | +1.30% | -0.02% | 2.16x | 2.0 | 2026-12-04T21:31:14.840123+00:00 | Not calibrated | MODERATE 67/100 | HIGH 61/100 | Watch | WATCH |
-| 2 | XDC/USD | 0.02547 | 72.152 | 75.852 | +6.12% | -0.27% | 0.77x | 15.7 | 2026-12-04T21:31:14.840123+00:00 | Not calibrated | WEAK 36/100 | VERY_HIGH 74/100 | Watch | WATCH |
-| 3 | ALGO/USD | 0.09464 | 56.522 | 55.236 | +0.71% | -0.30% | 1.28x | 9.5 | 2026-12-04T21:31:14.840123+00:00 | Not calibrated | WEAK 38/100 | HIGH 61/100 | Watch | WATCH |
-| 4 | XAUT/USD | 3757.7 | 49.942 | 52.586 | +1.36% | -0.02% | 0.74x | 0.3 | 2026-12-04T21:31:14.840123+00:00 | Not calibrated | WEAK 30/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 5 | ZEC/USD | 954.3 | 47.630 | 54.619 | +1.17% | -0.90% | 0.75x | 17.1 | 2026-12-04T21:31:14.840123+00:00 | Not calibrated | WEAK 24/100 | VERY_HIGH 74/100 | Do nothing | WATCH |
+| 1 | PAXG/USD | 3762.85 | 80.561 | 65.207 | +1.46% | +0.07% | 2.68x | 0.0 | 2026-12-04T21:44:36.921051+00:00 | Not calibrated | STRONG 85/100 | HIGH 55/100 | Watch | WATCH |
+| 2 | XDC/USD | 0.02515 | 67.524 | 66.116 | +4.79% | -1.37% | 1.83x | 15.9 | 2026-12-04T21:44:36.921051+00:00 | Not calibrated | MODERATE 49/100 | VERY_HIGH 71/100 | Do nothing | WATCH |
+| 3 | ZEC/USD | 957.07 | 57.562 | 59.519 | +1.46% | +0.65% | 0.48x | 11.4 | 2026-12-04T21:44:36.921051+00:00 | Not calibrated | MODERATE 54/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 4 | XAUT/USD | 3763.5 | 47.726 | 53.189 | +1.52% | +0.12% | 0.40x | 0.3 | 2026-12-04T21:44:36.921051+00:00 | Not calibrated | WEAK 44/100 | VERY_HIGH 70/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | XDC/USD | 75.852 | 0.02547 | -0.27% | 0.77x |
-| 2 | PAXG/USD | 63.090 | 3756.85 | -0.02% | 2.16x |
-| 3 | ALGO/USD | 55.236 | 0.09464 | -0.30% | 1.28x |
-| 4 | ZEC/USD | 54.619 | 954.3 | -0.90% | 0.75x |
-| 5 | XAUT/USD | 52.586 | 3757.7 | -0.02% | 0.74x |
+| 1 | XDC/USD | 66.116 | 0.02515 | -1.37% | 1.83x |
+| 2 | PAXG/USD | 65.207 | 3762.85 | +0.07% | 2.68x |
+| 3 | ZEC/USD | 59.519 | 957.07 | +0.65% | 0.48x |
+| 4 | XAUT/USD | 53.189 | 3763.5 | +0.12% | 0.40x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -46,15 +44,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 3045; predictions: 27697; observations: 1846781.
-- Matured sampled outcomes across 1/6/24/48h: 76474; gap abstentions: 30498. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 3046; predictions: 27701; observations: 1847385.
+- Matured sampled outcomes across 1/6/24/48h: 76515; gap abstentions: 30522. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 407 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 5; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 7; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -63,24 +61,23 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 47428328412 · **Generation:** 3045 · **Legacy run:** 47428328412
-**Main quote time:** 2026-12-04T21:31:17.607912+00:00 · **Legacy report time:** 2026-12-04T21:31:49.402261+00:00
+**Writer:** 47430745194 · **Generation:** 3046 · **Legacy run:** 47430745194
+**Main quote time:** 2026-12-04T21:44:40.092345+00:00 · **Legacy report time:** 2026-12-04T21:45:02.636299+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | PAXG/USD | 3756.85 | 74.58 | -0.02% | 2.16x | MODERATE 67/100 | HIGH 61/100 | Watch |
-| 2 | XDC/USD | 0.02547 | 72.15 | -0.27% | 0.77x | WEAK 36/100 | VERY_HIGH 74/100 | Watch |
-| 3 | ALGO/USD | 0.09464 | 56.52 | -0.30% | 1.28x | WEAK 38/100 | HIGH 61/100 | Watch |
-| 4 | XAUT/USD | 3757.7 | 49.94 | -0.02% | 0.74x | WEAK 30/100 | VERY_HIGH 76/100 | Do nothing |
-| 5 | ZEC/USD | 954.3 | 47.63 | -0.90% | 0.75x | WEAK 24/100 | VERY_HIGH 74/100 | Do nothing |
+| 1 | PAXG/USD ⭐ | 3762.85 | 80.56 | +0.07% | 2.68x | STRONG 95/100 | HIGH 55/100 | Watch |
+| 2 | XDC/USD | 0.02515 | 67.52 | -1.37% | 1.83x | MODERATE 49/100 | VERY_HIGH 71/100 | Do nothing |
+| 3 | ZEC/USD | 957.07 | 57.56 | +0.65% | 0.48x | MODERATE 54/100 | VERY_HIGH 76/100 | Watch |
+| 4 | XAUT/USD | 3763.5 | 47.73 | +0.12% | 0.40x | WEAK 44/100 | VERY_HIGH 70/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
+| 1 | PAXG/USD ⭐ | 3762.24 | 75.63 | +0.07% | 2.68x | 7862 | STRONG 93/100 | HIGH 55/100 | Watch |
 
-**Same-run overlap:** None
+**Same-run overlap:** PAXG/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
