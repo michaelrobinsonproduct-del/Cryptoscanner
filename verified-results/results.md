@@ -2,31 +2,35 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-04T02:54:40.204973+00:00
+**UTC as-of:** 2026-12-04T03:03:50.032568+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47254557531
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47255776916
 **Source SHA:** 9c1501b87e0899bff5f9d0da9be26ac7f47b46e4
-**Previous ledger commit:** ed9e84d2118e495389a0ea21cad2e21eed449a03 (atomic ledger/results publication)
-**Ledger generation:** 2941 (remote push/readback verified)
+**Previous ledger commit:** f46e30273478370b6f69849ae6fec01f75eb7c80 (atomic ledger/results publication)
+**Ledger generation:** 2942 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 4s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 627; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 609; valid market observations: 609; OHLC screened: 10.
+**Kraken online /USD pairs:** 627; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 609; valid market observations: 609; OHLC screened: 14.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | ALGO/USD | 0.09676 | 69.343 | 71.131 | +2.97% | -1.04% | 1.34x | 9.3 | 2026-12-04T02:54:36.405361+00:00 | Not calibrated | MODERATE 55/100 | HIGH 65/100 | Watch | WATCH |
-| 2 | TRUMP/USD | 0.8292 | 48.084 | 47.205 | +1.31% | +0.17% | 1.00x | 7.2 | 2026-12-04T02:54:36.405361+00:00 | Not calibrated | MODERATE 49/100 | HIGH 62/100 | Watch | WATCH |
-| 3 | SHX/USD | 0.003223 | 32.201 | 34.511 | +0.62% | +0.62% | 0.46x | 3.1 | 2026-12-04T02:54:36.405361+00:00 | Not calibrated | MODERATE 46/100 | VERY_HIGH 75/100 | Watch | WATCH |
+| 1 | ALGO/USD | 0.09708 | 68.526 | 69.919 | +3.31% | +0.47% | 0.62x | 16.5 | 2026-12-04T03:03:45.980859+00:00 | Not calibrated | MODERATE 59/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 2 | TRUMP/USD | 0.8302 | 51.190 | 49.287 | +1.43% | +0.46% | 0.96x | 4.8 | 2026-12-04T03:03:45.980859+00:00 | Not calibrated | MODERATE 56/100 | HIGH 62/100 | Watch | WATCH |
+| 3 | FLR/USD | 0.004442 | 37.838 | 31.037 | +0.38% | +0.32% | 1.52x | 11.3 | 2026-12-04T03:03:45.980859+00:00 | Not calibrated | MODERATE 59/100 | HIGH 66/100 | Watch | WATCH |
+| 4 | CAP/USD | 0.090338 | 33.571 | 25.962 | +0.33% | +0.08% | 1.72x | 17.9 | 2026-12-04T03:03:45.980859+00:00 | Not calibrated | MODERATE 47/100 | HIGH 66/100 | Watch | WATCH |
+| 5 | SHX/USD | 0.003212 | 26.463 | 30.538 | +0.28% | -0.03% | 0.61x | 6.2 | 2026-12-04T03:03:45.980859+00:00 | Not calibrated | WEAK 18/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | ALGO/USD | 71.131 | 0.09676 | -1.04% | 1.34x |
-| 2 | TRUMP/USD | 47.205 | 0.8292 | +0.17% | 1.00x |
-| 3 | SHX/USD | 34.511 | 0.003223 | +0.62% | 0.46x |
+| 1 | ALGO/USD | 69.919 | 0.09708 | +0.47% | 0.62x |
+| 2 | TRUMP/USD | 49.287 | 0.8302 | +0.46% | 0.96x |
+| 3 | FLR/USD | 31.037 | 0.004442 | +0.32% | 1.52x |
+| 4 | SHX/USD | 30.538 | 0.003212 | -0.03% | 0.61x |
+| 5 | CAP/USD | 25.962 | 0.090338 | +0.08% | 1.72x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -42,15 +46,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2941; predictions: 26951; observations: 1784030.
-- Matured sampled outcomes across 1/6/24/48h: 74148; gap abstentions: 29064. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 2942; predictions: 26956; observations: 1784639.
+- Matured sampled outcomes across 1/6/24/48h: 74160; gap abstentions: 29071. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 398 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 7; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 9; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -59,22 +63,25 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 47254557531 · **Generation:** 2941 · **Legacy run:** 47254557531
-**Main quote time:** 2026-12-04T02:54:40.204973+00:00 · **Legacy report time:** 2026-12-04T02:55:43.522362+00:00
+**Writer:** 47255776916 · **Generation:** 2942 · **Legacy run:** 47255776916
+**Main quote time:** 2026-12-04T03:03:50.032568+00:00 · **Legacy report time:** 2026-12-04T03:04:32.501444+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | ALGO/USD | 0.09676 | 69.34 | -1.04% | 1.34x | MODERATE 55/100 | HIGH 65/100 | Watch |
-| 2 | TRUMP/USD | 0.8292 | 48.08 | +0.17% | 1.00x | MODERATE 49/100 | HIGH 62/100 | Watch |
-| 3 | SHX/USD | 0.003223 | 32.20 | +0.62% | 0.46x | MODERATE 46/100 | VERY_HIGH 75/100 | Watch |
+| 1 | ALGO/USD | 0.09708 | 68.53 | +0.47% | 0.62x | MODERATE 59/100 | VERY_HIGH 76/100 | Watch |
+| 2 | TRUMP/USD | 0.8302 | 51.19 | +0.46% | 0.96x | MODERATE 56/100 | HIGH 62/100 | Watch |
+| 3 | FLR/USD ⭐ | 0.004442 | 37.84 | +0.32% | 1.52x | MODERATE 69/100 | HIGH 66/100 | Watch |
+| 4 | CAP/USD ⭐ | 0.090338 | 33.57 | +0.08% | 1.72x | MODERATE 57/100 | HIGH 66/100 | Watch |
+| 5 | SHX/USD | 0.003212 | 26.46 | -0.03% | 0.61x | WEAK 18/100 | VERY_HIGH 81/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | FLR/USD | 0.004433 | 28.10 | +0.11% | 1.30x | 4102 | MODERATE 49/100 | HIGH 60/100 | Watch |
+| 1 | CAP/USD ⭐ | 0.09055 | 33.46 | +0.08% | 1.72x | 6776 | MODERATE 47/100 | VERY_HIGH 72/100 | Watch |
+| 2 | FLR/USD ⭐ | 0.004446 | 33.12 | +0.32% | 1.52x | 4108 | STRONG 72/100 | HIGH 60/100 | Watch |
 
-**Same-run overlap:** None
+**Same-run overlap:** FLR/USD, CAP/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
