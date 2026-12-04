@@ -2,33 +2,31 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-04T05:04:09.804005+00:00
+**UTC as-of:** 2026-12-04T05:13:51.765343+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47270533008
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47271768477
 **Source SHA:** 9c1501b87e0899bff5f9d0da9be26ac7f47b46e4
-**Previous ledger commit:** 9fc5c976cf4d1213bca455e85471f5932be4040e (atomic ledger/results publication)
-**Ledger generation:** 2954 (remote push/readback verified)
+**Previous ledger commit:** 1eb277dc9cef1ef984596775068bc3fc9915f26a (atomic ledger/results publication)
+**Ledger generation:** 2955 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 627; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 609; valid market observations: 609; OHLC screened: 8.
+**Freshness:** Kraken public ticker client-observed, max quote age 1s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 627; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 609; valid market observations: 609; OHLC screened: 4.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | PEARL/USD | 1.5732 | 51.517 | 52.790 | +1.10% | +0.11% | 0.82x | 5.1 | 2026-12-04T05:04:07.268041+00:00 | Not calibrated | MODERATE 46/100 | HIGH 62/100 | Watch | WATCH |
-| 2 | TRIA/USD | 0.00258 | 49.185 | 44.702 | +2.83% | +0.00% | 1.45x | 11.6 | 2026-12-04T05:04:07.268041+00:00 | Not calibrated | MODERATE 55/100 | VERY_HIGH 73/100 | Watch | WATCH |
-| 3 | CT/USD | 0.1446 | 46.969 | 35.396 | +1.97% | -0.69% | 4.08x | 20.8 | 2026-12-04T05:04:07.268041+00:00 | Not calibrated | WEAK 43/100 | VERY_HIGH 78/100 | Watch | WATCH |
-| 4 | ALGO/USD | 0.09447 | 44.809 | 51.317 | +0.53% | -1.49% | 1.09x | 14.8 | 2026-12-04T05:04:07.268041+00:00 | Not calibrated | WEAK 27/100 | VERY_HIGH 78/100 | Do nothing | WATCH |
+| 1 | ALGO/USD | 0.09512 | 66.847 | 57.775 | +1.22% | -0.02% | 1.92x | 11.6 | 2026-12-04T05:13:50.460747+00:00 | Not calibrated | MODERATE 48/100 | HIGH 67/100 | Watch | WATCH |
+| 2 | PEARL/USD | 1.5721 | 50.303 | 51.558 | +1.03% | -0.08% | 0.92x | 5.7 | 2026-12-04T05:13:50.460747+00:00 | Not calibrated | WEAK 30/100 | HIGH 68/100 | Do nothing | WATCH |
+| 3 | CT/USD | 0.1437 | 29.492 | 37.818 | +1.34% | -1.24% | 0.79x | 7.0 | 2026-12-04T05:13:50.460747+00:00 | Not calibrated | WEAK 20/100 | VERY_HIGH 77/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | PEARL/USD | 52.790 | 1.5732 | +0.11% | 0.82x |
-| 2 | ALGO/USD | 51.317 | 0.09447 | -1.49% | 1.09x |
-| 3 | TRIA/USD | 44.702 | 0.00258 | +0.00% | 1.45x |
-| 4 | CT/USD | 35.396 | 0.1446 | -0.69% | 4.08x |
+| 1 | ALGO/USD | 57.775 | 0.09512 | -0.02% | 1.92x |
+| 2 | PEARL/USD | 51.558 | 1.5721 | -0.08% | 0.92x |
+| 3 | CT/USD | 37.818 | 0.1437 | -1.24% | 0.79x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -44,15 +42,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2954; predictions: 27034; observations: 1791947.
-- Matured sampled outcomes across 1/6/24/48h: 74408; gap abstentions: 29330. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 2955; predictions: 27037; observations: 1792556.
+- Matured sampled outcomes across 1/6/24/48h: 74413; gap abstentions: 29354. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 398 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 4; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 1; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -61,16 +59,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 47270533008 · **Generation:** 2954 · **Legacy run:** 47270533008
-**Main quote time:** 2026-12-04T05:04:09.804005+00:00 · **Legacy report time:** 2026-12-04T05:04:56.709789+00:00
+**Writer:** 47271768477 · **Generation:** 2955 · **Legacy run:** 47271768477
+**Main quote time:** 2026-12-04T05:13:51.765343+00:00 · **Legacy report time:** 2026-12-04T05:14:30.805417+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | PEARL/USD | 1.5732 | 51.52 | +0.11% | 0.82x | MODERATE 46/100 | HIGH 62/100 | Watch |
-| 2 | TRIA/USD | 0.00258 | 49.19 | +0.00% | 1.45x | MODERATE 55/100 | VERY_HIGH 73/100 | Watch |
-| 3 | CT/USD | 0.1446 | 46.97 | -0.69% | 4.08x | WEAK 43/100 | VERY_HIGH 78/100 | Watch |
-| 4 | ALGO/USD | 0.09447 | 44.81 | -1.49% | 1.09x | WEAK 27/100 | VERY_HIGH 78/100 | Do nothing |
+| 1 | ALGO/USD | 0.09512 | 66.85 | -0.02% | 1.92x | MODERATE 48/100 | HIGH 67/100 | Watch |
+| 2 | PEARL/USD | 1.5721 | 50.30 | -0.08% | 0.92x | WEAK 30/100 | HIGH 68/100 | Do nothing |
+| 3 | CT/USD | 0.1437 | 29.49 | -1.24% | 0.79x | WEAK 20/100 | VERY_HIGH 77/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
