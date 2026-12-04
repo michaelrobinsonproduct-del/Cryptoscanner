@@ -2,35 +2,33 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-04T03:03:50.032568+00:00
+**UTC as-of:** 2026-12-04T03:14:05.507383+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47255776916
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47257052829
 **Source SHA:** 9c1501b87e0899bff5f9d0da9be26ac7f47b46e4
-**Previous ledger commit:** f46e30273478370b6f69849ae6fec01f75eb7c80 (atomic ledger/results publication)
-**Ledger generation:** 2942 (remote push/readback verified)
+**Previous ledger commit:** 3d1b3d54fc1a5226cf6681bc67e309c78811054d (atomic ledger/results publication)
+**Ledger generation:** 2943 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 4s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 627; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 609; valid market observations: 609; OHLC screened: 14.
+**Kraken online /USD pairs:** 627; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 609; valid market observations: 609; OHLC screened: 13.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | ALGO/USD | 0.09708 | 68.526 | 69.919 | +3.31% | +0.47% | 0.62x | 16.5 | 2026-12-04T03:03:45.980859+00:00 | Not calibrated | MODERATE 59/100 | VERY_HIGH 76/100 | Watch | WATCH |
-| 2 | TRUMP/USD | 0.8302 | 51.190 | 49.287 | +1.43% | +0.46% | 0.96x | 4.8 | 2026-12-04T03:03:45.980859+00:00 | Not calibrated | MODERATE 56/100 | HIGH 62/100 | Watch | WATCH |
-| 3 | FLR/USD | 0.004442 | 37.838 | 31.037 | +0.38% | +0.32% | 1.52x | 11.3 | 2026-12-04T03:03:45.980859+00:00 | Not calibrated | MODERATE 59/100 | HIGH 66/100 | Watch | WATCH |
-| 4 | CAP/USD | 0.090338 | 33.571 | 25.962 | +0.33% | +0.08% | 1.72x | 17.9 | 2026-12-04T03:03:45.980859+00:00 | Not calibrated | MODERATE 47/100 | HIGH 66/100 | Watch | WATCH |
-| 5 | SHX/USD | 0.003212 | 26.463 | 30.538 | +0.28% | -0.03% | 0.61x | 6.2 | 2026-12-04T03:03:45.980859+00:00 | Not calibrated | WEAK 18/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
+| 1 | XRP/USD | 0.85226 | 57.965 | 56.639 | +0.31% | +0.35% | 0.96x | 1.1 | 2026-12-04T03:14:01.709168+00:00 | Not calibrated | MODERATE 59/100 | HIGH 62/100 | Watch | WATCH |
+| 2 | TRUMP/USD | 0.8293 | 49.201 | 47.272 | +1.32% | +0.75% | 0.82x | 7.2 | 2026-12-04T03:14:01.709168+00:00 | Not calibrated | MODERATE 55/100 | HIGH 62/100 | Watch | WATCH |
+| 3 | ALGO/USD | 0.09496 | 46.296 | 54.994 | +1.05% | -0.61% | 0.44x | 14.8 | 2026-12-04T03:14:01.709168+00:00 | Not calibrated | WEAK 23/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
+| 4 | FLR/USD | 0.00444 | 29.434 | 29.612 | +0.34% | +0.36% | 0.80x | 13.5 | 2026-12-04T03:14:01.709168+00:00 | Not calibrated | WEAK 40/100 | VERY_HIGH 73/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | ALGO/USD | 69.919 | 0.09708 | +0.47% | 0.62x |
-| 2 | TRUMP/USD | 49.287 | 0.8302 | +0.46% | 0.96x |
-| 3 | FLR/USD | 31.037 | 0.004442 | +0.32% | 1.52x |
-| 4 | SHX/USD | 30.538 | 0.003212 | -0.03% | 0.61x |
-| 5 | CAP/USD | 25.962 | 0.090338 | +0.08% | 1.72x |
+| 1 | XRP/USD | 56.639 | 0.85226 | +0.35% | 0.96x |
+| 2 | ALGO/USD | 54.994 | 0.09496 | -0.61% | 0.44x |
+| 3 | TRUMP/USD | 47.272 | 0.8293 | +0.75% | 0.82x |
+| 4 | FLR/USD | 29.612 | 0.00444 | +0.36% | 0.80x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -46,8 +44,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2942; predictions: 26956; observations: 1784639.
-- Matured sampled outcomes across 1/6/24/48h: 74160; gap abstentions: 29071. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 2943; predictions: 26960; observations: 1785248.
+- Matured sampled outcomes across 1/6/24/48h: 74193; gap abstentions: 29103. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 398 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -63,25 +61,23 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 47255776916 · **Generation:** 2942 · **Legacy run:** 47255776916
-**Main quote time:** 2026-12-04T03:03:50.032568+00:00 · **Legacy report time:** 2026-12-04T03:04:32.501444+00:00
+**Writer:** 47257052829 · **Generation:** 2943 · **Legacy run:** 47257052829
+**Main quote time:** 2026-12-04T03:14:05.507383+00:00 · **Legacy report time:** 2026-12-04T03:14:58.077440+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | ALGO/USD | 0.09708 | 68.53 | +0.47% | 0.62x | MODERATE 59/100 | VERY_HIGH 76/100 | Watch |
-| 2 | TRUMP/USD | 0.8302 | 51.19 | +0.46% | 0.96x | MODERATE 56/100 | HIGH 62/100 | Watch |
-| 3 | FLR/USD ⭐ | 0.004442 | 37.84 | +0.32% | 1.52x | MODERATE 69/100 | HIGH 66/100 | Watch |
-| 4 | CAP/USD ⭐ | 0.090338 | 33.57 | +0.08% | 1.72x | MODERATE 57/100 | HIGH 66/100 | Watch |
-| 5 | SHX/USD | 0.003212 | 26.46 | -0.03% | 0.61x | WEAK 18/100 | VERY_HIGH 81/100 | Do nothing |
+| 1 | XRP/USD | 0.85226 | 57.97 | +0.35% | 0.96x | MODERATE 59/100 | HIGH 62/100 | Watch |
+| 2 | TRUMP/USD | 0.8293 | 49.20 | +0.75% | 0.82x | MODERATE 55/100 | HIGH 62/100 | Watch |
+| 3 | ALGO/USD | 0.09496 | 46.30 | -0.61% | 0.44x | WEAK 23/100 | VERY_HIGH 82/100 | Do nothing |
+| 4 | FLR/USD | 0.00444 | 29.43 | +0.36% | 0.80x | WEAK 40/100 | VERY_HIGH 73/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | CAP/USD ⭐ | 0.09055 | 33.46 | +0.08% | 1.72x | 6776 | MODERATE 47/100 | VERY_HIGH 72/100 | Watch |
-| 2 | FLR/USD ⭐ | 0.004446 | 33.12 | +0.32% | 1.52x | 4108 | STRONG 72/100 | HIGH 60/100 | Watch |
+| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
 
-**Same-run overlap:** FLR/USD, CAP/USD
+**Same-run overlap:** None
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
