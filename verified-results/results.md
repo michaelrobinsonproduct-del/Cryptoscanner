@@ -2,45 +2,41 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-04T19:16:13.534891+00:00
+**UTC as-of:** 2026-12-04T19:31:49.256945+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47405338698
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47407989663
 **Source SHA:** 9c1501b87e0899bff5f9d0da9be26ac7f47b46e4
-**Previous ledger commit:** 4e87dfe8e02f1bf09d3804f36e6866da7af8afe9 (atomic ledger/results publication)
-**Ledger generation:** 3034 (remote push/readback verified)
+**Previous ledger commit:** 122c44dc573263b43443f88cfe68de703e48b15a (atomic ledger/results publication)
+**Ledger generation:** 3035 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 4s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 601; OHLC screened: 16.
+**Freshness:** Kraken public ticker client-observed, max quote age 5s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 601; OHLC screened: 14.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | VVV/USD | 22.97 | 83.460 | 48.436 | +1.33% | +4.00% | 3.29x | 24.4 | 2026-12-04T19:16:09.317091+00:00 | Not calibrated | STRONG 87/100 | VERY_HIGH 77/100 | Watch | WATCH |
-| 2 | ARB/USD | 0.1234 | 79.757 | 58.130 | +2.83% | +2.39% | 1.97x | 8.1 | 2026-12-04T19:16:09.317091+00:00 | Not calibrated | STRONG 85/100 | HIGH 55/100 | Consider small entry | WATCH |
-| 3 | XDC/USD | 0.0257 | 73.078 | 78.507 | +7.08% | +0.63% | 0.14x | 15.6 | 2026-12-04T19:16:09.317091+00:00 | Not calibrated | MODERATE 62/100 | VERY_HIGH 76/100 | Watch | WATCH |
-| 4 | PIEVERSE/USD | 2.8415 | 70.988 | 68.696 | +10.82% | -0.10% | 1.28x | 19.7 | 2026-12-04T19:16:09.317091+00:00 | Not calibrated | WEAK 40/100 | VERY_HIGH 72/100 | Watch | WATCH |
-| 5 | XAUT/USD | 3758.4 | 70.784 | 53.647 | +1.38% | +0.43% | 6.92x | 0.3 | 2026-12-04T19:16:09.317091+00:00 | Not calibrated | STRONG 90/100 | HIGH 55/100 | Consider small entry | WATCH |
-| 6 | ZEC/USD | 948.89 | 66.511 | 56.300 | +0.59% | +2.17% | 0.93x | 5.7 | 2026-12-04T19:16:09.317091+00:00 | Not calibrated | MODERATE 63/100 | HIGH 62/100 | Watch | WATCH |
-| 7 | PAXG/USD | 3754.8 | 58.170 | 58.743 | +1.24% | +0.47% | 0.71x | 1.3 | 2026-12-04T19:16:09.317091+00:00 | Not calibrated | MODERATE 59/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 8 | WIF/USD | 0.1377 | 43.087 | 38.725 | +2.00% | +2.15% | 0.36x | 14.6 | 2026-12-04T19:16:09.317091+00:00 | Not calibrated | MODERATE 47/100 | VERY_HIGH 81/100 | Watch | WATCH |
-| 9 | MEGA/USD | 0.03816 | 35.346 | 34.108 | +3.61% | +1.68% | 0.28x | 44.7 | 2026-12-04T19:16:09.317091+00:00 | Not calibrated | WEAK 33/100 | EXTREME 100/100 | Do nothing | WATCH |
-| 10 | MORPHO/USD | 1.62683 | 29.309 | 25.631 | +0.76% | +2.17% | 0.28x | 28.0 | 2026-12-04T19:16:09.317091+00:00 | Not calibrated | WEAK 35/100 | EXTREME 87/100 | Do nothing | WATCH |
+| 1 | XDC/USD | 0.02568 | 92.978 | 78.560 | +7.00% | -0.12% | 5.64x | 15.6 | 2026-12-04T19:31:44.477210+00:00 | Not calibrated | STRONG 71/100 | HIGH 67/100 | Watch | WATCH |
+| 2 | VVV/USD | 23.006 | 74.064 | 56.342 | +1.49% | +0.54% | 5.97x | 12.2 | 2026-12-04T19:31:44.477210+00:00 | Not calibrated | STRONG 87/100 | HIGH 61/100 | Consider small entry | WATCH |
+| 3 | XAUT/USD | 3757.7 | 68.602 | 53.495 | +1.36% | +0.02% | 9.44x | 0.8 | 2026-12-04T19:31:44.477210+00:00 | Not calibrated | STRONG 79/100 | HIGH 55/100 | Watch | WATCH |
+| 4 | PAXG/USD | 3755.32 | 55.145 | 58.994 | +1.26% | -0.03% | 0.63x | 1.4 | 2026-12-04T19:31:44.477210+00:00 | Not calibrated | WEAK 33/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 5 | PIEVERSE/USD | 2.8472 | 51.645 | 60.866 | +11.04% | -0.57% | 0.36x | 35.6 | 2026-12-04T19:31:44.477210+00:00 | Not calibrated | WEAK 16/100 | EXTREME 93/100 | Do nothing | WATCH |
+| 6 | ARB/USD | 0.1223 | 49.035 | 47.561 | +1.92% | -1.45% | 1.87x | 16.4 | 2026-12-04T19:31:44.477210+00:00 | Not calibrated | WEAK 40/100 | VERY_HIGH 71/100 | Do nothing | WATCH |
+| 7 | WIF/USD | 0.1368 | 31.908 | 37.718 | +1.33% | -0.58% | 0.71x | 7.3 | 2026-12-04T19:31:44.477210+00:00 | Not calibrated | WEAK 21/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
+| 8 | MORPHO/USD | 1.62263 | 17.622 | 30.125 | +0.50% | -0.63% | 0.07x | 15.4 | 2026-12-04T19:31:44.477210+00:00 | Not calibrated | WEAK 9/100 | EXTREME 87/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | XDC/USD | 78.507 | 0.0257 | +0.63% | 0.14x |
-| 2 | PIEVERSE/USD | 68.696 | 2.8415 | -0.10% | 1.28x |
-| 3 | PAXG/USD | 58.743 | 3754.8 | +0.47% | 0.71x |
-| 4 | ARB/USD | 58.130 | 0.1234 | +2.39% | 1.97x |
-| 5 | ZEC/USD | 56.300 | 948.89 | +2.17% | 0.93x |
-| 6 | XAUT/USD | 53.647 | 3758.4 | +0.43% | 6.92x |
-| 7 | VVV/USD | 48.436 | 22.97 | +4.00% | 3.29x |
-| 8 | WIF/USD | 38.725 | 0.1377 | +2.15% | 0.36x |
-| 9 | MEGA/USD | 34.108 | 0.03816 | +1.68% | 0.28x |
-| 10 | MORPHO/USD | 25.631 | 1.62683 | +2.17% | 0.28x |
+| 1 | XDC/USD | 78.560 | 0.02568 | -0.12% | 5.64x |
+| 2 | PIEVERSE/USD | 60.866 | 2.8472 | -0.57% | 0.36x |
+| 3 | PAXG/USD | 58.994 | 3755.32 | -0.03% | 0.63x |
+| 4 | VVV/USD | 56.342 | 23.006 | +0.54% | 5.97x |
+| 5 | XAUT/USD | 53.495 | 3757.7 | +0.02% | 9.44x |
+| 6 | ARB/USD | 47.561 | 0.1223 | -1.45% | 1.87x |
+| 7 | WIF/USD | 37.718 | 0.1368 | -0.58% | 0.71x |
+| 8 | MORPHO/USD | 30.125 | 1.62263 | -0.63% | 0.07x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -56,8 +52,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 3034; predictions: 27616; observations: 1840164.
-- Matured sampled outcomes across 1/6/24/48h: 76145; gap abstentions: 30366. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 3035; predictions: 27624; observations: 1840765.
+- Matured sampled outcomes across 1/6/24/48h: 76183; gap abstentions: 30378. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 407 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -73,31 +69,27 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 47405338698 · **Generation:** 3034 · **Legacy run:** 47405338698
-**Main quote time:** 2026-12-04T19:16:13.534891+00:00 · **Legacy report time:** 2026-12-04T19:16:45.218490+00:00
+**Writer:** 47407989663 · **Generation:** 3035 · **Legacy run:** 47407989663
+**Main quote time:** 2026-12-04T19:31:49.256945+00:00 · **Legacy report time:** 2026-12-04T19:32:21.347043+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | VVV/USD ⭐ | 22.97 | 83.46 | +4.00% | 3.29x | STRONG 97/100 | VERY_HIGH 77/100 | Watch |
-| 2 | ARB/USD ⭐ | 0.1234 | 79.76 | +2.39% | 1.97x | STRONG 95/100 | HIGH 55/100 | Consider small entry |
-| 3 | XDC/USD | 0.0257 | 73.08 | +0.63% | 0.14x | MODERATE 62/100 | VERY_HIGH 76/100 | Watch |
-| 4 | PIEVERSE/USD | 2.8415 | 70.99 | -0.10% | 1.28x | WEAK 40/100 | VERY_HIGH 72/100 | Watch |
-| 5 | XAUT/USD ⭐ | 3758.4 | 70.78 | +0.43% | 6.92x | STRONG 100/100 | HIGH 55/100 | Consider small entry |
-| 6 | ZEC/USD | 948.89 | 66.51 | +2.17% | 0.93x | MODERATE 63/100 | HIGH 62/100 | Watch |
-| 7 | PAXG/USD | 3754.8 | 58.17 | +0.47% | 0.71x | MODERATE 59/100 | VERY_HIGH 70/100 | Watch |
-| 8 | WIF/USD | 0.1377 | 43.09 | +2.15% | 0.36x | MODERATE 47/100 | VERY_HIGH 81/100 | Watch |
-| 9 | MEGA/USD | 0.03816 | 35.35 | +1.68% | 0.28x | WEAK 33/100 | EXTREME 100/100 | Do nothing |
-| 10 | MORPHO/USD | 1.62683 | 29.31 | +2.17% | 0.28x | WEAK 35/100 | EXTREME 87/100 | Do nothing |
+| 1 | XDC/USD | 0.02568 | 92.98 | -0.12% | 5.64x | STRONG 71/100 | HIGH 67/100 | Watch |
+| 2 | VVV/USD ⭐ | 23.006 | 74.06 | +0.54% | 5.97x | STRONG 97/100 | HIGH 61/100 | Consider small entry |
+| 3 | XAUT/USD | 3757.7 | 68.60 | +0.02% | 9.44x | STRONG 79/100 | HIGH 55/100 | Watch |
+| 4 | PAXG/USD | 3755.32 | 55.15 | -0.03% | 0.63x | WEAK 33/100 | VERY_HIGH 76/100 | Do nothing |
+| 5 | PIEVERSE/USD | 2.8472 | 51.65 | -0.57% | 0.36x | WEAK 16/100 | EXTREME 93/100 | Do nothing |
+| 6 | ARB/USD | 0.1223 | 49.03 | -1.45% | 1.87x | WEAK 40/100 | VERY_HIGH 71/100 | Do nothing |
+| 7 | WIF/USD | 0.1368 | 31.91 | -0.58% | 0.71x | WEAK 21/100 | VERY_HIGH 81/100 | Do nothing |
+| 8 | MORPHO/USD | 1.62263 | 17.62 | -0.63% | 0.07x | WEAK 9/100 | EXTREME 87/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | VVV/USD ⭐ | 23.136 | 75.73 | +4.00% | 3.29x | 9756 | STRONG 93/100 | VERY_HIGH 77/100 | Watch |
-| 2 | ARB/USD ⭐ | 0.1234 | 74.44 | +2.39% | 1.97x | 3306 | STRONG 87/100 | HIGH 61/100 | Consider small entry |
-| 3 | XAUT/USD ⭐ | 3758.7 | 70.91 | +0.43% | 6.92x | 4677 | STRONG 100/100 | HIGH 55/100 | Consider small entry |
+| 1 | VVV/USD ⭐ | 23.058 | 65.50 | +0.54% | 5.97x | 9986 | STRONG 93/100 | HIGH 61/100 | Consider small entry |
 
-**Same-run overlap:** VVV/USD, ARB/USD, XAUT/USD
+**Same-run overlap:** VVV/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
