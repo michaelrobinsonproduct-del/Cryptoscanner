@@ -2,37 +2,37 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-04T08:10:04.085075+00:00
+**UTC as-of:** 2026-12-04T08:19:30.752479+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47294385522
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47295815471
 **Source SHA:** 9c1501b87e0899bff5f9d0da9be26ac7f47b46e4
-**Previous ledger commit:** 09f56b66713c542b9bcb7561f90a61547b168ca1 (atomic ledger/results publication)
-**Ledger generation:** 2972 (remote push/readback verified)
+**Previous ledger commit:** f76b26c21aff1b9f29de40d7aa641c7f1a103f39 (atomic ledger/results publication)
+**Ledger generation:** 2973 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 4s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 627; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 609; valid market observations: 609; OHLC screened: 12.
+**Kraken online /USD pairs:** 627; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 609; valid market observations: 609; OHLC screened: 13.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | ALGO/USD | 0.09903 | 96.027 | 86.633 | +5.38% | +0.28% | 1.80x | 12.1 | 2026-12-04T08:10:00.088767+00:00 | Not calibrated | STRONG 88/100 | HIGH 61/100 | Consider small entry | WATCH |
-| 2 | EVAA/USD | 2.9913 | 93.827 | 71.773 | +5.51% | +7.03% | 0.71x | 16.7 | 2026-12-04T08:10:00.088767+00:00 | Not calibrated | STRONG 72/100 | EXTREME 86/100 | Do nothing | WATCH |
-| 3 | TRUMP/USD | 0.8213 | 58.901 | 41.700 | +0.34% | +0.44% | 4.61x | 6.1 | 2026-12-04T08:10:00.088767+00:00 | Not calibrated | STRONG 84/100 | HIGH 55/100 | Watch | WATCH |
-| 4 | BILL/USD | 0.004436 | 41.154 | 32.873 | +0.80% | +0.68% | 1.49x | 13.5 | 2026-12-04T08:10:00.088767+00:00 | Not calibrated | MODERATE 61/100 | HIGH 66/100 | Watch | WATCH |
-| 5 | TRIA/USD | 0.00253 | 21.629 | 22.724 | +0.84% | +1.04% | 0.37x | 27.7 | 2026-12-04T08:10:00.088767+00:00 | Not calibrated | WEAK 31/100 | EXTREME 94/100 | Do nothing | WATCH |
-| 6 | CT/USD | 0.1444 | 20.588 | 27.404 | +1.83% | -0.89% | 0.76x | 34.6 | 2026-12-04T08:10:00.088767+00:00 | Not calibrated | WEAK 5/100 | EXTREME 85/100 | Do nothing | WATCH |
+| 1 | ALGO/USD | 0.09863 | 87.826 | 73.993 | +4.96% | -0.23% | 5.15x | 31.4 | 2026-12-04T08:19:27.033055+00:00 | Not calibrated | MODERATE 64/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 2 | CAP/USD | 0.091285 | 45.061 | 32.224 | +1.38% | +0.70% | 1.94x | 20.3 | 2026-12-04T08:19:27.033055+00:00 | Not calibrated | MODERATE 58/100 | VERY_HIGH 72/100 | Watch | WATCH |
+| 3 | SPACE/USD | 0.006137 | 38.365 | 22.695 | +0.36% | +0.89% | 2.12x | 22.8 | 2026-12-04T08:19:27.033055+00:00 | Not calibrated | MODERATE 64/100 | VERY_HIGH 79/100 | Watch | WATCH |
+| 4 | STABLE/USD | 0.02209 | 23.004 | 30.180 | +2.03% | -1.33% | 0.95x | 31.7 | 2026-12-04T08:19:27.033055+00:00 | Not calibrated | WEAK 7/100 | EXTREME 89/100 | Do nothing | WATCH |
+| 5 | CT/USD | 0.1423 | 14.260 | 16.709 | +0.35% | -1.58% | 1.54x | 35.3 | 2026-12-04T08:19:27.033055+00:00 | Not calibrated | WEAK 12/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
+| 6 | TRIA/USD | 0.00252 | 10.057 | 13.915 | +0.44% | +0.40% | 0.42x | 39.7 | 2026-12-04T08:19:27.033055+00:00 | Not calibrated | WEAK 20/100 | EXTREME 94/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | ALGO/USD | 86.633 | 0.09903 | +0.28% | 1.80x |
-| 2 | EVAA/USD | 71.773 | 2.9913 | +7.03% | 0.71x |
-| 3 | TRUMP/USD | 41.700 | 0.8213 | +0.44% | 4.61x |
-| 4 | BILL/USD | 32.873 | 0.004436 | +0.68% | 1.49x |
-| 5 | CT/USD | 27.404 | 0.1444 | -0.89% | 0.76x |
-| 6 | TRIA/USD | 22.724 | 0.00253 | +1.04% | 0.37x |
+| 1 | ALGO/USD | 73.993 | 0.09863 | -0.23% | 5.15x |
+| 2 | CAP/USD | 32.224 | 0.091285 | +0.70% | 1.94x |
+| 3 | STABLE/USD | 30.180 | 0.02209 | -1.33% | 0.95x |
+| 4 | SPACE/USD | 22.695 | 0.006137 | +0.89% | 2.12x |
+| 5 | CT/USD | 16.709 | 0.1423 | -1.58% | 1.54x |
+| 6 | TRIA/USD | 13.915 | 0.00252 | +0.40% | 0.42x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -48,15 +48,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 2972; predictions: 27142; observations: 1802909.
-- Matured sampled outcomes across 1/6/24/48h: 74728; gap abstentions: 29629. Per-horizon counts require independent audit; do not infer held-out lift.
-- Observed +30% hits: 404 (sampled only; not a success-rate estimate).
+- Persisted scans: 2973; predictions: 27148; observations: 1803518.
+- Matured sampled outcomes across 1/6/24/48h: 74749; gap abstentions: 29641. Per-horizon counts require independent audit; do not infer held-out lift.
+- Observed +30% hits: 405 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 6; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 7; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -65,29 +65,27 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 47294385522 · **Generation:** 2972 · **Legacy run:** 47294385522
-**Main quote time:** 2026-12-04T08:10:04.085075+00:00 · **Legacy report time:** 2026-12-04T08:11:08.105412+00:00
+**Writer:** 47295815471 · **Generation:** 2973 · **Legacy run:** 47295815471
+**Main quote time:** 2026-12-04T08:19:30.752479+00:00 · **Legacy report time:** 2026-12-04T08:20:23.890024+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | ALGO/USD ⭐ | 0.09903 | 96.03 | +0.28% | 1.80x | STRONG 98/100 | HIGH 61/100 | Consider small entry |
-| 2 | EVAA/USD | 2.9913 | 93.83 | +7.03% | 0.71x | STRONG 72/100 | EXTREME 86/100 | Do nothing |
-| 3 | TRUMP/USD ⭐ | 0.8213 | 58.90 | +0.44% | 4.61x | STRONG 94/100 | HIGH 55/100 | Consider small entry |
-| 4 | BILL/USD ⭐ | 0.004436 | 41.15 | +0.68% | 1.49x | STRONG 71/100 | HIGH 66/100 | Watch |
-| 5 | TRIA/USD | 0.00253 | 21.63 | +1.04% | 0.37x | WEAK 31/100 | EXTREME 94/100 | Do nothing |
-| 6 | CT/USD | 0.1444 | 20.59 | -0.89% | 0.76x | WEAK 5/100 | EXTREME 85/100 | Do nothing |
+| 1 | ALGO/USD ⭐ | 0.09863 | 87.83 | -0.23% | 5.15x | STRONG 74/100 | VERY_HIGH 73/100 | Watch |
+| 2 | CAP/USD ⭐ | 0.091285 | 45.06 | +0.70% | 1.94x | MODERATE 68/100 | VERY_HIGH 72/100 | Watch |
+| 3 | SPACE/USD | 0.006137 | 38.37 | +0.89% | 2.12x | MODERATE 64/100 | VERY_HIGH 79/100 | Watch |
+| 4 | STABLE/USD ⭐ | 0.02209 | 23.00 | -1.33% | 0.95x | WEAK 17/100 | EXTREME 89/100 | Do nothing |
+| 5 | CT/USD | 0.1423 | 14.26 | -1.58% | 1.54x | WEAK 12/100 | VERY_HIGH 82/100 | Do nothing |
+| 6 | TRIA/USD | 0.00252 | 10.06 | +0.40% | 0.42x | WEAK 20/100 | EXTREME 94/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | ALGO/USD ⭐ | 0.09895 | 99.44 | +2.15% | 4.12x | 53553 | STRONG 100/100 | HIGH 61/100 | Consider small entry |
-| 2 | TRUMP/USD ⭐ | 0.8236 | 46.23 | +0.44% | 4.61x | 8134 | STRONG 88/100 | HIGH 55/100 | Consider small entry |
-| 3 | CAP/USD | 0.090242 | 41.59 | +0.35% | 1.02x | 7553 | MODERATE 56/100 | HIGH 67/100 | Watch |
-| 4 | BILL/USD ⭐ | 0.00443 | 36.34 | +0.68% | 1.49x | 4496 | MODERATE 68/100 | HIGH 66/100 | Watch |
-| 5 | SPACE/USD | 0.006144 | 32.47 | +0.58% | 1.53x | 4464 | MODERATE 56/100 | VERY_HIGH 73/100 | Watch |
+| 1 | ALGO/USD ⭐ | 0.09871 | 94.01 | +0.34% | 7.29x | 53024 | STRONG 100/100 | HIGH 61/100 | Consider small entry |
+| 2 | STABLE/USD ⭐ | 0.02205 | 48.48 | +0.23% | 1.63x | 3026 | MODERATE 64/100 | VERY_HIGH 82/100 | Watch |
+| 3 | CAP/USD ⭐ | 0.091008 | 48.01 | +1.19% | 17.82x | 7381 | STRONG 74/100 | VERY_HIGH 82/100 | Watch |
 
-**Same-run overlap:** ALGO/USD, TRUMP/USD, BILL/USD
+**Same-run overlap:** ALGO/USD, CAP/USD, STABLE/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
