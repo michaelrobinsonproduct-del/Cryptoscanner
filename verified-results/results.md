@@ -2,39 +2,39 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-04T16:29:25.146032+00:00
+**UTC as-of:** 2026-12-04T16:40:04.752692+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47375596536
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47377489501
 **Source SHA:** 9c1501b87e0899bff5f9d0da9be26ac7f47b46e4
-**Previous ledger commit:** 5bee96efe36cf2dd971ecc16e136676bb46581e7 (atomic ledger/results publication)
-**Ledger generation:** 3020 (remote push/readback verified)
+**Previous ledger commit:** 79ec51dff63744ff542c65030aa084fee3435ad9 (atomic ledger/results publication)
+**Ledger generation:** 3021 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 4s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 600; OHLC screened: 12.
+**Freshness:** Kraken public ticker client-observed, max quote age 5s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 600; OHLC screened: 13.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | XDC/USD | 0.02599 | 86.377 | 81.118 | +8.29% | +0.15% | 1.45x | 11.6 | 2026-12-04T16:29:20.979557+00:00 | Not calibrated | STRONG 73/100 | HIGH 61/100 | Watch | WATCH |
-| 2 | ALGO/USD | 0.09634 | 76.443 | 67.979 | +2.52% | +0.24% | 1.73x | 9.4 | 2026-12-04T16:29:20.979557+00:00 | Not calibrated | STRONG 83/100 | HIGH 55/100 | Consider small entry | WATCH |
-| 3 | PAXG/USD | 3730.41 | 68.793 | 53.434 | +0.59% | +0.07% | 2.58x | 0.0 | 2026-12-04T16:29:20.979557+00:00 | Not calibrated | STRONG 79/100 | HIGH 55/100 | Watch | WATCH |
-| 4 | STABLE/USD | 0.02278 | 68.082 | 55.724 | +5.22% | +0.35% | 2.06x | 26.4 | 2026-12-04T16:29:20.979557+00:00 | Not calibrated | STRONG 79/100 | VERY_HIGH 72/100 | Watch | WATCH |
-| 5 | XAUT/USD | 3734.8 | 66.006 | 50.390 | +0.74% | +0.12% | 6.11x | 0.3 | 2026-12-04T16:29:20.979557+00:00 | Not calibrated | STRONG 78/100 | HIGH 55/100 | Watch | WATCH |
-| 6 | ARB/USD | 0.121 | 54.391 | 38.974 | +0.83% | +0.08% | 3.71x | 16.5 | 2026-12-04T16:29:20.979557+00:00 | Not calibrated | MODERATE 67/100 | HIGH 61/100 | Watch | WATCH |
-| 7 | MEGA/USD | 0.03735 | 37.278 | 34.263 | +1.41% | +0.16% | 1.22x | 13.4 | 2026-12-04T16:29:20.979557+00:00 | Not calibrated | WEAK 39/100 | VERY_HIGH 80/100 | Watch | WATCH |
+| 1 | XDC/USD | 0.02596 | 86.781 | 77.344 | +8.17% | +0.04% | 1.92x | 19.3 | 2026-12-04T16:40:00.250385+00:00 | Not calibrated | STRONG 73/100 | HIGH 61/100 | Watch | WATCH |
+| 2 | ARB/USD | 0.121 | 62.751 | 43.164 | +0.83% | +0.92% | 3.07x | 8.3 | 2026-12-04T16:40:00.250385+00:00 | Not calibrated | STRONG 86/100 | HIGH 55/100 | Watch | WATCH |
+| 3 | STABLE/USD | 0.02264 | 52.827 | 44.460 | +4.57% | -0.57% | 2.12x | 39.8 | 2026-12-04T16:40:00.250385+00:00 | Not calibrated | WEAK 41/100 | VERY_HIGH 78/100 | Watch | WATCH |
+| 4 | ALGO/USD | 0.09517 | 50.546 | 56.042 | +1.28% | -1.81% | 1.35x | 15.8 | 2026-12-04T16:40:00.250385+00:00 | Not calibrated | WEAK 40/100 | VERY_HIGH 71/100 | Do nothing | WATCH |
+| 5 | XAUT/USD | 3729.5 | 48.192 | 48.830 | +0.60% | -0.16% | 1.02x | 1.3 | 2026-12-04T16:40:00.250385+00:00 | Not calibrated | WEAK 34/100 | HIGH 68/100 | Do nothing | WATCH |
+| 6 | PAXG/USD | 3726.59 | 45.802 | 51.234 | +0.48% | -0.16% | 0.54x | 2.3 | 2026-12-04T16:40:00.250385+00:00 | Not calibrated | WEAK 28/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 7 | MEGA/USD | 0.03756 | 41.764 | 35.627 | +1.98% | +0.27% | 1.48x | 18.7 | 2026-12-04T16:40:00.250385+00:00 | Not calibrated | MODERATE 61/100 | VERY_HIGH 73/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | XDC/USD | 81.118 | 0.02599 | +0.15% | 1.45x |
-| 2 | ALGO/USD | 67.979 | 0.09634 | +0.24% | 1.73x |
-| 3 | STABLE/USD | 55.724 | 0.02278 | +0.35% | 2.06x |
-| 4 | PAXG/USD | 53.434 | 3730.41 | +0.07% | 2.58x |
-| 5 | XAUT/USD | 50.390 | 3734.8 | +0.12% | 6.11x |
-| 6 | ARB/USD | 38.974 | 0.121 | +0.08% | 3.71x |
-| 7 | MEGA/USD | 34.263 | 0.03735 | +0.16% | 1.22x |
+| 1 | XDC/USD | 77.344 | 0.02596 | +0.04% | 1.92x |
+| 2 | ALGO/USD | 56.042 | 0.09517 | -1.81% | 1.35x |
+| 3 | PAXG/USD | 51.234 | 3726.59 | -0.16% | 0.54x |
+| 4 | XAUT/USD | 48.830 | 3729.5 | -0.16% | 1.02x |
+| 5 | STABLE/USD | 44.460 | 0.02264 | -0.57% | 2.12x |
+| 6 | ARB/USD | 43.164 | 0.121 | +0.92% | 3.07x |
+| 7 | MEGA/USD | 35.627 | 0.03756 | +0.27% | 1.48x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -50,15 +50,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 3020; predictions: 27494; observations: 1831757.
-- Matured sampled outcomes across 1/6/24/48h: 75725; gap abstentions: 30162. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 3021; predictions: 27501; observations: 1832357.
+- Matured sampled outcomes across 1/6/24/48h: 75756; gap abstentions: 30174. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 407 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 5; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 6; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -67,32 +67,27 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 47375596536 · **Generation:** 3020 · **Legacy run:** 47375596536
-**Main quote time:** 2026-12-04T16:29:25.146032+00:00 · **Legacy report time:** 2026-12-04T16:29:49.275585+00:00
+**Writer:** 47377489501 · **Generation:** 3021 · **Legacy run:** 47377489501
+**Main quote time:** 2026-12-04T16:40:04.752692+00:00 · **Legacy report time:** 2026-12-04T16:40:28.477369+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | XDC/USD ⭐ | 0.02599 | 86.38 | +0.15% | 1.45x | STRONG 83/100 | HIGH 61/100 | Watch |
-| 2 | ALGO/USD ⭐ | 0.09634 | 76.44 | +0.24% | 1.73x | STRONG 93/100 | HIGH 55/100 | Consider small entry |
-| 3 | PAXG/USD ⭐ | 3730.41 | 68.79 | +0.07% | 2.58x | STRONG 89/100 | HIGH 55/100 | Watch |
-| 4 | STABLE/USD | 0.02278 | 68.08 | +0.35% | 2.06x | STRONG 79/100 | VERY_HIGH 72/100 | Watch |
-| 5 | XAUT/USD ⭐ | 3734.8 | 66.01 | +0.12% | 6.11x | STRONG 88/100 | HIGH 55/100 | Watch |
-| 6 | ARB/USD ⭐ | 0.121 | 54.39 | +0.08% | 3.71x | STRONG 77/100 | HIGH 61/100 | Watch |
-| 7 | MEGA/USD ⭐ | 0.03735 | 37.28 | +0.16% | 1.22x | MODERATE 49/100 | VERY_HIGH 80/100 | Watch |
+| 1 | XDC/USD | 0.02596 | 86.78 | +0.04% | 1.92x | STRONG 73/100 | HIGH 61/100 | Watch |
+| 2 | ARB/USD ⭐ | 0.121 | 62.75 | +0.92% | 3.07x | STRONG 96/100 | HIGH 55/100 | Consider small entry |
+| 3 | STABLE/USD | 0.02264 | 52.83 | -0.57% | 2.12x | WEAK 41/100 | VERY_HIGH 78/100 | Watch |
+| 4 | ALGO/USD | 0.09517 | 50.55 | -1.81% | 1.35x | WEAK 40/100 | VERY_HIGH 71/100 | Do nothing |
+| 5 | XAUT/USD | 3729.5 | 48.19 | -0.16% | 1.02x | WEAK 34/100 | HIGH 68/100 | Do nothing |
+| 6 | PAXG/USD | 3726.59 | 45.80 | -0.16% | 0.54x | WEAK 28/100 | VERY_HIGH 76/100 | Do nothing |
+| 7 | MEGA/USD ⭐ | 0.03756 | 41.76 | +0.27% | 1.48x | STRONG 71/100 | VERY_HIGH 73/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | XDC/USD ⭐ | 0.02599 | 79.40 | +0.15% | 1.45x | 8168 | STRONG 85/100 | HIGH 55/100 | Watch |
-| 2 | ALGO/USD ⭐ | 0.09623 | 69.48 | +0.24% | 1.73x | 34030 | STRONG 85/100 | HIGH 61/100 | Consider small entry |
-| 3 | XAUT/USD ⭐ | 3734.8 | 62.42 | +0.12% | 6.11x | 5052 | STRONG 86/100 | HIGH 55/100 | Watch |
-| 4 | PAXG/USD ⭐ | 3728.87 | 61.38 | +0.07% | 2.58x | 5508 | STRONG 86/100 | HIGH 55/100 | Watch |
-| 5 | ARB/USD ⭐ | 0.121 | 47.09 | +0.08% | 3.71x | 2848 | STRONG 79/100 | HIGH 55/100 | Watch |
-| 6 | ASTER/USD | 0.40255 | 30.71 | +0.09% | 1.55x | 6979 | MODERATE 45/100 | HIGH 61/100 | Watch |
-| 7 | MEGA/USD ⭐ | 0.03735 | 29.02 | +0.16% | 1.22x | 1208 | MODERATE 45/100 | VERY_HIGH 80/100 | Watch |
+| 1 | ARB/USD ⭐ | 0.121 | 49.63 | +0.92% | 3.07x | 2879 | STRONG 85/100 | HIGH 61/100 | Consider small entry |
+| 2 | MEGA/USD ⭐ | 0.03756 | 37.22 | +0.27% | 1.48x | 1208 | MODERATE 64/100 | VERY_HIGH 79/100 | Watch |
 
-**Same-run overlap:** XDC/USD, ALGO/USD, PAXG/USD, XAUT/USD, ARB/USD, MEGA/USD
+**Same-run overlap:** ARB/USD, MEGA/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
