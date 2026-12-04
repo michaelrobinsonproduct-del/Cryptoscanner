@@ -2,12 +2,12 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-04T15:25:20.849956+00:00
+**UTC as-of:** 2026-12-04T15:34:41.195450+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47363564859
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47365407237
 **Source SHA:** 9c1501b87e0899bff5f9d0da9be26ac7f47b46e4
-**Previous ledger commit:** 309cf999d64f51102a23ec04b85d96763c86c4d3 (atomic ledger/results publication)
-**Ledger generation:** 3014 (remote push/readback verified)
+**Previous ledger commit:** dadfc64a387b29a23355a4018cf7685a0353ee2b (atomic ledger/results publication)
+**Ledger generation:** 3015 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 5s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 597; OHLC screened: 15.
@@ -16,21 +16,21 @@
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | ALGO/USD | 0.09941 | 86.417 | 90.993 | +5.79% | -0.67% | 0.88x | 9.1 | 2026-12-04T15:25:15.737793+00:00 | Not calibrated | MODERATE 48/100 | HIGH 68/100 | Watch | WATCH |
-| 2 | XDC/USD | 0.0262 | 81.053 | 79.598 | +9.17% | -0.83% | 1.56x | 15.3 | 2026-12-04T15:25:15.737793+00:00 | Not calibrated | MODERATE 56/100 | HIGH 67/100 | Watch | WATCH |
-| 3 | STABLE/USD | 0.02296 | 53.689 | 63.844 | +6.05% | -0.99% | 0.48x | 21.8 | 2026-12-04T15:25:15.737793+00:00 | Not calibrated | WEAK 22/100 | EXTREME 93/100 | Do nothing | WATCH |
-| 4 | STRK/USD | 0.03447 | 51.685 | 50.779 | +0.85% | +0.76% | 0.71x | 20.3 | 2026-12-04T15:25:15.737793+00:00 | Not calibrated | MODERATE 46/100 | VERY_HIGH 82/100 | Watch | WATCH |
-| 5 | WIF/USD | 0.136 | 21.364 | 29.620 | +0.74% | -0.37% | 0.36x | 14.7 | 2026-12-04T15:25:15.737793+00:00 | Not calibrated | WEAK 11/100 | EXTREME 87/100 | Do nothing | WATCH |
+| 1 | ALGO/USD | 0.09912 | 82.999 | 87.814 | +5.48% | -0.50% | 0.77x | 11.1 | 2026-12-04T15:34:36.625532+00:00 | Not calibrated | WEAK 41/100 | VERY_HIGH 74/100 | Watch | WATCH |
+| 2 | XDC/USD | 0.02612 | 80.933 | 81.378 | +8.83% | -0.68% | 1.30x | 11.5 | 2026-12-04T15:34:36.625532+00:00 | Not calibrated | MODERATE 45/100 | HIGH 67/100 | Watch | WATCH |
+| 3 | STRK/USD | 0.03446 | 54.121 | 54.920 | +0.82% | +0.35% | 0.75x | 11.6 | 2026-12-04T15:34:36.625532+00:00 | Not calibrated | MODERATE 52/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 4 | STABLE/USD | 0.02276 | 37.263 | 52.878 | +5.13% | -1.88% | 0.38x | 30.8 | 2026-12-04T15:34:36.625532+00:00 | Not calibrated | WEAK 14/100 | EXTREME 97/100 | Do nothing | WATCH |
+| 5 | WIF/USD | 0.1359 | 22.006 | 29.067 | +0.67% | -0.37% | 0.48x | 14.7 | 2026-12-04T15:34:36.625532+00:00 | Not calibrated | WEAK 11/100 | EXTREME 87/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | ALGO/USD | 90.993 | 0.09941 | -0.67% | 0.88x |
-| 2 | XDC/USD | 79.598 | 0.0262 | -0.83% | 1.56x |
-| 3 | STABLE/USD | 63.844 | 0.02296 | -0.99% | 0.48x |
-| 4 | STRK/USD | 50.779 | 0.03447 | +0.76% | 0.71x |
-| 5 | WIF/USD | 29.620 | 0.136 | -0.37% | 0.36x |
+| 1 | ALGO/USD | 87.814 | 0.09912 | -0.50% | 0.77x |
+| 2 | XDC/USD | 81.378 | 0.02612 | -0.68% | 1.30x |
+| 3 | STRK/USD | 54.920 | 0.03446 | +0.35% | 0.75x |
+| 4 | STABLE/USD | 52.878 | 0.02276 | -1.88% | 0.38x |
+| 5 | WIF/USD | 29.067 | 0.1359 | -0.37% | 0.48x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -46,8 +46,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 3014; predictions: 27450; observations: 1828169.
-- Matured sampled outcomes across 1/6/24/48h: 75568; gap abstentions: 30090. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 3015; predictions: 27455; observations: 1828766.
+- Matured sampled outcomes across 1/6/24/48h: 75586; gap abstentions: 30102. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 407 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -63,17 +63,17 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 47363564859 · **Generation:** 3014 · **Legacy run:** 47363564859
-**Main quote time:** 2026-12-04T15:25:20.849956+00:00 · **Legacy report time:** 2026-12-04T15:25:54.701788+00:00
+**Writer:** 47365407237 · **Generation:** 3015 · **Legacy run:** 47365407237
+**Main quote time:** 2026-12-04T15:34:41.195450+00:00 · **Legacy report time:** 2026-12-04T15:35:03.307252+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | ALGO/USD | 0.09941 | 86.42 | -0.67% | 0.88x | MODERATE 48/100 | HIGH 68/100 | Watch |
-| 2 | XDC/USD | 0.0262 | 81.05 | -0.83% | 1.56x | MODERATE 56/100 | HIGH 67/100 | Watch |
-| 3 | STABLE/USD | 0.02296 | 53.69 | -0.99% | 0.48x | WEAK 22/100 | EXTREME 93/100 | Do nothing |
-| 4 | STRK/USD | 0.03447 | 51.68 | +0.76% | 0.71x | MODERATE 46/100 | VERY_HIGH 82/100 | Watch |
-| 5 | WIF/USD | 0.136 | 21.36 | -0.37% | 0.36x | WEAK 11/100 | EXTREME 87/100 | Do nothing |
+| 1 | ALGO/USD | 0.09912 | 83.00 | -0.50% | 0.77x | WEAK 41/100 | VERY_HIGH 74/100 | Watch |
+| 2 | XDC/USD | 0.02612 | 80.93 | -0.68% | 1.30x | MODERATE 45/100 | HIGH 67/100 | Watch |
+| 3 | STRK/USD | 0.03446 | 54.12 | +0.35% | 0.75x | MODERATE 52/100 | VERY_HIGH 76/100 | Watch |
+| 4 | STABLE/USD | 0.02276 | 37.26 | -1.88% | 0.38x | WEAK 14/100 | EXTREME 97/100 | Do nothing |
+| 5 | WIF/USD | 0.1359 | 22.01 | -0.37% | 0.48x | WEAK 11/100 | EXTREME 87/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
