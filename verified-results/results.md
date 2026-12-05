@@ -2,45 +2,43 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-05T16:10:42.573411+00:00
+**UTC as-of:** 2026-12-05T16:25:22.509337+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47539861892
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47541345229
 **Source SHA:** 9c1501b87e0899bff5f9d0da9be26ac7f47b46e4
-**Previous ledger commit:** f6369922e2f4d73cc2bc17c8cee145315b8a33e1 (atomic ledger/results publication)
-**Ledger generation:** 3142 (remote push/readback verified)
+**Previous ledger commit:** 302c2abe26d22d4bbfb60480ab7fdfc224bf18c0 (atomic ledger/results publication)
+**Ledger generation:** 3143 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 5s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 607; OHLC screened: 17.
+**Freshness:** Kraken public ticker client-observed, max quote age 7s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 607; OHLC screened: 18.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | VVV/USD | 22.541 | 91.207 | 81.081 | +4.26% | +0.95% | 1.54x | 7.5 | 2026-12-05T16:10:37.899586+00:00 | Not calibrated | STRONG 91/100 | HIGH 55/100 | Consider small entry | WATCH |
-| 2 | TON/USD | 0.721 | 83.775 | 68.775 | +4.95% | +0.00% | 3.31x | 13.9 | 2026-12-05T16:10:37.899586+00:00 | Not calibrated | STRONG 82/100 | HIGH 61/100 | Watch | WATCH |
-| 3 | ASTER/USD | 0.37117 | 81.276 | 79.602 | +9.02% | +0.82% | 0.76x | 12.1 | 2026-12-05T16:10:37.899586+00:00 | Not calibrated | MODERATE 66/100 | HIGH 68/100 | Watch | WATCH |
-| 4 | CT/USD | 0.1347 | 70.820 | 65.620 | +8.54% | +0.45% | 1.30x | 22.3 | 2026-12-05T16:10:37.899586+00:00 | Not calibrated | MODERATE 60/100 | VERY_HIGH 72/100 | Watch | WATCH |
-| 5 | XLM/USD | 0.1052 | 56.855 | 61.225 | +1.41% | -0.09% | 0.61x | 7.2 | 2026-12-05T16:10:37.899586+00:00 | Not calibrated | WEAK 33/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 6 | MEGA/USD | 0.0352 | 52.190 | 41.394 | +2.65% | -0.26% | 2.21x | 17.0 | 2026-12-05T16:10:37.899586+00:00 | Not calibrated | MODERATE 51/100 | VERY_HIGH 79/100 | Watch | WATCH |
-| 7 | AUD/USD | 0.65788 | 48.496 | 55.500 | +0.26% | +0.01% | 0.29x | 2.6 | 2026-12-05T16:10:37.899586+00:00 | Not calibrated | WEAK 44/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 8 | HBAR/USD | 0.04419 | 46.989 | 55.441 | +0.39% | -0.45% | 0.38x | 4.5 | 2026-12-05T16:10:37.899586+00:00 | Not calibrated | WEAK 28/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 9 | SKY/USD | 0.04072 | 45.465 | 42.113 | +1.80% | +0.39% | 1.14x | 12.2 | 2026-12-05T16:10:37.899586+00:00 | Not calibrated | MODERATE 53/100 | VERY_HIGH 73/100 | Watch | WATCH |
-| 10 | USELESS/USD | 0.07012 | 44.002 | 41.233 | +2.45% | -0.54% | 1.55x | 31.4 | 2026-12-05T16:10:37.899586+00:00 | Not calibrated | WEAK 32/100 | VERY_HIGH 73/100 | Do nothing | WATCH |
+| 1 | ASTER/USD | 0.37154 | 86.114 | 78.780 | +9.13% | +0.10% | 1.68x | 14.0 | 2026-12-05T16:25:15.775821+00:00 | Not calibrated | STRONG 73/100 | HIGH 61/100 | Watch | WATCH |
+| 2 | VVV/USD | 22.402 | 79.159 | 69.626 | +3.62% | -0.14% | 2.02x | 21.5 | 2026-12-05T16:25:15.775821+00:00 | Not calibrated | MODERATE 60/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 3 | CT/USD | 0.136 | 77.088 | 58.381 | +9.59% | +0.74% | 2.63x | 36.8 | 2026-12-05T16:25:15.775821+00:00 | Not calibrated | STRONG 79/100 | VERY_HIGH 72/100 | Watch | WATCH |
+| 4 | TON/USD | 0.727 | 75.765 | 75.122 | +5.82% | +0.83% | 0.65x | 13.8 | 2026-12-05T16:25:15.775821+00:00 | Not calibrated | MODERATE 63/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 5 | XLM/USD | 0.10506 | 59.977 | 62.322 | +1.27% | -0.09% | 0.81x | 3.1 | 2026-12-05T16:25:15.775821+00:00 | Not calibrated | WEAK 35/100 | HIGH 68/100 | Watch | WATCH |
+| 6 | HBAR/USD | 0.04445 | 54.518 | 57.332 | +0.98% | +0.52% | 0.46x | 9.0 | 2026-12-05T16:25:15.775821+00:00 | Not calibrated | MODERATE 57/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 7 | SKY/USD | 0.04095 | 53.127 | 46.175 | +2.38% | +0.56% | 1.41x | 12.2 | 2026-12-05T16:25:15.775821+00:00 | Not calibrated | MODERATE 67/100 | HIGH 66/100 | Watch | WATCH |
+| 8 | MEGA/USD | 0.03551 | 47.622 | 47.781 | +3.56% | +0.88% | 0.54x | 17.0 | 2026-12-05T16:25:15.775821+00:00 | Not calibrated | MODERATE 49/100 | EXTREME 88/100 | Do nothing | WATCH |
+| 9 | USELESS/USD | 0.07004 | 40.082 | 39.477 | +2.34% | -0.11% | 1.12x | 32.9 | 2026-12-05T16:25:15.775821+00:00 | Not calibrated | WEAK 20/100 | VERY_HIGH 80/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | VVV/USD | 81.081 | 22.541 | +0.95% | 1.54x |
-| 2 | ASTER/USD | 79.602 | 0.37117 | +0.82% | 0.76x |
-| 3 | TON/USD | 68.775 | 0.721 | +0.00% | 3.31x |
-| 4 | CT/USD | 65.620 | 0.1347 | +0.45% | 1.30x |
-| 5 | XLM/USD | 61.225 | 0.1052 | -0.09% | 0.61x |
-| 6 | AUD/USD | 55.500 | 0.65788 | +0.01% | 0.29x |
-| 7 | HBAR/USD | 55.441 | 0.04419 | -0.45% | 0.38x |
-| 8 | SKY/USD | 42.113 | 0.04072 | +0.39% | 1.14x |
-| 9 | MEGA/USD | 41.394 | 0.0352 | -0.26% | 2.21x |
-| 10 | USELESS/USD | 41.233 | 0.07012 | -0.54% | 1.55x |
+| 1 | ASTER/USD | 78.780 | 0.37154 | +0.10% | 1.68x |
+| 2 | TON/USD | 75.122 | 0.727 | +0.83% | 0.65x |
+| 3 | VVV/USD | 69.626 | 22.402 | -0.14% | 2.02x |
+| 4 | XLM/USD | 62.322 | 0.10506 | -0.09% | 0.81x |
+| 5 | CT/USD | 58.381 | 0.136 | +0.74% | 2.63x |
+| 6 | HBAR/USD | 57.332 | 0.04445 | +0.52% | 0.46x |
+| 7 | MEGA/USD | 47.781 | 0.03551 | +0.88% | 0.54x |
+| 8 | SKY/USD | 46.175 | 0.04095 | +0.56% | 1.41x |
+| 9 | USELESS/USD | 39.477 | 0.07004 | -0.11% | 1.12x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -56,15 +54,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 3142; predictions: 28672; observations: 1905540.
-- Matured sampled outcomes across 1/6/24/48h: 79476; gap abstentions: 31063. Per-horizon counts require independent audit; do not infer held-out lift.
-- Observed +30% hits: 421 (sampled only; not a success-rate estimate).
+- Persisted scans: 3143; predictions: 28681; observations: 1906147.
+- Matured sampled outcomes across 1/6/24/48h: 79517; gap abstentions: 31063. Per-horizon counts require independent audit; do not infer held-out lift.
+- Observed +30% hits: 422 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 7; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 9; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -73,33 +71,30 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 47539861892 · **Generation:** 3142 · **Legacy run:** 47539861892
-**Main quote time:** 2026-12-05T16:10:42.573411+00:00 · **Legacy report time:** 2026-12-05T16:11:18.094435+00:00
+**Writer:** 47541345229 · **Generation:** 3143 · **Legacy run:** 47541345229
+**Main quote time:** 2026-12-05T16:25:22.509337+00:00 · **Legacy report time:** 2026-12-05T16:25:52.614243+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | VVV/USD ⭐ | 22.541 | 91.21 | +0.95% | 1.54x | STRONG 100/100 | HIGH 55/100 | Consider small entry |
-| 2 | TON/USD | 0.721 | 83.78 | +0.00% | 3.31x | STRONG 82/100 | HIGH 61/100 | Watch |
-| 3 | ASTER/USD | 0.37117 | 81.28 | +0.82% | 0.76x | MODERATE 66/100 | HIGH 68/100 | Watch |
-| 4 | CT/USD ⭐ | 0.1347 | 70.82 | +0.45% | 1.30x | STRONG 70/100 | VERY_HIGH 72/100 | Watch |
-| 5 | XLM/USD | 0.1052 | 56.85 | -0.09% | 0.61x | WEAK 33/100 | VERY_HIGH 76/100 | Do nothing |
-| 6 | MEGA/USD | 0.0352 | 52.19 | -0.26% | 2.21x | MODERATE 51/100 | VERY_HIGH 79/100 | Watch |
-| 7 | AUD/USD | 0.65788 | 48.50 | +0.01% | 0.29x | WEAK 44/100 | VERY_HIGH 70/100 | Watch |
-| 8 | HBAR/USD | 0.04419 | 46.99 | -0.45% | 0.38x | WEAK 28/100 | VERY_HIGH 76/100 | Do nothing |
-| 9 | SKY/USD ⭐ | 0.04072 | 45.47 | +0.39% | 1.14x | MODERATE 63/100 | VERY_HIGH 73/100 | Watch |
-| 10 | USELESS/USD | 0.07012 | 44.00 | -0.54% | 1.55x | WEAK 32/100 | VERY_HIGH 73/100 | Do nothing |
+| 1 | ASTER/USD ⭐ | 0.37154 | 86.11 | +0.10% | 1.68x | STRONG 83/100 | HIGH 61/100 | Watch |
+| 2 | VVV/USD | 22.402 | 79.16 | -0.14% | 2.02x | MODERATE 60/100 | VERY_HIGH 73/100 | Watch |
+| 3 | CT/USD ⭐ | 0.136 | 77.09 | +0.74% | 2.63x | STRONG 89/100 | VERY_HIGH 72/100 | Watch |
+| 4 | TON/USD | 0.727 | 75.77 | +0.83% | 0.65x | MODERATE 63/100 | VERY_HIGH 76/100 | Watch |
+| 5 | XLM/USD | 0.10506 | 59.98 | -0.09% | 0.81x | WEAK 35/100 | HIGH 68/100 | Watch |
+| 6 | HBAR/USD | 0.04445 | 54.52 | +0.52% | 0.46x | MODERATE 57/100 | VERY_HIGH 70/100 | Watch |
+| 7 | SKY/USD ⭐ | 0.04095 | 53.13 | +0.56% | 1.41x | STRONG 77/100 | HIGH 66/100 | Watch |
+| 8 | MEGA/USD | 0.03551 | 47.62 | +0.88% | 0.54x | MODERATE 49/100 | EXTREME 88/100 | Do nothing |
+| 9 | USELESS/USD | 0.07004 | 40.08 | -0.11% | 1.12x | WEAK 20/100 | VERY_HIGH 80/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | ALGO/USD | 0.12006 | 93.13 | +2.41% | 1.23x | 39982 | STRONG 77/100 | HIGH 68/100 | Watch |
-| 2 | VVV/USD ⭐ | 22.558 | 90.00 | +0.95% | 1.54x | 18268 | STRONG 90/100 | HIGH 67/100 | Consider small entry |
-| 3 | CT/USD ⭐ | 0.1347 | 73.25 | +0.45% | 1.30x | 2600 | STRONG 72/100 | VERY_HIGH 72/100 | Watch |
-| 4 | SKY/USD ⭐ | 0.04072 | 48.72 | +0.39% | 1.14x | 7037 | MODERATE 64/100 | VERY_HIGH 73/100 | Watch |
-| 5 | DGAI/USD | 0.8152 | 48.23 | +0.10% | 1.03x | 41704 | WEAK 39/100 | VERY_HIGH 74/100 | Watch |
+| 1 | CT/USD ⭐ | 0.1362 | 79.68 | +0.74% | 2.63x | 2626 | STRONG 95/100 | VERY_HIGH 72/100 | Watch |
+| 2 | ASTER/USD ⭐ | 0.37154 | 79.50 | +0.10% | 1.68x | 8651 | STRONG 85/100 | HIGH 55/100 | Watch |
+| 3 | SKY/USD ⭐ | 0.04095 | 57.24 | +0.56% | 1.41x | 7044 | STRONG 79/100 | HIGH 66/100 | Watch |
 
-**Same-run overlap:** VVV/USD, CT/USD, SKY/USD
+**Same-run overlap:** ASTER/USD, CT/USD, SKY/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
