@@ -2,35 +2,31 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-05T02:41:51.659051+00:00
+**UTC as-of:** 2026-12-05T02:54:54.754500+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47468352947
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47469785501
 **Source SHA:** 9c1501b87e0899bff5f9d0da9be26ac7f47b46e4
-**Previous ledger commit:** 77ef971213434b3f4aad77b3fd0ee78ccbcc19e2 (atomic ledger/results publication)
-**Ledger generation:** 3072 (remote push/readback verified)
+**Previous ledger commit:** e8ea6ce97f89dcef51853130766b1085ffb7c505 (atomic ledger/results publication)
+**Ledger generation:** 3073 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 605; OHLC screened: 7.
+**Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 605; OHLC screened: 5.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | STRK/USD | 0.0346 | 98.408 | 88.419 | +7.82% | -1.00% | 3.87x | 23.2 | 2026-12-05T02:41:49.335525+00:00 | Not calibrated | MODERATE 69/100 | VERY_HIGH 77/100 | Watch | WATCH |
-| 2 | UAI/USD | 0.0257 | 61.393 | 54.256 | +7.17% | -1.57% | 17.89x | 43.0 | 2026-12-05T02:41:49.335525+00:00 | Not calibrated | MODERATE 46/100 | EXTREME 99/100 | Do nothing | WATCH |
-| 3 | VELO/USD | 0.001955 | 43.202 | 60.395 | +4.55% | -2.45% | 0.50x | 5.1 | 2026-12-05T02:41:49.335525+00:00 | Not calibrated | WEAK 27/100 | EXTREME 92/100 | Do nothing | WATCH |
-| 4 | CT/USD | 0.1246 | 26.140 | 22.103 | +0.40% | -2.19% | 2.60x | 24.2 | 2026-12-05T02:41:49.335525+00:00 | Not calibrated | WEAK 33/100 | EXTREME 89/100 | Do nothing | WATCH |
-| 5 | SKY/USD | 0.04013 | 19.648 | 27.701 | +0.33% | -1.18% | 0.79x | 17.5 | 2026-12-05T02:41:49.335525+00:00 | Not calibrated | WEAK 10/100 | VERY_HIGH 83/100 | Do nothing | WATCH |
+| 1 | STRK/USD | 0.03498 | 93.941 | 91.414 | +9.01% | +0.58% | 0.96x | 17.2 | 2026-12-05T02:54:52.908233+00:00 | Not calibrated | STRONG 72/100 | HIGH 68/100 | Watch | WATCH |
+| 2 | SKY/USD | 0.04056 | 39.686 | 36.631 | +1.40% | -0.27% | 1.44x | 14.8 | 2026-12-05T02:54:52.908233+00:00 | Not calibrated | WEAK 35/100 | VERY_HIGH 72/100 | Watch | WATCH |
+| 3 | CT/USD | 0.125 | 37.111 | 24.490 | +0.73% | -0.16% | 2.34x | 24.0 | 2026-12-05T02:54:52.908233+00:00 | Not calibrated | WEAK 39/100 | EXTREME 85/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | STRK/USD | 88.419 | 0.0346 | -1.00% | 3.87x |
-| 2 | VELO/USD | 60.395 | 0.001955 | -2.45% | 0.50x |
-| 3 | UAI/USD | 54.256 | 0.0257 | -1.57% | 17.89x |
-| 4 | SKY/USD | 27.701 | 0.04013 | -1.18% | 0.79x |
-| 5 | CT/USD | 22.103 | 0.1246 | -2.19% | 2.60x |
+| 1 | STRK/USD | 91.414 | 0.03498 | +0.58% | 0.96x |
+| 2 | SKY/USD | 36.631 | 0.04056 | -0.27% | 1.44x |
+| 3 | CT/USD | 24.490 | 0.125 | -0.16% | 2.34x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -46,8 +42,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 3072; predictions: 27872; observations: 1863096.
-- Matured sampled outcomes across 1/6/24/48h: 77181; gap abstentions: 30809. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 3073; predictions: 27875; observations: 1863701.
+- Matured sampled outcomes across 1/6/24/48h: 77220; gap abstentions: 30833. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 408 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -63,24 +59,25 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 47468352947 · **Generation:** 3072 · **Legacy run:** 47468352947
-**Main quote time:** 2026-12-05T02:41:51.659051+00:00 · **Legacy report time:** 2026-12-05T02:42:20.199066+00:00
+**Writer:** 47469785501 · **Generation:** 3073 · **Legacy run:** 47469785501
+**Main quote time:** 2026-12-05T02:54:54.754500+00:00 · **Legacy report time:** 2026-12-05T02:55:22.136947+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | STRK/USD | 0.0346 | 98.41 | -1.00% | 3.87x | MODERATE 69/100 | VERY_HIGH 77/100 | Watch |
-| 2 | UAI/USD | 0.0257 | 61.39 | -1.57% | 17.89x | MODERATE 46/100 | EXTREME 99/100 | Do nothing |
-| 3 | VELO/USD | 0.001955 | 43.20 | -2.45% | 0.50x | WEAK 27/100 | EXTREME 92/100 | Do nothing |
-| 4 | CT/USD | 0.1246 | 26.14 | -2.19% | 2.60x | WEAK 33/100 | EXTREME 89/100 | Do nothing |
-| 5 | SKY/USD | 0.04013 | 19.65 | -1.18% | 0.79x | WEAK 10/100 | VERY_HIGH 83/100 | Do nothing |
+| 1 | STRK/USD | 0.03498 | 93.94 | +0.58% | 0.96x | STRONG 72/100 | HIGH 68/100 | Watch |
+| 2 | SKY/USD ⭐ | 0.04056 | 39.69 | -0.27% | 1.44x | MODERATE 45/100 | VERY_HIGH 72/100 | Watch |
+| 3 | CT/USD ⭐ | 0.125 | 37.11 | -0.16% | 2.34x | MODERATE 49/100 | EXTREME 85/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
+| 1 | VELO/USD | 0.00198 | 74.28 | +1.28% | 1.10x | 2566 | MODERATE 57/100 | EXTREME 96/100 | Do nothing |
+| 2 | SKY/USD ⭐ | 0.04056 | 44.26 | +0.97% | 1.00x | 5361 | MODERATE 62/100 | VERY_HIGH 73/100 | Watch |
+| 3 | LTC/USD | 33.7 | 43.37 | +0.12% | 1.19x | 26832 | MODERATE 47/100 | HIGH 62/100 | Watch |
+| 4 | CT/USD ⭐ | 0.125 | 36.53 | +0.08% | 2.19x | 2825 | MODERATE 58/100 | VERY_HIGH 79/100 | Watch |
 
-**Same-run overlap:** None
+**Same-run overlap:** SKY/USD, CT/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
