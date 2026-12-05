@@ -2,12 +2,12 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-05T01:35:06.842386+00:00
+**UTC as-of:** 2026-12-05T01:44:48.514458+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47461668953
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47462747871
 **Source SHA:** 9c1501b87e0899bff5f9d0da9be26ac7f47b46e4
-**Previous ledger commit:** c6db8c51dd3a315594e02d81c0de21d7cd1249d7 (atomic ledger/results publication)
-**Ledger generation:** 3066 (remote push/readback verified)
+**Previous ledger commit:** 85f5618bbee06c531b5509f0832f3189174518e7 (atomic ledger/results publication)
+**Ledger generation:** 3067 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 605; OHLC screened: 8.
@@ -16,23 +16,23 @@
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | STRK/USD | 0.03458 | 84.885 | 94.189 | +7.76% | -0.97% | 0.56x | 11.6 | 2026-12-05T01:35:04.296614+00:00 | Not calibrated | WEAK 42/100 | VERY_HIGH 82/100 | Watch | WATCH |
-| 2 | PAXG/USD | 3759.45 | 53.590 | 56.268 | +0.27% | -0.12% | 0.79x | 1.3 | 2026-12-05T01:35:04.296614+00:00 | Not calibrated | WEAK 32/100 | HIGH 68/100 | Do nothing | WATCH |
-| 3 | XAUT/USD | 3756.7 | 45.843 | 46.258 | +0.25% | -0.08% | 1.00x | 0.3 | 2026-12-05T01:35:04.296614+00:00 | Not calibrated | WEAK 28/100 | HIGH 68/100 | Do nothing | WATCH |
-| 4 | SKY/USD | 0.04084 | 40.988 | 38.993 | +2.10% | -0.80% | 1.60x | 19.7 | 2026-12-05T01:35:04.296614+00:00 | Not calibrated | WEAK 35/100 | VERY_HIGH 72/100 | Watch | WATCH |
-| 5 | BIGTIME/USD | 0.004539 | 39.801 | 34.822 | +2.44% | +1.52% | 0.74x | 28.7 | 2026-12-05T01:35:04.296614+00:00 | Not calibrated | WEAK 40/100 | EXTREME 87/100 | Do nothing | WATCH |
-| 6 | ASTER/USD | 0.34508 | 38.291 | 39.198 | +1.36% | -0.33% | 1.07x | 16.2 | 2026-12-05T01:35:04.296614+00:00 | Not calibrated | WEAK 24/100 | VERY_HIGH 74/100 | Do nothing | WATCH |
+| 1 | BIGTIME/USD | 0.004731 | 88.351 | 63.350 | +6.77% | +4.14% | 1.43x | 27.8 | 2026-12-05T01:44:45.942558+00:00 | Not calibrated | STRONG 79/100 | VERY_HIGH 82/100 | Watch | WATCH |
+| 2 | STRK/USD | 0.03402 | 73.979 | 82.451 | +6.01% | -0.86% | 0.58x | 29.3 | 2026-12-05T01:44:45.942558+00:00 | Not calibrated | WEAK 32/100 | EXTREME 88/100 | Do nothing | WATCH |
+| 3 | PAXG/USD | 3761.59 | 58.570 | 56.216 | +0.33% | -0.11% | 1.29x | 2.2 | 2026-12-05T01:44:45.942558+00:00 | Not calibrated | WEAK 39/100 | HIGH 61/100 | Watch | WATCH |
+| 4 | DGAI/USD | 0.81281 | 38.621 | 39.114 | +1.16% | -0.69% | 1.30x | 25.7 | 2026-12-05T01:44:45.942558+00:00 | Not calibrated | WEAK 19/100 | VERY_HIGH 73/100 | Do nothing | WATCH |
+| 5 | ASTER/USD | 0.34343 | 36.880 | 36.920 | +0.88% | +0.47% | 0.76x | 13.9 | 2026-12-05T01:44:45.942558+00:00 | Not calibrated | WEAK 43/100 | HIGH 68/100 | Watch | WATCH |
+| 6 | SKY/USD | 0.04031 | 29.277 | 30.854 | +0.78% | -1.68% | 1.68x | 17.4 | 2026-12-05T01:44:45.942558+00:00 | Not calibrated | WEAK 30/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | STRK/USD | 94.189 | 0.03458 | -0.97% | 0.56x |
-| 2 | PAXG/USD | 56.268 | 3759.45 | -0.12% | 0.79x |
-| 3 | XAUT/USD | 46.258 | 3756.7 | -0.08% | 1.00x |
-| 4 | ASTER/USD | 39.198 | 0.34508 | -0.33% | 1.07x |
-| 5 | SKY/USD | 38.993 | 0.04084 | -0.80% | 1.60x |
-| 6 | BIGTIME/USD | 34.822 | 0.004539 | +1.52% | 0.74x |
+| 1 | STRK/USD | 82.451 | 0.03402 | -0.86% | 0.58x |
+| 2 | BIGTIME/USD | 63.350 | 0.004731 | +4.14% | 1.43x |
+| 3 | PAXG/USD | 56.216 | 3761.59 | -0.11% | 1.29x |
+| 4 | DGAI/USD | 39.114 | 0.81281 | -0.69% | 1.30x |
+| 5 | ASTER/USD | 36.920 | 0.34343 | +0.47% | 0.76x |
+| 6 | SKY/USD | 30.854 | 0.04031 | -1.68% | 1.68x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -48,8 +48,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 3066; predictions: 27827; observations: 1859466.
-- Matured sampled outcomes across 1/6/24/48h: 77028; gap abstentions: 30737. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 3067; predictions: 27833; observations: 1860071.
+- Matured sampled outcomes across 1/6/24/48h: 77040; gap abstentions: 30749. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 408 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -65,25 +65,25 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 47461668953 · **Generation:** 3066 · **Legacy run:** 47461668953
-**Main quote time:** 2026-12-05T01:35:06.842386+00:00 · **Legacy report time:** 2026-12-05T01:35:33.454797+00:00
+**Writer:** 47462747871 · **Generation:** 3067 · **Legacy run:** 47462747871
+**Main quote time:** 2026-12-05T01:44:48.514458+00:00 · **Legacy report time:** 2026-12-05T01:45:08.802107+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | STRK/USD | 0.03458 | 84.89 | -0.97% | 0.56x | WEAK 42/100 | VERY_HIGH 82/100 | Watch |
-| 2 | PAXG/USD | 3759.45 | 53.59 | -0.12% | 0.79x | WEAK 32/100 | HIGH 68/100 | Do nothing |
-| 3 | XAUT/USD | 3756.7 | 45.84 | -0.08% | 1.00x | WEAK 28/100 | HIGH 68/100 | Do nothing |
-| 4 | SKY/USD | 0.04084 | 40.99 | -0.80% | 1.60x | WEAK 35/100 | VERY_HIGH 72/100 | Watch |
-| 5 | BIGTIME/USD | 0.004539 | 39.80 | +1.52% | 0.74x | WEAK 40/100 | EXTREME 87/100 | Do nothing |
-| 6 | ASTER/USD | 0.34508 | 38.29 | -0.33% | 1.07x | WEAK 24/100 | VERY_HIGH 74/100 | Do nothing |
+| 1 | BIGTIME/USD ⭐ | 0.004731 | 88.35 | +4.14% | 1.43x | STRONG 89/100 | VERY_HIGH 82/100 | Watch |
+| 2 | STRK/USD | 0.03402 | 73.98 | -0.86% | 0.58x | WEAK 32/100 | EXTREME 88/100 | Do nothing |
+| 3 | PAXG/USD | 3761.59 | 58.57 | -0.11% | 1.29x | WEAK 39/100 | HIGH 61/100 | Watch |
+| 4 | DGAI/USD | 0.81281 | 38.62 | -0.69% | 1.30x | WEAK 19/100 | VERY_HIGH 73/100 | Do nothing |
+| 5 | ASTER/USD | 0.34343 | 36.88 | +0.47% | 0.76x | WEAK 43/100 | HIGH 68/100 | Watch |
+| 6 | SKY/USD | 0.04031 | 29.28 | -1.68% | 1.68x | WEAK 30/100 | VERY_HIGH 76/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
+| 1 | BIGTIME/USD ⭐ | 0.004718 | 80.63 | +3.33% | 1.32x | 7973 | STRONG 85/100 | VERY_HIGH 82/100 | Watch |
 
-**Same-run overlap:** None
+**Same-run overlap:** BIGTIME/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
