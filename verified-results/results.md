@@ -2,49 +2,49 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-05T21:00:27.965955+00:00
+**UTC as-of:** 2026-12-05T21:10:16.705146+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47568121604
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/47569065960
 **Source SHA:** 9c1501b87e0899bff5f9d0da9be26ac7f47b46e4
-**Previous ledger commit:** 84fb76735bc0a2aa62dc93d988e2ce276dec6a75 (atomic ledger/results publication)
-**Ledger generation:** 3165 (remote push/readback verified)
+**Previous ledger commit:** 3dc63566c897de8029af0ed3972aab01aa575b3e (atomic ledger/results publication)
+**Ledger generation:** 3166 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 8s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Freshness:** Kraken public ticker client-observed, max quote age 9s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 628; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 610; valid market observations: 607; OHLC screened: 24.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | HBAR/USD | 0.04653 | 110.902 | 91.689 | +5.70% | +0.84% | 2.66x | 6.5 | 2026-12-05T21:00:19.760633+00:00 | Not calibrated | STRONG 100/100 | HIGH 55/100 | Consider small entry | WATCH |
-| 2 | XLM/USD | 0.10972 | 107.257 | 92.827 | +5.76% | +0.93% | 1.98x | 5.0 | 2026-12-05T21:00:19.760633+00:00 | Not calibrated | STRONG 95/100 | HIGH 55/100 | Consider small entry | WATCH |
-| 3 | PEPE/USD | 3.004e-06 | 98.445 | 96.664 | +8.02% | +0.60% | 0.88x | 6.7 | 2026-12-05T21:00:19.760633+00:00 | Not calibrated | STRONG 79/100 | HIGH 62/100 | Watch | WATCH |
-| 4 | VVV/USD | 23.253 | 92.128 | 96.773 | +7.56% | +0.06% | 0.51x | 6.5 | 2026-12-05T21:00:19.760633+00:00 | Not calibrated | MODERATE 66/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 5 | SKY/USD | 0.04331 | 71.713 | 73.922 | +8.28% | +0.28% | 0.64x | 11.6 | 2026-12-05T21:00:19.760633+00:00 | Not calibrated | MODERATE 61/100 | VERY_HIGH 81/100 | Watch | WATCH |
-| 6 | TRUMP/USD | 0.7428 | 71.103 | 77.093 | +7.78% | -0.34% | 0.57x | 8.1 | 2026-12-05T21:00:19.760633+00:00 | Not calibrated | WEAK 41/100 | VERY_HIGH 81/100 | Watch | WATCH |
-| 7 | ATOM/USD | 0.9792 | 69.189 | 52.189 | +3.44% | +0.40% | 4.02x | 13.3 | 2026-12-05T21:00:19.760633+00:00 | Not calibrated | STRONG 85/100 | HIGH 66/100 | Watch | WATCH |
-| 8 | ENA/USD | 0.0871 | 63.924 | 66.540 | +2.47% | -0.11% | 0.80x | 11.5 | 2026-12-05T21:00:19.760633+00:00 | Not calibrated | WEAK 32/100 | VERY_HIGH 74/100 | Do nothing | WATCH |
-| 9 | CC/USD | 0.06674 | 63.760 | 68.081 | +3.39% | +0.53% | 0.30x | 10.5 | 2026-12-05T21:00:19.760633+00:00 | Not calibrated | MODERATE 57/100 | VERY_HIGH 76/100 | Watch | WATCH |
-| 10 | PIEVERSE/USD | 2.9992 | 62.710 | 62.863 | +8.27% | +1.03% | 0.47x | 29.4 | 2026-12-05T21:00:19.760633+00:00 | Not calibrated | MODERATE 51/100 | EXTREME 87/100 | Do nothing | WATCH |
-| 11 | ICP/USD | 1.528 | 48.272 | 40.844 | +0.86% | +0.46% | 1.51x | 13.1 | 2026-12-05T21:00:19.760633+00:00 | Not calibrated | MODERATE 64/100 | HIGH 61/100 | Watch | WATCH |
-| 12 | WIF/USD | 0.1156 | 29.814 | 33.043 | +0.43% | -0.09% | 0.72x | 8.6 | 2026-12-05T21:00:19.760633+00:00 | Not calibrated | WEAK 20/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
+| 1 | XLM/USD | 0.109734 | 109.467 | 92.968 | +5.78% | +0.30% | 2.92x | 4.9 | 2026-12-05T21:10:07.750734+00:00 | Not calibrated | STRONG 100/100 | HIGH 55/100 | Consider small entry | WATCH |
+| 2 | PEPE/USD | 2.995e-06 | 98.988 | 96.661 | +7.70% | +0.17% | 1.15x | 6.7 | 2026-12-05T21:10:07.750734+00:00 | Not calibrated | STRONG 74/100 | HIGH 62/100 | Watch | WATCH |
+| 3 | VVV/USD | 23.274 | 98.115 | 96.131 | +7.66% | +0.22% | 1.09x | 7.7 | 2026-12-05T21:10:07.750734+00:00 | Not calibrated | STRONG 84/100 | HIGH 62/100 | Watch | WATCH |
+| 4 | HBAR/USD | 0.04634 | 82.607 | 89.733 | +5.27% | -0.58% | 0.58x | 4.3 | 2026-12-05T21:10:07.750734+00:00 | Not calibrated | MODERATE 46/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 5 | SKY/USD | 0.04377 | 82.432 | 76.334 | +9.43% | +0.95% | 1.14x | 6.8 | 2026-12-05T21:10:07.750734+00:00 | Not calibrated | STRONG 76/100 | HIGH 67/100 | Watch | WATCH |
+| 6 | TRUMP/USD | 0.7491 | 81.818 | 77.787 | +8.69% | +0.90% | 0.95x | 6.7 | 2026-12-05T21:10:07.750734+00:00 | Not calibrated | STRONG 71/100 | HIGH 67/100 | Watch | WATCH |
+| 7 | ENA/USD | 0.087 | 81.292 | 65.717 | +2.35% | +0.12% | 4.53x | 11.5 | 2026-12-05T21:10:07.750734+00:00 | Not calibrated | STRONG 81/100 | HIGH 61/100 | Watch | WATCH |
+| 8 | UNI/USD | 3.7344 | 73.532 | 55.813 | +0.42% | +0.54% | 4.11x | 4.3 | 2026-12-05T21:10:07.750734+00:00 | Not calibrated | STRONG 92/100 | HIGH 55/100 | Consider small entry | WATCH |
+| 9 | SUI/USD | 0.5575 | 71.649 | 56.614 | +0.49% | +0.60% | 2.21x | 3.6 | 2026-12-05T21:10:07.750734+00:00 | Not calibrated | STRONG 91/100 | HIGH 55/100 | Consider small entry | WATCH |
+| 10 | CC/USD | 0.06711 | 69.681 | 72.921 | +3.97% | +0.68% | 0.34x | 8.9 | 2026-12-05T21:10:07.750734+00:00 | Not calibrated | MODERATE 65/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 11 | FLR/USD | 0.003747 | 42.228 | 39.096 | +0.35% | +0.54% | 1.04x | 8.0 | 2026-12-05T21:10:07.750734+00:00 | Not calibrated | MODERATE 56/100 | HIGH 62/100 | Watch | WATCH |
+| 12 | WIF/USD | 0.1161 | 40.049 | 36.121 | +0.87% | +0.35% | 1.22x | 8.6 | 2026-12-05T21:10:07.750734+00:00 | Not calibrated | MODERATE 55/100 | HIGH 67/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | VVV/USD | 96.773 | 23.253 | +0.06% | 0.51x |
-| 2 | PEPE/USD | 96.664 | 3.004e-06 | +0.60% | 0.88x |
-| 3 | XLM/USD | 92.827 | 0.10972 | +0.93% | 1.98x |
-| 4 | HBAR/USD | 91.689 | 0.04653 | +0.84% | 2.66x |
-| 5 | TRUMP/USD | 77.093 | 0.7428 | -0.34% | 0.57x |
-| 6 | SKY/USD | 73.922 | 0.04331 | +0.28% | 0.64x |
-| 7 | CC/USD | 68.081 | 0.06674 | +0.53% | 0.30x |
-| 8 | ENA/USD | 66.540 | 0.0871 | -0.11% | 0.80x |
-| 9 | PIEVERSE/USD | 62.863 | 2.9992 | +1.03% | 0.47x |
-| 10 | ATOM/USD | 52.189 | 0.9792 | +0.40% | 4.02x |
-| 11 | ICP/USD | 40.844 | 1.528 | +0.46% | 1.51x |
-| 12 | WIF/USD | 33.043 | 0.1156 | -0.09% | 0.72x |
+| 1 | PEPE/USD | 96.661 | 2.995e-06 | +0.17% | 1.15x |
+| 2 | VVV/USD | 96.131 | 23.274 | +0.22% | 1.09x |
+| 3 | XLM/USD | 92.968 | 0.109734 | +0.30% | 2.92x |
+| 4 | HBAR/USD | 89.733 | 0.04634 | -0.58% | 0.58x |
+| 5 | TRUMP/USD | 77.787 | 0.7491 | +0.90% | 0.95x |
+| 6 | SKY/USD | 76.334 | 0.04377 | +0.95% | 1.14x |
+| 7 | CC/USD | 72.921 | 0.06711 | +0.68% | 0.34x |
+| 8 | ENA/USD | 65.717 | 0.087 | +0.12% | 4.53x |
+| 9 | SUI/USD | 56.614 | 0.5575 | +0.60% | 2.21x |
+| 10 | UNI/USD | 55.813 | 3.7344 | +0.54% | 4.11x |
+| 11 | FLR/USD | 39.096 | 0.003747 | +0.54% | 1.04x |
+| 12 | WIF/USD | 36.121 | 0.1161 | +0.35% | 1.22x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -60,8 +60,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 3165; predictions: 28942; observations: 1919501.
-- Matured sampled outcomes across 1/6/24/48h: 80529; gap abstentions: 31063. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 3166; predictions: 28954; observations: 1920108.
+- Matured sampled outcomes across 1/6/24/48h: 80553; gap abstentions: 31063. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 432 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -77,34 +77,36 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 47568121604 · **Generation:** 3165 · **Legacy run:** 47568121604
-**Main quote time:** 2026-12-05T21:00:27.965955+00:00 · **Legacy report time:** 2026-12-05T21:00:58.048388+00:00
+**Writer:** 47569065960 · **Generation:** 3166 · **Legacy run:** 47569065960
+**Main quote time:** 2026-12-05T21:10:16.705146+00:00 · **Legacy report time:** 2026-12-05T21:10:43.373994+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | HBAR/USD ⭐ | 0.04653 | 110.90 | +0.84% | 2.66x | STRONG 100/100 | HIGH 55/100 | Consider small entry |
-| 2 | XLM/USD ⭐ | 0.10972 | 107.26 | +0.93% | 1.98x | STRONG 100/100 | HIGH 55/100 | Consider small entry |
-| 3 | PEPE/USD | 3.004e-06 | 98.44 | +0.60% | 0.88x | STRONG 79/100 | HIGH 62/100 | Watch |
-| 4 | VVV/USD | 23.253 | 92.13 | +0.06% | 0.51x | MODERATE 66/100 | VERY_HIGH 70/100 | Watch |
-| 5 | SKY/USD | 0.04331 | 71.71 | +0.28% | 0.64x | MODERATE 61/100 | VERY_HIGH 81/100 | Watch |
-| 6 | TRUMP/USD | 0.7428 | 71.10 | -0.34% | 0.57x | WEAK 41/100 | VERY_HIGH 81/100 | Watch |
-| 7 | ATOM/USD ⭐ | 0.9792 | 69.19 | +0.40% | 4.02x | STRONG 95/100 | HIGH 66/100 | Consider small entry |
-| 8 | ENA/USD | 0.0871 | 63.92 | -0.11% | 0.80x | WEAK 32/100 | VERY_HIGH 74/100 | Do nothing |
-| 9 | CC/USD | 0.06674 | 63.76 | +0.53% | 0.30x | MODERATE 57/100 | VERY_HIGH 76/100 | Watch |
-| 10 | PIEVERSE/USD | 2.9992 | 62.71 | +1.03% | 0.47x | MODERATE 51/100 | EXTREME 87/100 | Do nothing |
-| 11 | ICP/USD | 1.528 | 48.27 | +0.46% | 1.51x | MODERATE 64/100 | HIGH 61/100 | Watch |
-| 12 | WIF/USD | 0.1156 | 29.81 | -0.09% | 0.72x | WEAK 20/100 | VERY_HIGH 81/100 | Do nothing |
+| 1 | XLM/USD ⭐ | 0.109734 | 109.47 | +0.30% | 2.92x | STRONG 100/100 | HIGH 55/100 | Consider small entry |
+| 2 | PEPE/USD ⭐ | 2.995e-06 | 98.99 | +0.17% | 1.15x | STRONG 84/100 | HIGH 62/100 | Watch |
+| 3 | VVV/USD ⭐ | 23.274 | 98.11 | +0.22% | 1.09x | STRONG 94/100 | HIGH 62/100 | Watch |
+| 4 | HBAR/USD | 0.04634 | 82.61 | -0.58% | 0.58x | MODERATE 46/100 | VERY_HIGH 76/100 | Watch |
+| 5 | SKY/USD ⭐ | 0.04377 | 82.43 | +0.95% | 1.14x | STRONG 86/100 | HIGH 67/100 | Watch |
+| 6 | TRUMP/USD | 0.7491 | 81.82 | +0.90% | 0.95x | STRONG 71/100 | HIGH 67/100 | Watch |
+| 7 | ENA/USD ⭐ | 0.087 | 81.29 | +0.12% | 4.53x | STRONG 91/100 | HIGH 61/100 | Watch |
+| 8 | UNI/USD | 3.7344 | 73.53 | +0.54% | 4.11x | STRONG 92/100 | HIGH 55/100 | Consider small entry |
+| 9 | SUI/USD | 0.5575 | 71.65 | +0.60% | 2.21x | STRONG 91/100 | HIGH 55/100 | Consider small entry |
+| 10 | CC/USD | 0.06711 | 69.68 | +0.68% | 0.34x | MODERATE 65/100 | VERY_HIGH 70/100 | Watch |
+| 11 | FLR/USD | 0.003747 | 42.23 | +0.54% | 1.04x | MODERATE 56/100 | HIGH 62/100 | Watch |
+| 12 | WIF/USD | 0.1161 | 40.05 | +0.35% | 1.22x | MODERATE 55/100 | HIGH 67/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | HBAR/USD ⭐ | 0.04653 | 100.00 | +0.84% | 2.66x | 34698 | STRONG 100/100 | HIGH 55/100 | Consider small entry |
-| 2 | XLM/USD ⭐ | 0.10966 | 94.67 | +0.93% | 1.98x | 31051 | STRONG 100/100 | HIGH 55/100 | Consider small entry |
-| 3 | MEGA/USD | 0.03693 | 75.91 | +0.30% | 1.12x | 5724 | MODERATE 58/100 | VERY_HIGH 84/100 | Watch |
-| 4 | ATOM/USD ⭐ | 0.9792 | 75.37 | +0.40% | 4.02x | 4945 | STRONG 98/100 | HIGH 66/100 | Consider small entry |
+| 1 | XLM/USD ⭐ | 0.109889 | 100.00 | +0.30% | 2.92x | 31041 | STRONG 100/100 | HIGH 55/100 | Consider small entry |
+| 2 | PEPE/USD ⭐ | 2.995e-06 | 94.42 | +0.17% | 1.15x | 16317 | STRONG 82/100 | HIGH 62/100 | Watch |
+| 3 | VVV/USD ⭐ | 23.267 | 86.01 | +0.22% | 1.09x | 20315 | STRONG 88/100 | HIGH 62/100 | Watch |
+| 4 | MEGA/USD | 0.03709 | 77.60 | +0.71% | 1.07x | 6198 | MODERATE 59/100 | VERY_HIGH 84/100 | Watch |
+| 5 | SKY/USD ⭐ | 0.04397 | 76.25 | +0.95% | 1.14x | 5315 | STRONG 78/100 | VERY_HIGH 73/100 | Watch |
+| 6 | ENA/USD ⭐ | 0.0871 | 74.99 | +0.12% | 4.53x | 10950 | STRONG 87/100 | HIGH 61/100 | Watch |
 
-**Same-run overlap:** HBAR/USD, XLM/USD, ATOM/USD
+**Same-run overlap:** XLM/USD, PEPE/USD, VVV/USD, SKY/USD, ENA/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
