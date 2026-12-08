@@ -7,6 +7,8 @@ import datetime as dt
 import hashlib
 import json
 import re
+import os
+import subprocess
 from pathlib import Path
 
 from .ledger import verify
@@ -28,10 +30,33 @@ MIN_SUCCESS_AGE = dt.timedelta(minutes=20)
 RECOVERY_GRACE_ADVANCE = dt.timedelta(minutes=20)
 RETRY_INTERVAL = dt.timedelta(minutes=90)
 CADENCE_RETRY_INTERVAL = dt.timedelta(minutes=45)
+STALLED_QUEUE_AGE = dt.timedelta(minutes=30)
+WRITER_PATH = ".github/workflows/paper-pipeline.yml"
+
+def old_untouched_queue(item, now):
+    return (item.get("status") == "queued" and item.get("conclusion") is None
+            and item.get("head_branch") == "main"
+            and item.get("path", "").split("@")[0] == WRITER_PATH
+            and type(item.get("id")) is int and item["id"] > 0
+            and isinstance(item.get("head_sha"), str) and SHA.fullmatch(item["head_sha"])
+            and item.get("created_at") == item.get("updated_at")
+            and now - instant(item["created_at"]) >= STALLED_QUEUE_AGE)
+
+def exact_empty_queue_ids(payload, now):
+    found = set()
+    repo = os.environ["GITHUB_REPOSITORY"]
+    for item in payload["workflow_runs"]:
+        if old_untouched_queue(item, now):
+            data = json.loads(subprocess.check_output(["gh", "api",
+                f'repos/{repo}/actions/runs/{item["id"]}/jobs?per_page=100'], text=True))
+            if type(data.get("total_count")) is int and data["total_count"] == 0 and data.get("jobs") == []:
+                found.add(item["id"])
+    return found
+
 
 
 def decide(runs_payload, comments, ledger, ledger_commit, ledger_message, now,
-           request_kind="scheduled", scan_cadence=30):
+           request_kind="scheduled", scan_cadence=30, empty_queue_ids=frozenset()):
     """Dispatch the existing writer for a missing schedule OR an explicit due request."""
     result = {"schema": 1, "paper_only": True, "action": "BLOCKED",
               "reason": "UNVALIDATED", "checked_at": now.astimezone(UTC).isoformat(),
@@ -126,7 +151,18 @@ def decide(runs_payload, comments, ledger, ledger_commit, ledger_message, now,
         return abstain("RUN_METADATA_INVALID", True)
     result["ignored_historical_push_run_ids"] = ignored_legacy_push
     clean.sort(key=lambda pair: pair[0], reverse=True)
-    if any(x.get("status") in ACTIVE for _, x in clean):
+    # A newer sealed successful writer supersedes only untouched jobless queues.
+    anchors_now = [(t, x) for t, x in clean if x.get("id") == latest_id
+                   and x.get("status") == "completed" and x.get("conclusion") == "success"
+                   and x.get("head_sha") == latest_record["source_sha"]
+                   and latest_asof >= t - dt.timedelta(minutes=2)]
+    superseded = set()
+    if len(anchors_now) == 1:
+        anchor_time = anchors_now[0][0]
+        superseded = {x["id"] for t, x in clean if t < anchor_time
+                      and x.get("id") in empty_queue_ids and old_untouched_queue(x, now)}
+    result["superseded_empty_queue_run_ids"] = sorted(superseded)
+    if any(x.get("status") in ACTIVE and x.get("id") not in superseded for _, x in clean):
         return abstain("SCANNER_ACTIVE_OR_QUEUED")
     completed = [(t, x) for t, x in clean if x.get("status") == "completed"]
     if not completed:
@@ -148,6 +184,12 @@ def decide(runs_payload, comments, ledger, ledger_commit, ledger_message, now,
         return abstain("LEDGER_ASOF_BEFORE_RUN", True)
     for at, item in completed:
         if item is anchor:
+            continue
+        if (at < anchor_at and anchor.get("conclusion") == "success"
+                and item.get("conclusion") == "startup_failure"
+                and item.get("path", "").split("@")[0] == WRITER_PATH
+                and type(item.get("id")) is int and item["id"] > 0
+                and isinstance(item.get("head_sha"), str) and SHA.fullmatch(item["head_sha"])):
             continue
         if item.get("conclusion") not in ("success", "failure", "cancelled"):
             return abstain("RUN_CONCLUSION_INVALID", True)
@@ -233,15 +275,19 @@ def main():
     for name in ("runs", "comments", "ledger", "ledger-commit", "ledger-message", "output"):
         p.add_argument("--" + name, required=True)
     p.add_argument("--request-kind", choices=("scheduled", "on-demand"), default="scheduled")
+    p.add_argument("--verify-queued-jobs", action="store_true")
     args = p.parse_args()
     try:
-        data = decide(json.loads(Path(args.runs).read_text()),
+        runs = json.loads(Path(args.runs).read_text())
+        now = dt.datetime.now(UTC)
+        empty = exact_empty_queue_ids(runs, now) if args.verify_queued_jobs else frozenset()
+        data = decide(runs,
                       [json.loads(line) for line in Path(args.comments).read_text().splitlines() if line.strip()],
                       json.loads(Path(args.ledger).read_text()),
                       Path(args.ledger_commit).read_text().strip(),
                       Path(args.ledger_message).read_text().strip(), dt.datetime.now(UTC),
-                      request_kind=args.request_kind, scan_cadence=5)
-    except (OSError, ValueError, TypeError) as exc:
+                      request_kind=args.request_kind, scan_cadence=5, empty_queue_ids=empty)
+    except (OSError, ValueError, TypeError, KeyError, subprocess.CalledProcessError) as exc:
         data = {"schema": 1, "paper_only": True, "action": "BLOCKED",
                 "reason": "EVIDENCE_READ_FAILURE", "error": str(exc)[:180],
                 "checked_at": dt.datetime.now(UTC).isoformat()}

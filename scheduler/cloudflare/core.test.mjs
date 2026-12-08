@@ -212,3 +212,20 @@ test("Cloudflare-compatible redirect mode allows history GET and never follows a
  await assert.rejects(api("actions/workflows/"+WRITER+"/runs?branch=main"),/GITHUB_HTTP_302/);
  assert.equal(calls,1);
 });
+
+test("superseded untouched jobless queue releases only the next slot",async()=>{
+ const old=String(Math.floor((now-3600000)/300000)*300000),t=new Date(Number(old)).toISOString(),a=new Date(now-120000).toISOString();
+ const queued={id:123,status:'queued',conclusion:null,head_branch:'main',path:'.github/workflows/'+WRITER,head_sha:source,created_at:t,updated_at:t};
+ const anchor={id:456,status:'completed',conclusion:'success',head_branch:'main',path:'.github/workflows/'+WRITER,head_sha:source,created_at:a};
+ const report={schema:2,run_id:'456',status:'SUCCESS_PAPER_ONLY',publication_mode:'ATOMIC_LEDGER_RESULTS',remote_readback_verified:true,production_applied:false,buy_approved:false,ledger_generation:9,source_sha:source,ledger_sha256:sum,as_of:a,dual_scanner_report:{status:'TWO_INDEPENDENT_SOURCES_VERIFIED',legacy_execution_location:'SAME_WRITER_JOB',writer_run_id:'456',legacy_run_id:'456',source_sha:source,ledger_generation:9,ledger_sha256:sum,paper_only:true,production_applied:false,buy_approved:false},independent_legacy_evidence:{run_id:'456',trigger_paper_run_id:'456',source_sha:source,independent_execution:true,trade_executed:false,production_applied:false,buy_approved:false}};
+ const base={'actions/runs/123':()=>queued,'actions/runs/456':()=>anchor,'contents/verified-results/results.json?ref=paper-proof-ledger':()=>report};
+ const history='actions/workflows/'+WRITER+'/runs?branch=main&created='+encodeURIComponent(new Date(Number(old)).toISOString()+'..'+new Date(now).toISOString())+'&per_page=100&page=1';
+ for(const known of [true,false])for(const count of [0,1]){
+   const r=rig({...base,[history]:()=>({total_count:1,workflow_runs:[{...queued,display_title:'generic',event:'workflow_dispatch'}]}),'actions/runs/123/jobs?per_page=100':()=>({total_count:count,jobs:count?[{id:999}]:[]})});
+   r.data.set('attempt',{slot:old,source:null,terminal:false,runId:known?123:null});
+   const result=await r.go();assert.equal(r.data.get('attempt').terminal,count===0);
+   assert.equal(result.status,count===0?(known?'SUPERSEDED_EMPTY_QUEUE':'AMBIGUOUS_RETIRED'):(known?'WRITER_ACTIVE':'AMBIGUOUS_STOP'));
+   assert.equal(r.calls.filter(x=>x[1]).length,0);
+   if(count===0)assert.equal((await r.go({now:now+300000,scheduled:now+300000})).status,'DISPATCH_ACCEPTED');
+ }
+});

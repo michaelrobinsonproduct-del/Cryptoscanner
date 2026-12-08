@@ -162,6 +162,24 @@ class RecoveryTests(unittest.TestCase):
                                               status=status, conclusion=None)])
                 self.assertEqual((d["action"], d["reason"]), ("NO_DISPATCH", "SCANNER_ACTIVE_OR_QUEUED"))
 
+    def test_superseded_empty_untouched_queue_and_startup_failure(self):
+        old = dict(scan(120, "2026-10-31T18:00:00Z", status="queued", conclusion=None),
+                   updated_at="2026-10-31T18:00:00Z", path=".github/workflows/paper-pipeline.yml", event="workflow_dispatch")
+        startup = dict(scan(121, "2026-10-31T18:01:00Z", conclusion="startup_failure"),
+                       path=".github/workflows/paper-pipeline.yml", event="workflow_dispatch")
+        def check(items, empty):
+            return decide({"workflow_runs": items}, [], fixture(), COMMIT, MESSAGE, NOW,
+                          scan_cadence=5, empty_queue_ids=empty)
+        d = check([scan(), old, startup], {120})
+        self.assertEqual(d["action"], "DISPATCH_EXISTING_WORKFLOW")
+        self.assertEqual(d["superseded_empty_queue_run_ids"], [120])
+        for changed, empty in [(old, set()), (dict(old, status="in_progress"), {120}),
+                               (dict(old, updated_at="2026-10-31T18:02:00Z"), {120}),
+                               (dict(old, created_at="2026-10-31T22:00:00Z", updated_at="2026-10-31T22:00:00Z"), {120})]:
+            self.assertEqual(check([scan(), changed, startup], empty)["reason"], "SCANNER_ACTIVE_OR_QUEUED")
+        self.assertEqual(check([scan(conclusion="failure"), old], {120})["reason"], "SCANNER_ACTIVE_OR_QUEUED")
+        self.assertEqual(check([scan(), dict(startup, created_at="2026-10-31T22:00:00Z")], set())["action"], "BLOCKED")
+
     def test_failed_before_ledger_write_can_recover_after_cooldown(self):
         d = decision(runs=[scan(), scan(124, "2026-10-31T22:10:00Z", conclusion="failure")])
         self.assertEqual((d["action"], d["reason"]), ("DISPATCH_EXISTING_WORKFLOW", "MATURED_SLOT_MISSED"))
