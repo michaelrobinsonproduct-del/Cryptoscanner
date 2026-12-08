@@ -37,6 +37,36 @@ export function verified(report, run, now) {
 // Require complete, fixed-window history; incomplete or inconsistent
 // responses cannot retire an intent. Wait 30 minutes for delayed indexing.
 const RECONCILE_GRACE_MS=30*60*1000;
+const writerPath=r=>r?.path?.split('@')[0]==='.github/workflows/'+WRITER;
+// Historical provenance only, never current market data or success for the old intent.
+async function supersedingWriter(api,now) {
+  const r=await api('contents/verified-results/results.json?ref=paper-proof-ledger');
+  if(r?.schema!==2 || r.status!=='SUCCESS_PAPER_ONLY' || r.publication_mode!=='ATOMIC_LEDGER_RESULTS' ||
+     r.remote_readback_verified!==true || r.production_applied!==false || r.buy_approved!==false ||
+     !Number.isSafeInteger(r.ledger_generation) || r.ledger_generation<1 || !sha(r.source_sha) || !checksum(r.ledger_sha256) ||
+     !Number.isFinite(Date.parse(r.as_of)) || Date.parse(r.as_of)>now || !/^\d+$/.test(id(r.run_id))) return null;
+  const w=await api('actions/runs/'+r.run_id),d=r.dual_scanner_report,l=r.independent_legacy_evidence;
+  if(w?.status!=='completed'||w.conclusion!=='success'||w.head_branch!=='main'||!writerPath(w)||
+     id(w.id)!==id(r.run_id)||w.head_sha!==r.source_sha||!Number.isFinite(Date.parse(w.created_at))||
+     Date.parse(w.created_at)>Date.parse(r.as_of)||d?.status!=='TWO_INDEPENDENT_SOURCES_VERIFIED'||
+     d.legacy_execution_location!=='SAME_WRITER_JOB'||id(d.writer_run_id)!==id(w.id)||id(d.legacy_run_id)!==id(w.id)||
+     d.source_sha!==r.source_sha||d.ledger_generation!==r.ledger_generation||d.ledger_sha256!==r.ledger_sha256||
+     d.paper_only!==true||d.production_applied!==false||d.buy_approved!==false||
+     l?.independent_execution!==true||id(l.run_id)!==id(w.id)||id(l.trigger_paper_run_id)!==id(w.id)||
+     l.source_sha!==r.source_sha||l.trade_executed!==false||l.production_applied!==false||l.buy_approved!==false) return null;
+  return w;
+}
+async function supersededQueue(api,row,now,anchor) {
+  if(!anchor||row?.status!=='queued'||row.conclusion!==null||row.head_branch!=='main'||!writerPath(row)||
+     !Number.isSafeInteger(row.id)||row.id<=0||!sha(row.head_sha)||row.created_at!==row.updated_at||
+     !Number.isFinite(Date.parse(row.created_at))||now-Date.parse(row.created_at)<RECONCILE_GRACE_MS||
+     Date.parse(row.created_at)>=Date.parse(anchor.created_at))return false;
+  const exact=await api('actions/runs/'+row.id);
+  if(exact?.id!==row.id||exact.status!=='queued'||exact.conclusion!==null||exact.head_branch!==row.head_branch||
+     !writerPath(exact)||exact.head_sha!==row.head_sha||exact.created_at!==row.created_at||exact.updated_at!==row.updated_at)return false;
+  const jobs=await api('actions/runs/'+row.id+'/jobs?per_page=100');
+  return jobs?.total_count===0&&Array.isArray(jobs.jobs)&&jobs.jobs.length===0;
+}
 async function reconcileAttempt(api,previous,now) {
   const at=Number(previous.slot);
   if(!Number.isSafeInteger(at) || at<=0 || String(at)!==previous.slot || at%300000!==0 || at>now)
@@ -65,8 +95,14 @@ async function reconcileAttempt(api,previous,now) {
   if(matches.length===1 && matches[0].event==="workflow_dispatch")
     return {status:"MATCH",runId:matches[0].id};
   if(matches.length!==0)return {status:"AMBIGUOUS_STOP"};
-  if(now-at<RECONCILE_GRACE_MS || items.some(r=>r.status!=="completed"))
-    return {status:"AMBIGUOUS_STOP"};
+  if(now-at<RECONCILE_GRACE_MS)return {status:"AMBIGUOUS_STOP"};
+  const active=items.filter(r=>r.status!=='completed');
+  if(active.length){
+    if(active.some(r=>r.status!=='queued'||r.created_at!==r.updated_at||now-Date.parse(r.created_at)<RECONCILE_GRACE_MS))return {status:'AMBIGUOUS_STOP'};
+    const anchor=await supersedingWriter(api,now);
+    if(!anchor||Date.parse(anchor.created_at)<=at)return {status:'AMBIGUOUS_STOP'};
+    for(const row of active)if(!await supersededQueue(api,row,now,anchor))return {status:'AMBIGUOUS_STOP'};
+  }
   return {status:"NO_MATCH_AFTER_GRACE",count,checkedAt:new Date(now).toISOString()};
 }
 
@@ -95,7 +131,18 @@ export async function tick({api,store,now,scheduled,enabled}) {
       await store.put("attempt",{...previous,runId});
     }
     const run=await api("actions/runs/"+runId);
-    if(run.status!=="completed") return {status:"WRITER_ACTIVE",runId};
+    if(run.status!=="completed") {
+      if(run.id===runId&&run.status==='queued'&&run.created_at===run.updated_at&&now-Date.parse(run.created_at)>=RECONCILE_GRACE_MS){
+        const anchor=await supersedingWriter(api,now);
+        if(await supersededQueue(api,run,now,anchor)){
+          const retired={...previous,runId,terminal:true,outcome:'SUPERSEDED_EMPTY_QUEUE',supersedingRunId:anchor.id};
+          await store.put('retired:'+previous.slot,retired);
+          await store.put('attempt',retired);
+          return {status:'SUPERSEDED_EMPTY_QUEUE',runId,supersedingRunId:anchor.id};
+        }
+      }
+      return {status:"WRITER_ACTIVE",runId};
+    }
     if(run.conclusion!=="success" || id(run.id)!==id(runId) || !sha(run.head_sha) ||
        (previous.source!=null && run.head_sha!==previous.source) || run.head_branch!=="main" ||
        run.path?.split("@")[0]!==".github/workflows/"+WRITER ||
