@@ -2,12 +2,12 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-09T20:10:28.469583+00:00
+**UTC as-of:** 2026-12-09T20:20:40.308148+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48393381008
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48395355757
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** a56a9698f1fc87c0f0eb5dbd14b9a86616d76c36 (atomic ledger/results publication)
-**Ledger generation:** 3584 (remote push/readback verified)
+**Previous ledger commit:** 3ce839bbf4fa50ba9279817a96244ad2465b517e (atomic ledger/results publication)
+**Ledger generation:** 3585 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 9s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 620; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 602; valid market observations: 598; OHLC screened: 24.
@@ -16,35 +16,35 @@
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | XBT/USD | 50044.3 | 93.544 | 94.661 | +5.82% | +0.61% | 0.58x | 2.1 | 2026-12-09T20:10:19.932474+00:00 | Not calibrated | STRONG 77/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 2 | HYPE/USD | 62.53 | 89.757 | 90.481 | +5.41% | +0.40% | 0.73x | 4.8 | 2026-12-09T20:10:19.932474+00:00 | Not calibrated | STRONG 75/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 3 | ETH/USD | 1494.4 | 82.354 | 84.978 | +4.62% | +0.43% | 0.52x | 4.8 | 2026-12-09T20:10:19.932474+00:00 | Not calibrated | STRONG 71/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 4 | SOL/USD | 61.62 | 75.037 | 76.943 | +3.25% | +0.51% | 0.56x | 1.6 | 2026-12-09T20:10:19.932474+00:00 | Not calibrated | MODERATE 68/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 5 | VVV/USD | 23.935 | 74.103 | 70.071 | +4.08% | +0.35% | 1.23x | 8.3 | 2026-12-09T20:10:19.932474+00:00 | Not calibrated | STRONG 72/100 | HIGH 62/100 | Watch | WATCH |
-| 6 | XRP/USD | 0.80597 | 68.542 | 69.259 | +2.21% | +0.63% | 0.61x | 2.5 | 2026-12-09T20:10:19.932474+00:00 | Not calibrated | MODERATE 64/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 7 | LTC/USD | 35.66 | 65.619 | 64.696 | +2.06% | +0.42% | 0.88x | 8.4 | 2026-12-09T20:10:19.932474+00:00 | Not calibrated | MODERATE 63/100 | HIGH 62/100 | Watch | WATCH |
-| 8 | AAVE/USD | 90.98 | 64.677 | 65.117 | +2.79% | +0.62% | 0.65x | 5.5 | 2026-12-09T20:10:19.932474+00:00 | Not calibrated | MODERATE 62/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 9 | ADA/USD | 0.129582 | 63.079 | 62.330 | +1.62% | +0.40% | 0.87x | 8.0 | 2026-12-09T20:10:19.932474+00:00 | Not calibrated | MODERATE 62/100 | HIGH 62/100 | Watch | WATCH |
-| 10 | DGAI/USD | 0.76455 | 62.858 | 63.208 | +3.65% | -0.43% | 1.18x | 14.7 | 2026-12-09T20:10:19.932474+00:00 | Not calibrated | WEAK 36/100 | VERY_HIGH 74/100 | Watch | WATCH |
-| 11 | SUI/USD | 0.5922 | 60.618 | 54.363 | +0.27% | +0.70% | 1.28x | 5.1 | 2026-12-09T20:10:19.932474+00:00 | Not calibrated | MODERATE 65/100 | HIGH 55/100 | Watch | WATCH |
-| 12 | XDG/USD | 0.0487224 | 59.855 | 56.182 | +0.41% | +0.42% | 1.16x | 3.3 | 2026-12-09T20:10:19.932474+00:00 | Not calibrated | MODERATE 65/100 | HIGH 62/100 | Watch | WATCH |
+| 1 | PEARL/USD | 1.4281 | 87.465 | 66.730 | +5.07% | +1.57% | 2.29x | 1.4 | 2026-12-09T20:20:31.745461+00:00 | Not calibrated | STRONG 99/100 | HIGH 60/100 | Consider small entry | WATCH |
+| 2 | HYPE/USD | 61.98 | 78.267 | 85.582 | +4.48% | -0.59% | 0.56x | 1.6 | 2026-12-09T20:20:31.745461+00:00 | Not calibrated | WEAK 44/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 3 | XBT/USD | 49444 | 75.133 | 85.258 | +4.55% | -0.93% | 0.45x | 3.1 | 2026-12-09T20:20:31.745461+00:00 | Not calibrated | WEAK 43/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 4 | ETH/USD | 1478.47 | 68.431 | 78.702 | +3.51% | -1.10% | 0.52x | 1.7 | 2026-12-09T20:20:31.745461+00:00 | Not calibrated | WEAK 39/100 | VERY_HIGH 80/100 | Watch | WATCH |
+| 5 | LINK/USD | 7.33337 | 63.532 | 57.547 | +0.93% | -0.74% | 1.97x | 7.9 | 2026-12-09T20:20:31.745461+00:00 | Not calibrated | MODERATE 52/100 | HIGH 61/100 | Watch | WATCH |
+| 6 | TEL/USD | 0.00204 | 61.145 | 63.732 | +9.80% | -1.07% | 1.27x | 24.7 | 2026-12-09T20:20:31.745461+00:00 | Not calibrated | WEAK 31/100 | EXTREME 89/100 | Do nothing | WATCH |
+| 7 | SOL/USD | 61.11 | 60.112 | 70.134 | +2.40% | -0.97% | 0.48x | 3.3 | 2026-12-09T20:20:31.745461+00:00 | Not calibrated | WEAK 35/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 8 | VVV/USD | 23.686 | 58.978 | 61.664 | +3.00% | -1.07% | 1.27x | 9.7 | 2026-12-09T20:20:31.745461+00:00 | Not calibrated | WEAK 39/100 | HIGH 65/100 | Watch | WATCH |
+| 9 | XRP/USD | 0.79977 | 57.438 | 64.371 | +1.43% | -0.77% | 0.69x | 1.3 | 2026-12-09T20:20:31.745461+00:00 | Not calibrated | WEAK 34/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 10 | TRX/USD | 0.27111 | 57.066 | 42.262 | +0.76% | -0.04% | 2.58x | 3.0 | 2026-12-09T20:20:31.745461+00:00 | Not calibrated | MODERATE 59/100 | HIGH 61/100 | Watch | WATCH |
+| 11 | ANTS/USD | 0.3082 | 55.486 | 42.746 | +2.26% | -0.45% | 7.05x | 9.7 | 2026-12-09T20:20:31.745461+00:00 | Not calibrated | MODERATE 58/100 | HIGH 66/100 | Watch | WATCH |
+| 12 | AAVE/USD | 90.34 | 52.763 | 59.943 | +2.07% | -0.42% | 0.49x | 5.5 | 2026-12-09T20:20:31.745461+00:00 | Not calibrated | WEAK 31/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | XBT/USD | 94.661 | 50044.3 | +0.61% | 0.58x |
-| 2 | HYPE/USD | 90.481 | 62.53 | +0.40% | 0.73x |
-| 3 | ETH/USD | 84.978 | 1494.4 | +0.43% | 0.52x |
-| 4 | SOL/USD | 76.943 | 61.62 | +0.51% | 0.56x |
-| 5 | VVV/USD | 70.071 | 23.935 | +0.35% | 1.23x |
-| 6 | XRP/USD | 69.259 | 0.80597 | +0.63% | 0.61x |
-| 7 | AAVE/USD | 65.117 | 90.98 | +0.62% | 0.65x |
-| 8 | LTC/USD | 64.696 | 35.66 | +0.42% | 0.88x |
-| 9 | DGAI/USD | 63.208 | 0.76455 | -0.43% | 1.18x |
-| 10 | ADA/USD | 62.330 | 0.129582 | +0.40% | 0.87x |
-| 11 | XDG/USD | 56.182 | 0.0487224 | +0.42% | 1.16x |
-| 12 | SUI/USD | 54.363 | 0.5922 | +0.70% | 1.28x |
+| 1 | HYPE/USD | 85.582 | 61.98 | -0.59% | 0.56x |
+| 2 | XBT/USD | 85.258 | 49444 | -0.93% | 0.45x |
+| 3 | ETH/USD | 78.702 | 1478.47 | -1.10% | 0.52x |
+| 4 | SOL/USD | 70.134 | 61.11 | -0.97% | 0.48x |
+| 5 | PEARL/USD | 66.730 | 1.4281 | +1.57% | 2.29x |
+| 6 | XRP/USD | 64.371 | 0.79977 | -0.77% | 0.69x |
+| 7 | TEL/USD | 63.732 | 0.00204 | -1.07% | 1.27x |
+| 8 | VVV/USD | 61.664 | 23.686 | -1.07% | 1.27x |
+| 9 | AAVE/USD | 59.943 | 90.34 | -0.42% | 0.49x |
+| 10 | LINK/USD | 57.547 | 7.33337 | -0.74% | 1.97x |
+| 11 | ANTS/USD | 42.746 | 0.3082 | -0.45% | 7.05x |
+| 12 | TRX/USD | 42.262 | 0.27111 | -0.04% | 2.58x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -60,8 +60,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 3584; predictions: 33736; observations: 2171798.
-- Matured sampled outcomes across 1/6/24/48h: 94675; gap abstentions: 36541. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 3585; predictions: 33748; observations: 2172396.
+- Matured sampled outcomes across 1/6/24/48h: 94711; gap abstentions: 36541. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 634 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -77,33 +77,32 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 48393381008 · **Generation:** 3584 · **Legacy run:** 48393381008
-**Main quote time:** 2026-12-09T20:10:28.469583+00:00 · **Legacy report time:** 2026-12-09T20:10:59.825444+00:00
+**Writer:** 48395355757 · **Generation:** 3585 · **Legacy run:** 48395355757
+**Main quote time:** 2026-12-09T20:20:40.308148+00:00 · **Legacy report time:** 2026-12-09T20:21:18.857137+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | XBT/USD | 50044.3 | 93.54 | +0.61% | 0.58x | STRONG 77/100 | VERY_HIGH 70/100 | Watch |
-| 2 | HYPE/USD | 62.53 | 89.76 | +0.40% | 0.73x | STRONG 75/100 | VERY_HIGH 70/100 | Watch |
-| 3 | ETH/USD | 1494.4 | 82.35 | +0.43% | 0.52x | STRONG 71/100 | VERY_HIGH 70/100 | Watch |
-| 4 | SOL/USD | 61.62 | 75.04 | +0.51% | 0.56x | MODERATE 68/100 | VERY_HIGH 70/100 | Watch |
-| 5 | VVV/USD ⭐ | 23.935 | 74.10 | +0.35% | 1.23x | STRONG 82/100 | HIGH 62/100 | Watch |
-| 6 | XRP/USD | 0.80597 | 68.54 | +0.63% | 0.61x | MODERATE 64/100 | VERY_HIGH 70/100 | Watch |
-| 7 | LTC/USD | 35.66 | 65.62 | +0.42% | 0.88x | MODERATE 63/100 | HIGH 62/100 | Watch |
-| 8 | AAVE/USD | 90.98 | 64.68 | +0.62% | 0.65x | MODERATE 62/100 | VERY_HIGH 70/100 | Watch |
-| 9 | ADA/USD | 0.129582 | 63.08 | +0.40% | 0.87x | MODERATE 62/100 | HIGH 62/100 | Watch |
-| 10 | DGAI/USD | 0.76455 | 62.86 | -0.43% | 1.18x | WEAK 36/100 | VERY_HIGH 74/100 | Watch |
-| 11 | SUI/USD | 0.5922 | 60.62 | +0.70% | 1.28x | MODERATE 65/100 | HIGH 55/100 | Watch |
-| 12 | XDG/USD | 0.0487224 | 59.86 | +0.42% | 1.16x | MODERATE 65/100 | HIGH 62/100 | Watch |
+| 1 | PEARL/USD ⭐ | 1.4281 | 87.47 | +1.57% | 2.29x | STRONG 100/100 | HIGH 60/100 | Consider small entry |
+| 2 | HYPE/USD | 61.98 | 78.27 | -0.59% | 0.56x | WEAK 44/100 | VERY_HIGH 76/100 | Watch |
+| 3 | XBT/USD | 49444 | 75.13 | -0.93% | 0.45x | WEAK 43/100 | VERY_HIGH 76/100 | Watch |
+| 4 | ETH/USD | 1478.47 | 68.43 | -1.10% | 0.52x | WEAK 39/100 | VERY_HIGH 80/100 | Watch |
+| 5 | LINK/USD | 7.33337 | 63.53 | -0.74% | 1.97x | MODERATE 52/100 | HIGH 61/100 | Watch |
+| 6 | TEL/USD | 0.00204 | 61.15 | -1.07% | 1.27x | WEAK 31/100 | EXTREME 89/100 | Do nothing |
+| 7 | SOL/USD | 61.11 | 60.11 | -0.97% | 0.48x | WEAK 35/100 | VERY_HIGH 76/100 | Watch |
+| 8 | VVV/USD | 23.686 | 58.98 | -1.07% | 1.27x | WEAK 39/100 | HIGH 65/100 | Watch |
+| 9 | XRP/USD | 0.79977 | 57.44 | -0.77% | 0.69x | WEAK 34/100 | VERY_HIGH 76/100 | Do nothing |
+| 10 | TRX/USD | 0.27111 | 57.07 | -0.04% | 2.58x | MODERATE 59/100 | HIGH 61/100 | Watch |
+| 11 | ANTS/USD | 0.3082 | 55.49 | -0.45% | 7.05x | MODERATE 58/100 | HIGH 66/100 | Watch |
+| 12 | AAVE/USD | 90.34 | 52.76 | -0.42% | 0.49x | WEAK 31/100 | VERY_HIGH 76/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | VVV/USD ⭐ | 23.993 | 81.40 | +0.35% | 1.23x | 8132 | STRONG 81/100 | HIGH 68/100 | Watch |
-| 2 | ZRO/USD | 0.662 | 80.67 | +0.30% | 2.68x | 2953 | STRONG 85/100 | HIGH 67/100 | Consider small entry |
-| 3 | AERO/USD | 0.3271 | 79.94 | +0.37% | 2.61x | 3843 | STRONG 85/100 | VERY_HIGH 72/100 | Watch |
+| 1 | PEARL/USD ⭐ | 1.4282 | 94.63 | +1.57% | 2.29x | 3046 | STRONG 100/100 | HIGH 60/100 | Consider small entry |
+| 2 | APE/USD | 0.04626 | 75.21 | +0.71% | 1.47x | 5218 | STRONG 73/100 | VERY_HIGH 72/100 | Watch |
 
-**Same-run overlap:** VVV/USD
+**Same-run overlap:** PEARL/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
