@@ -2,39 +2,45 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-09T05:34:28.329493+00:00
+**UTC as-of:** 2026-12-09T05:43:19.520691+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48236407744
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48237677961
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 7d990c1b99e5874cde53f4c722aed874a4a3163a (atomic ledger/results publication)
-**Ledger generation:** 3503 (remote push/readback verified)
+**Previous ledger commit:** 39c8ea6c73c67ff4ff2c6495b8b9b61016a5e56c (atomic ledger/results publication)
+**Ledger generation:** 3504 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 7s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 619; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 601; valid market observations: 596; OHLC screened: 18.
+**Kraken online /USD pairs:** 619; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 601; valid market observations: 596; OHLC screened: 22.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | TRUST/USD | 0.07453 | 101.137 | 75.325 | +5.94% | +2.16% | 3.90x | 20.2 | 2026-12-09T05:34:21.772015+00:00 | Not calibrated | STRONG 95/100 | HIGH 67/100 | Consider small entry | WATCH |
-| 2 | XBT/USD | 47587.9 | 68.778 | 59.343 | +0.62% | +0.11% | 1.89x | 0.0 | 2026-12-09T05:34:21.772015+00:00 | Not calibrated | MODERATE 69/100 | HIGH 55/100 | Watch | WATCH |
-| 3 | APE/USD | 0.04352 | 66.774 | 61.928 | +8.07% | +0.37% | 1.30x | 32.2 | 2026-12-09T05:34:21.772015+00:00 | Not calibrated | MODERATE 68/100 | VERY_HIGH 72/100 | Watch | WATCH |
-| 4 | XLM/USD | 0.122196 | 63.298 | 50.303 | +0.76% | +0.30% | 2.15x | 1.9 | 2026-12-09T05:34:21.772015+00:00 | Not calibrated | STRONG 87/100 | HIGH 55/100 | Watch | WATCH |
-| 5 | XAUT/USD | 3751.1 | 49.565 | 35.471 | +0.54% | -0.18% | 3.98x | 0.3 | 2026-12-09T05:34:21.772015+00:00 | Not calibrated | MODERATE 55/100 | HIGH 66/100 | Watch | WATCH |
-| 6 | PEARL/USD | 1.368 | 42.148 | 30.885 | +0.65% | -0.75% | 4.27x | 11.0 | 2026-12-09T05:34:21.772015+00:00 | Not calibrated | MODERATE 46/100 | VERY_HIGH 72/100 | Watch | WATCH |
-| 7 | PAXG/USD | 3748.13 | 36.120 | 39.977 | +0.51% | -0.14% | 0.69x | 1.3 | 2026-12-09T05:34:21.772015+00:00 | Not calibrated | WEAK 23/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 1 | TRUST/USD | 0.07391 | 86.406 | 62.330 | +5.06% | +1.82% | 4.59x | 33.9 | 2026-12-09T05:43:12.293020+00:00 | Not calibrated | STRONG 88/100 | HIGH 67/100 | Consider small entry | WATCH |
+| 2 | APE/USD | 0.0437 | 66.730 | 71.134 | +8.52% | -0.34% | 0.73x | 13.8 | 2026-12-09T05:43:12.293020+00:00 | Not calibrated | WEAK 33/100 | EXTREME 87/100 | Do nothing | WATCH |
+| 3 | XLM/USD | 0.121927 | 64.281 | 48.111 | +0.54% | +0.23% | 2.57x | 2.1 | 2026-12-09T05:43:12.293020+00:00 | Not calibrated | STRONG 87/100 | HIGH 55/100 | Watch | WATCH |
+| 4 | XBT/USD | 47601.4 | 59.208 | 59.542 | +0.65% | +0.01% | 0.96x | 0.0 | 2026-12-09T05:43:12.293020+00:00 | Not calibrated | MODERATE 50/100 | HIGH 62/100 | Watch | WATCH |
+| 5 | PAXG/USD | 3738.73 | 54.050 | 38.165 | +0.26% | +0.18% | 3.00x | 1.4 | 2026-12-09T05:43:12.293020+00:00 | Not calibrated | STRONG 72/100 | HIGH 55/100 | Watch | WATCH |
+| 6 | PEARL/USD | 1.3692 | 46.169 | 30.401 | +0.74% | +0.15% | 4.58x | 13.2 | 2026-12-09T05:43:12.293020+00:00 | Not calibrated | MODERATE 63/100 | HIGH 66/100 | Watch | WATCH |
+| 7 | DGAI/USD | 0.7396 | 41.063 | 37.782 | +0.27% | +0.39% | 1.13x | 17.3 | 2026-12-09T05:43:12.293020+00:00 | Not calibrated | MODERATE 51/100 | HIGH 68/100 | Watch | WATCH |
+| 8 | XAUT/USD | 3742.7 | 39.145 | 33.764 | +0.32% | +0.22% | 1.43x | 0.5 | 2026-12-09T05:43:12.293020+00:00 | Not calibrated | MODERATE 65/100 | HIGH 60/100 | Watch | WATCH |
+| 9 | W/USD | 0.007146 | 38.443 | 36.069 | +1.45% | +0.37% | 1.05x | 9.8 | 2026-12-09T05:43:12.293020+00:00 | Not calibrated | MODERATE 54/100 | VERY_HIGH 74/100 | Watch | WATCH |
+| 10 | WBT/USD | 49.07 | 26.337 | 23.544 | +0.27% | -0.02% | 1.29x | 20.4 | 2026-12-09T05:43:12.293020+00:00 | Not calibrated | WEAK 13/100 | VERY_HIGH 78/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | TRUST/USD | 75.325 | 0.07453 | +2.16% | 3.90x |
-| 2 | APE/USD | 61.928 | 0.04352 | +0.37% | 1.30x |
-| 3 | XBT/USD | 59.343 | 47587.9 | +0.11% | 1.89x |
-| 4 | XLM/USD | 50.303 | 0.122196 | +0.30% | 2.15x |
-| 5 | PAXG/USD | 39.977 | 3748.13 | -0.14% | 0.69x |
-| 6 | XAUT/USD | 35.471 | 3751.1 | -0.18% | 3.98x |
-| 7 | PEARL/USD | 30.885 | 1.368 | -0.75% | 4.27x |
+| 1 | APE/USD | 71.134 | 0.0437 | -0.34% | 0.73x |
+| 2 | TRUST/USD | 62.330 | 0.07391 | +1.82% | 4.59x |
+| 3 | XBT/USD | 59.542 | 47601.4 | +0.01% | 0.96x |
+| 4 | XLM/USD | 48.111 | 0.121927 | +0.23% | 2.57x |
+| 5 | PAXG/USD | 38.165 | 3738.73 | +0.18% | 3.00x |
+| 6 | DGAI/USD | 37.782 | 0.7396 | +0.39% | 1.13x |
+| 7 | W/USD | 36.069 | 0.007146 | +0.37% | 1.05x |
+| 8 | XAUT/USD | 33.764 | 3742.7 | +0.22% | 1.43x |
+| 9 | PEARL/USD | 30.401 | 1.3692 | +0.15% | 4.58x |
+| 10 | WBT/USD | 23.544 | 49.07 | -0.02% | 1.29x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -50,15 +56,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 3503; predictions: 32820; observations: 2123475.
-- Matured sampled outcomes across 1/6/24/48h: 92803; gap abstentions: 35497. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 3504; predictions: 32830; observations: 2124071.
+- Matured sampled outcomes across 1/6/24/48h: 92813; gap abstentions: 35509. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 631 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 11; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 12; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -67,28 +73,32 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 48236407744 · **Generation:** 3503 · **Legacy run:** 48236407744
-**Main quote time:** 2026-12-09T05:34:28.329493+00:00 · **Legacy report time:** 2026-12-09T05:35:06.710127+00:00
+**Writer:** 48237677961 · **Generation:** 3504 · **Legacy run:** 48237677961
+**Main quote time:** 2026-12-09T05:43:19.520691+00:00 · **Legacy report time:** 2026-12-09T05:43:44.335233+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | TRUST/USD ⭐ | 0.07453 | 101.14 | +2.16% | 3.90x | STRONG 100/100 | HIGH 67/100 | Consider small entry |
-| 2 | XBT/USD | 47587.9 | 68.78 | +0.11% | 1.89x | MODERATE 69/100 | HIGH 55/100 | Watch |
-| 3 | APE/USD | 0.04352 | 66.77 | +0.37% | 1.30x | MODERATE 68/100 | VERY_HIGH 72/100 | Watch |
-| 4 | XLM/USD ⭐ | 0.122196 | 63.30 | +0.30% | 2.15x | STRONG 97/100 | HIGH 55/100 | Consider small entry |
-| 5 | XAUT/USD | 3751.1 | 49.56 | -0.18% | 3.98x | MODERATE 55/100 | HIGH 66/100 | Watch |
-| 6 | PEARL/USD | 1.368 | 42.15 | -0.75% | 4.27x | MODERATE 46/100 | VERY_HIGH 72/100 | Watch |
-| 7 | PAXG/USD ⭐ | 3748.13 | 36.12 | -0.14% | 0.69x | WEAK 33/100 | VERY_HIGH 76/100 | Do nothing |
+| 1 | TRUST/USD | 0.07391 | 86.41 | +1.82% | 4.59x | STRONG 88/100 | HIGH 67/100 | Consider small entry |
+| 2 | APE/USD | 0.0437 | 66.73 | -0.34% | 0.73x | WEAK 33/100 | EXTREME 87/100 | Do nothing |
+| 3 | XLM/USD ⭐ | 0.121927 | 64.28 | +0.23% | 2.57x | STRONG 97/100 | HIGH 55/100 | Consider small entry |
+| 4 | XBT/USD | 47601.4 | 59.21 | +0.01% | 0.96x | MODERATE 50/100 | HIGH 62/100 | Watch |
+| 5 | PAXG/USD ⭐ | 3738.73 | 54.05 | +0.18% | 3.00x | STRONG 82/100 | HIGH 55/100 | Watch |
+| 6 | PEARL/USD | 1.3692 | 46.17 | +0.15% | 4.58x | MODERATE 63/100 | HIGH 66/100 | Watch |
+| 7 | DGAI/USD ⭐ | 0.7396 | 41.06 | +0.39% | 1.13x | MODERATE 61/100 | HIGH 68/100 | Watch |
+| 8 | XAUT/USD ⭐ | 3742.7 | 39.14 | +0.22% | 1.43x | STRONG 75/100 | HIGH 60/100 | Watch |
+| 9 | W/USD | 0.007146 | 38.44 | +0.37% | 1.05x | MODERATE 54/100 | VERY_HIGH 74/100 | Watch |
+| 10 | WBT/USD | 49.07 | 26.34 | -0.02% | 1.29x | WEAK 13/100 | VERY_HIGH 78/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | TRUST/USD ⭐ | 0.07422 | 90.74 | +1.49% | 5.73x | 15457 | STRONG 100/100 | HIGH 67/100 | Consider small entry |
-| 2 | XLM/USD ⭐ | 0.122224 | 56.39 | +0.48% | 2.14x | 7021 | STRONG 93/100 | HIGH 55/100 | Consider small entry |
-| 3 | PAXG/USD ⭐ | 3748.13 | 51.81 | +0.10% | 2.58x | 3974 | STRONG 81/100 | HIGH 55/100 | Watch |
+| 1 | XLM/USD ⭐ | 0.121927 | 57.24 | +0.23% | 2.57x | 6943 | STRONG 94/100 | HIGH 55/100 | Consider small entry |
+| 2 | PAXG/USD ⭐ | 3738.73 | 51.57 | +0.18% | 3.00x | 3962 | STRONG 81/100 | HIGH 55/100 | Watch |
+| 3 | XAUT/USD ⭐ | 3742.7 | 35.95 | +0.22% | 1.43x | 1707 | STRONG 73/100 | HIGH 60/100 | Watch |
+| 4 | DGAI/USD ⭐ | 0.73927 | 35.11 | +0.39% | 1.13x | 36101 | MODERATE 53/100 | VERY_HIGH 74/100 | Watch |
 
-**Same-run overlap:** TRUST/USD, XLM/USD, PAXG/USD
+**Same-run overlap:** XLM/USD, PAXG/USD, DGAI/USD, XAUT/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
