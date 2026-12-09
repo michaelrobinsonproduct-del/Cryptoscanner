@@ -820,6 +820,16 @@ def retain_prospective_shadow(state, prior, cohort, results, ledger, model_sourc
     state["shadow_outcomes"]=[outcomes[k] for k in sorted(outcomes)]
     state["digest"]=canonical_digest({k:v for k,v in state.items() if k!="digest"})
     by_version=prospective_metrics_by_version(predictions.values(),outcomes.values())
+    # Additive research evaluation: failures never block learning or scanner delivery.
+    try:
+        from .prospective_calibration import evaluate_prospective_calibration
+        calibration=evaluate_prospective_calibration(predictions.values(),outcomes.values(),
+            active_version=(snapshot or {}).get("model_version"),by_version=by_version,
+            evaluation_asof_utc=asof.isoformat())
+    except (ValueError, KeyError, TypeError, OverflowError) as exc:
+        calibration={"status":"UNAVAILABLE","reason":str(exc)[:160],
+                     "production_applied":False,"promotion_authorized":False,
+                     "calibrated_probability":False,"measured_lift_verified":False}
     count=sum(m["48"]["paired_complete_batches"] for m in by_version.values())
     selected=sum(m["48"]["selected_per_scanner"] for m in by_version.values())
     hits_base=sum(m["48"]["baseline_hits"] for m in by_version.values())
@@ -831,6 +841,7 @@ def retain_prospective_shadow(state, prior, cohort, results, ledger, model_sourc
             "paired_complete_batches":count,"selected_per_scanner":selected,
             "baseline_hits":hits_base,"shadow_hits":hits_shadow,
             "by_model_and_horizon":by_version,
+            "prospective_calibration":calibration,
             "measured_lift_verified":False,"production_applied":False}
 
 
@@ -1333,6 +1344,7 @@ def build_learning_receipt(observed, training, candidate, *, writer, learning_sc
         "per_horizon_current_shard":observed["per_horizon"],
         "crossing_summary_current_shard":observed.get("crossing_summary"),
         "prospective_by_version_and_horizon":shadow["by_model_and_horizon"],
+        "prospective_calibration":shadow.get("prospective_calibration"),
         "historical_trade_research":training.get("historical_trade_research",{}),
         "coverage_scope":observed["coverage_scope"],"fetch_errors":observed["fetch_errors"],
         "source_authenticated":False,"production_applied":False,"promotion_authorized":False,
