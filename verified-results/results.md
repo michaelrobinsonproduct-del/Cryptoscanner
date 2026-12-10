@@ -2,31 +2,29 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-10T00:33:50.789080+00:00
+**UTC as-of:** 2026-12-10T00:45:40.484687+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48440193680
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48441676338
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 143dc1e490ece43c926520705a2b23e42c239f32 (atomic ledger/results publication)
-**Ledger generation:** 3610 (remote push/readback verified)
+**Previous ledger commit:** b477c1176a2169448bfe4c933af6068b17c894cd (atomic ledger/results publication)
+**Ledger generation:** 3611 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 620; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 602; valid market observations: 598; OHLC screened: 7.
+**Kraken online /USD pairs:** 620; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 602; valid market observations: 598; OHLC screened: 6.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | KAT/USD | 0.00283 | 83.941 | 44.687 | +3.62% | +4.85% | 3.00x | 28.4 | 2026-12-10T00:33:48.748352+00:00 | Not calibrated | STRONG 87/100 | VERY_HIGH 82/100 | Watch | WATCH |
-| 2 | STRN/USD | 0.1165 | 61.462 | 45.320 | +2.28% | +3.58% | 0.82x | 30.7 | 2026-12-10T00:33:48.748352+00:00 | Not calibrated | MODERATE 51/100 | VERY_HIGH 84/100 | Watch | WATCH |
-| 3 | STRK/USD | 0.04334 | 49.416 | 49.514 | +0.60% | +0.86% | 0.56x | 9.3 | 2026-12-10T00:33:48.748352+00:00 | Not calibrated | MODERATE 55/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 1 | STRN/USD | 0.118543 | 90.983 | 56.381 | +4.08% | +6.33% | 1.96x | 35.1 | 2026-12-10T00:45:38.368838+00:00 | Not calibrated | STRONG 75/100 | VERY_HIGH 77/100 | Watch | WATCH |
+| 2 | VVV/USD | 24.94 | 51.383 | 46.499 | +0.34% | +0.29% | 1.34x | 7.6 | 2026-12-10T00:45:38.368838+00:00 | Not calibrated | STRONG 71/100 | HIGH 55/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | STRK/USD | 49.514 | 0.04334 | +0.86% | 0.56x |
-| 2 | STRN/USD | 45.320 | 0.1165 | +3.58% | 0.82x |
-| 3 | KAT/USD | 44.687 | 0.00283 | +4.85% | 3.00x |
+| 1 | STRN/USD | 56.381 | 0.118543 | +6.33% | 1.96x |
+| 2 | VVV/USD | 46.499 | 24.94 | +0.29% | 1.34x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -42,8 +40,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 3610; predictions: 34013; observations: 2187346.
-- Matured sampled outcomes across 1/6/24/48h: 95546; gap abstentions: 36541. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 3611; predictions: 34015; observations: 2187944.
+- Matured sampled outcomes across 1/6/24/48h: 95593; gap abstentions: 36541. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 634 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -59,22 +57,21 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 48440193680 · **Generation:** 3610 · **Legacy run:** 48440193680
-**Main quote time:** 2026-12-10T00:33:50.789080+00:00 · **Legacy report time:** 2026-12-10T00:34:22.801823+00:00
+**Writer:** 48441676338 · **Generation:** 3611 · **Legacy run:** 48441676338
+**Main quote time:** 2026-12-10T00:45:40.484687+00:00 · **Legacy report time:** 2026-12-10T00:46:08.728477+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | KAT/USD ⭐ | 0.00283 | 83.94 | +4.85% | 3.00x | STRONG 97/100 | VERY_HIGH 82/100 | Watch |
-| 2 | STRN/USD | 0.1165 | 61.46 | +3.58% | 0.82x | MODERATE 51/100 | VERY_HIGH 84/100 | Watch |
-| 3 | STRK/USD | 0.04334 | 49.42 | +0.86% | 0.56x | MODERATE 55/100 | VERY_HIGH 70/100 | Watch |
+| 1 | STRN/USD | 0.118543 | 90.98 | +6.33% | 1.96x | STRONG 75/100 | VERY_HIGH 77/100 | Watch |
+| 2 | VVV/USD ⭐ | 24.94 | 51.38 | +0.29% | 1.34x | STRONG 81/100 | HIGH 55/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | KAT/USD ⭐ | 0.00282 | 79.20 | +4.85% | 3.00x | 6197 | STRONG 95/100 | VERY_HIGH 82/100 | Watch |
+| 1 | VVV/USD ⭐ | 24.935 | 38.86 | +0.29% | 1.34x | 9330 | STRONG 74/100 | HIGH 55/100 | Watch |
 
-**Same-run overlap:** KAT/USD
+**Same-run overlap:** VVV/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
