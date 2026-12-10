@@ -2,29 +2,31 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-10T02:17:34.818221+00:00
+**UTC as-of:** 2026-12-10T02:28:55.137550+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48454218017
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48456219521
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 0ce89624bf2a310ec6e433e271e98f991c5403f0 (atomic ledger/results publication)
-**Ledger generation:** 3618 (remote push/readback verified)
+**Previous ledger commit:** f5601e163381109c52da39fbb1a11a6c25aac348 (atomic ledger/results publication)
+**Ledger generation:** 3619 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 1s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 620; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 602; valid market observations: 598; OHLC screened: 3.
+**Kraken online /USD pairs:** 620; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 602; valid market observations: 598; OHLC screened: 5.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | FUN/USD | 0.01115 | 82.394 | 42.395 | +3.53% | +5.31% | 3.51x | 27.0 | 2026-12-10T02:17:33.770794+00:00 | Not calibrated | STRONG 86/100 | EXTREME 89/100 | Do nothing | WATCH |
-| 2 | PEARL/USD | 1.445 | 27.520 | 26.466 | +0.44% | +0.17% | 1.02x | 18.0 | 2026-12-10T02:17:33.770794+00:00 | Not calibrated | WEAK 34/100 | VERY_HIGH 73/100 | Do nothing | WATCH |
+| 1 | FUN/USD | 0.01085 | 57.871 | 17.871 | +0.74% | +5.66% | 2.77x | 37.0 | 2026-12-10T02:28:53.827740+00:00 | Not calibrated | MODERATE 69/100 | EXTREME 89/100 | Do nothing | WATCH |
+| 2 | TRUST/USD | 0.07771 | 40.079 | 35.016 | +1.05% | +0.22% | 1.40x | 29.7 | 2026-12-10T02:28:53.827740+00:00 | Not calibrated | MODERATE 55/100 | HIGH 67/100 | Watch | WATCH |
+| 3 | PEARL/USD | 1.4448 | 18.804 | 27.430 | +0.43% | +0.00% | 0.14x | 15.9 | 2026-12-10T02:28:53.827740+00:00 | Not calibrated | WEAK 24/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | FUN/USD | 42.395 | 0.01115 | +5.31% | 3.51x |
-| 2 | PEARL/USD | 26.466 | 1.445 | +0.17% | 1.02x |
+| 1 | TRUST/USD | 35.016 | 0.07771 | +0.22% | 1.40x |
+| 2 | PEARL/USD | 27.430 | 1.4448 | +0.00% | 0.14x |
+| 3 | FUN/USD | 17.871 | 0.01085 | +5.66% | 2.77x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -40,15 +42,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 3618; predictions: 34035; observations: 2192130.
-- Matured sampled outcomes across 1/6/24/48h: 95863; gap abstentions: 36541. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 3619; predictions: 34038; observations: 2192728.
+- Matured sampled outcomes across 1/6/24/48h: 95883; gap abstentions: 36541. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 634 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 1; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 2; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -57,23 +59,23 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 48454218017 · **Generation:** 3618 · **Legacy run:** 48454218017
-**Main quote time:** 2026-12-10T02:17:34.818221+00:00 · **Legacy report time:** 2026-12-10T02:18:08.330405+00:00
+**Writer:** 48456219521 · **Generation:** 3619 · **Legacy run:** 48456219521
+**Main quote time:** 2026-12-10T02:28:55.137550+00:00 · **Legacy report time:** 2026-12-10T02:29:23.178502+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | FUN/USD ⭐ | 0.01115 | 82.39 | +5.31% | 3.51x | STRONG 96/100 | EXTREME 89/100 | Do nothing |
-| 2 | PEARL/USD ⭐ | 1.445 | 27.52 | +0.17% | 1.02x | WEAK 44/100 | VERY_HIGH 73/100 | Watch |
+| 1 | FUN/USD ⭐ | 0.01085 | 57.87 | +5.66% | 2.77x | STRONG 79/100 | EXTREME 89/100 | Do nothing |
+| 2 | TRUST/USD ⭐ | 0.07771 | 40.08 | +0.22% | 1.40x | MODERATE 65/100 | HIGH 67/100 | Watch |
+| 3 | PEARL/USD | 1.4448 | 18.80 | +0.00% | 0.14x | WEAK 24/100 | VERY_HIGH 81/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | FUN/USD ⭐ | 0.01109 | 74.37 | +5.31% | 3.51x | 3190 | STRONG 97/100 | VERY_HIGH 83/100 | Watch |
-| 2 | EUL/USD | 0.754 | 62.74 | +0.13% | 3.24x | 1105 | MODERATE 66/100 | VERY_HIGH 79/100 | Watch |
-| 3 | PEARL/USD ⭐ | 1.4452 | 29.51 | +0.17% | 1.02x | 3541 | MODERATE 45/100 | VERY_HIGH 73/100 | Watch |
+| 1 | FUN/USD ⭐ | 0.01085 | 46.71 | +5.66% | 2.77x | 3273 | STRONG 78/100 | EXTREME 89/100 | Do nothing |
+| 2 | TRUST/USD ⭐ | 0.07757 | 42.17 | +0.22% | 1.40x | 13130 | MODERATE 66/100 | HIGH 67/100 | Watch |
 
-**Same-run overlap:** FUN/USD, PEARL/USD
+**Same-run overlap:** FUN/USD, TRUST/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
