@@ -2,33 +2,35 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-10T09:09:11.476675+00:00
+**UTC as-of:** 2026-12-10T09:19:38.427644+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48510800928
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48512509782
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 64acac997dd1622346d93c74e81c0e3fdec237b7 (atomic ledger/results publication)
-**Ledger generation:** 3656 (remote push/readback verified)
+**Previous ledger commit:** b13d938ae72e114613143ce9847ec073c407b9f7 (atomic ledger/results publication)
+**Ledger generation:** 3657 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 6s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Freshness:** Kraken public ticker client-observed, max quote age 9s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 620; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 602; valid market observations: 599; OHLC screened: 24.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | TAO/USD | 150.6784 | 70.490 | 55.357 | +0.37% | +0.03% | 2.51x | 4.4 | 2026-12-10T09:09:05.116995+00:00 | Not calibrated | STRONG 80/100 | HIGH 55/100 | Watch | WATCH |
-| 2 | DOT/USD | 0.5456 | 58.941 | 55.962 | +1.32% | -0.06% | 1.33x | 3.7 | 2026-12-10T09:09:05.116995+00:00 | Not calibrated | MODERATE 49/100 | HIGH 61/100 | Watch | WATCH |
-| 3 | STRN/USD | 0.116459 | 56.578 | 55.520 | +2.25% | +0.23% | 0.99x | 22.3 | 2026-12-10T09:09:05.116995+00:00 | Not calibrated | MODERATE 48/100 | VERY_HIGH 74/100 | Watch | WATCH |
-| 4 | FET/USD | 0.0883 | 39.711 | 44.274 | +1.61% | -0.11% | 0.60x | 22.7 | 2026-12-10T09:09:05.116995+00:00 | Not calibrated | WEAK 15/100 | EXTREME 88/100 | Do nothing | WATCH |
+| 1 | TAO/USD | 151.0565 | 64.310 | 56.585 | +0.62% | -0.27% | 1.91x | 5.5 | 2026-12-10T09:19:29.447690+00:00 | Not calibrated | MODERATE 52/100 | HIGH 61/100 | Watch | WATCH |
+| 2 | DOT/USD | 0.5446 | 61.447 | 54.609 | +1.13% | -0.42% | 1.89x | 3.7 | 2026-12-10T09:19:29.447690+00:00 | Not calibrated | MODERATE 51/100 | HIGH 61/100 | Watch | WATCH |
+| 3 | STRN/USD | 0.1164 | 59.098 | 49.763 | +2.19% | +1.15% | 1.36x | 33.7 | 2026-12-10T09:19:29.447690+00:00 | Not calibrated | MODERATE 65/100 | HIGH 67/100 | Watch | WATCH |
+| 4 | FET/USD | 0.0883 | 45.112 | 49.892 | +1.61% | -0.34% | 0.69x | 11.3 | 2026-12-10T09:19:29.447690+00:00 | Not calibrated | WEAK 23/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
+| 5 | PENGU/USD | 0.003372 | 19.496 | 31.395 | +0.66% | -0.79% | 0.21x | 11.8 | 2026-12-10T09:19:29.447690+00:00 | Not calibrated | WEAK 10/100 | EXTREME 87/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | DOT/USD | 55.962 | 0.5456 | -0.06% | 1.33x |
-| 2 | STRN/USD | 55.520 | 0.116459 | +0.23% | 0.99x |
-| 3 | TAO/USD | 55.357 | 150.6784 | +0.03% | 2.51x |
-| 4 | FET/USD | 44.274 | 0.0883 | -0.11% | 0.60x |
+| 1 | TAO/USD | 56.585 | 151.0565 | -0.27% | 1.91x |
+| 2 | DOT/USD | 54.609 | 0.5446 | -0.42% | 1.89x |
+| 3 | FET/USD | 49.892 | 0.0883 | -0.34% | 0.69x |
+| 4 | STRN/USD | 49.763 | 0.1164 | +1.15% | 1.36x |
+| 5 | PENGU/USD | 31.395 | 0.003372 | -0.79% | 0.21x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -44,15 +46,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 3656; predictions: 34381; observations: 2214857.
-- Matured sampled outcomes across 1/6/24/48h: 96826; gap abstentions: 36549. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 3657; predictions: 34386; observations: 2215456.
+- Matured sampled outcomes across 1/6/24/48h: 96851; gap abstentions: 36549. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 648 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 20; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 19; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -61,23 +63,24 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 48510800928 · **Generation:** 3656 · **Legacy run:** 48510800928
-**Main quote time:** 2026-12-10T09:09:11.476675+00:00 · **Legacy report time:** 2026-12-10T09:09:44.665547+00:00
+**Writer:** 48512509782 · **Generation:** 3657 · **Legacy run:** 48512509782
+**Main quote time:** 2026-12-10T09:19:38.427644+00:00 · **Legacy report time:** 2026-12-10T09:20:18.681230+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | TAO/USD | 150.6784 | 70.49 | +0.03% | 2.51x | STRONG 80/100 | HIGH 55/100 | Watch |
-| 2 | DOT/USD | 0.5456 | 58.94 | -0.06% | 1.33x | MODERATE 49/100 | HIGH 61/100 | Watch |
-| 3 | STRN/USD | 0.116459 | 56.58 | +0.23% | 0.99x | MODERATE 48/100 | VERY_HIGH 74/100 | Watch |
-| 4 | FET/USD | 0.0883 | 39.71 | -0.11% | 0.60x | WEAK 15/100 | EXTREME 88/100 | Do nothing |
+| 1 | TAO/USD ⭐ | 151.0565 | 64.31 | -0.27% | 1.91x | MODERATE 62/100 | HIGH 61/100 | Watch |
+| 2 | DOT/USD | 0.5446 | 61.45 | -0.42% | 1.89x | MODERATE 51/100 | HIGH 61/100 | Watch |
+| 3 | STRN/USD | 0.1164 | 59.10 | +1.15% | 1.36x | MODERATE 65/100 | HIGH 67/100 | Watch |
+| 4 | FET/USD | 0.0883 | 45.11 | -0.34% | 0.69x | WEAK 23/100 | VERY_HIGH 82/100 | Do nothing |
+| 5 | PENGU/USD | 0.003372 | 19.50 | -0.79% | 0.21x | WEAK 10/100 | EXTREME 87/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
+| 1 | TAO/USD ⭐ | 151.0565 | 51.38 | +0.19% | 1.20x | 9723 | MODERATE 61/100 | HIGH 62/100 | Watch |
 
-**Same-run overlap:** None
+**Same-run overlap:** TAO/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
