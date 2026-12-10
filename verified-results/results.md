@@ -2,49 +2,49 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-10T14:49:26.438480+00:00
+**UTC as-of:** 2026-12-10T14:59:51.266170+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48571503289
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48573576679
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 137585239bb442462148868df4020763fed65b68 (atomic ledger/results publication)
-**Ledger generation:** 3689 (remote push/readback verified)
+**Previous ledger commit:** 6435ac52d8aaa0d73d8ca3e100de05ecd8779422 (atomic ledger/results publication)
+**Ledger generation:** 3690 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 9s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Freshness:** Kraken public ticker client-observed, max quote age 8s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 620; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 602; valid market observations: 585; OHLC screened: 24.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | APE/USD | 0.05298 | 89.821 | 67.234 | +8.92% | +3.00% | 1.76x | 18.9 | 2026-12-10T14:49:17.032172+00:00 | Not calibrated | STRONG 85/100 | HIGH 66/100 | Consider small entry | WATCH |
-| 2 | VVV/USD | 26.117 | 82.855 | 86.522 | +5.08% | +0.26% | 0.50x | 8.0 | 2026-12-10T14:49:17.032172+00:00 | Not calibrated | STRONG 71/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 3 | FET/USD | 0.0928 | 77.622 | 78.121 | +6.79% | +0.65% | 0.62x | 21.6 | 2026-12-10T14:49:17.032172+00:00 | Not calibrated | MODERATE 59/100 | VERY_HIGH 82/100 | Watch | WATCH |
-| 4 | AAVE/USD | 94.53 | 70.966 | 58.620 | +2.02% | +0.11% | 2.18x | 6.3 | 2026-12-10T14:49:17.032172+00:00 | Not calibrated | STRONG 80/100 | HIGH 55/100 | Watch | WATCH |
-| 5 | FIGHT/USD | 0.03076 | 69.132 | 59.892 | +11.13% | +2.81% | 0.52x | 39.9 | 2026-12-10T14:49:17.032172+00:00 | Not calibrated | MODERATE 50/100 | EXTREME 87/100 | Do nothing | WATCH |
-| 6 | CAP/USD | 0.099274 | 54.020 | 71.713 | +6.59% | -3.27% | 0.87x | 37.7 | 2026-12-10T14:49:17.032172+00:00 | Not calibrated | WEAK 17/100 | VERY_HIGH 84/100 | Do nothing | WATCH |
-| 7 | ENA/USD | 0.1005 | 44.700 | 48.376 | +0.30% | -0.40% | 0.83x | 10.0 | 2026-12-10T14:49:17.032172+00:00 | Not calibrated | WEAK 27/100 | HIGH 68/100 | Do nothing | WATCH |
-| 8 | DOT/USD | 0.5414 | 44.254 | 47.990 | +0.54% | -0.04% | 0.64x | 1.8 | 2026-12-10T14:49:17.032172+00:00 | Not calibrated | WEAK 27/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 9 | TIA/USD | 0.2506 | 43.735 | 36.605 | +1.05% | -0.04% | 1.73x | 4.0 | 2026-12-10T14:49:17.032172+00:00 | Not calibrated | WEAK 42/100 | VERY_HIGH 73/100 | Watch | WATCH |
-| 10 | MORPHO/USD | 1.31289 | 42.569 | 42.855 | +2.36% | +0.08% | 0.93x | 10.9 | 2026-12-10T14:49:17.032172+00:00 | Not calibrated | WEAK 36/100 | VERY_HIGH 73/100 | Watch | WATCH |
-| 11 | GRASS/USD | 0.2907 | 41.721 | 44.752 | +2.65% | +0.35% | 0.52x | 13.8 | 2026-12-10T14:49:17.032172+00:00 | Not calibrated | MODERATE 46/100 | VERY_HIGH 81/100 | Watch | WATCH |
-| 12 | PEPE/USD | 3.678e-06 | 40.447 | 39.031 | +0.35% | -0.08% | 1.18x | 5.4 | 2026-12-10T14:49:17.032172+00:00 | Not calibrated | WEAK 30/100 | HIGH 68/100 | Do nothing | WATCH |
+| 1 | FET/USD | 0.0929 | 84.212 | 83.522 | +6.90% | +0.22% | 0.96x | 10.8 | 2026-12-10T14:59:42.886025+00:00 | Not calibrated | MODERATE 67/100 | HIGH 68/100 | Watch | WATCH |
+| 2 | VVV/USD | 26.019 | 81.942 | 83.741 | +4.68% | -0.05% | 0.84x | 8.1 | 2026-12-10T14:59:42.886025+00:00 | Not calibrated | MODERATE 46/100 | HIGH 68/100 | Watch | WATCH |
+| 3 | CAP/USD | 0.100923 | 77.931 | 90.964 | +8.36% | -3.40% | 1.40x | 0.1 | 2026-12-10T14:59:42.886025+00:00 | Not calibrated | MODERATE 59/100 | HIGH 65/100 | Do nothing | WATCH |
+| 4 | APE/USD | 0.05444 | 70.058 | 67.537 | +11.92% | +0.49% | 1.01x | 18.4 | 2026-12-10T14:59:42.886025+00:00 | Not calibrated | MODERATE 65/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 5 | BLESS/USD | 0.01764 | 63.003 | 67.488 | +7.38% | -0.36% | 0.73x | 40.2 | 2026-12-10T14:59:42.886025+00:00 | Not calibrated | WEAK 22/100 | EXTREME 98/100 | Do nothing | WATCH |
+| 6 | GRASS/USD | 0.2939 | 60.633 | 49.549 | +3.78% | +0.80% | 1.71x | 20.4 | 2026-12-10T14:59:42.886025+00:00 | Not calibrated | MODERATE 65/100 | VERY_HIGH 72/100 | Watch | WATCH |
+| 7 | AAVE/USD | 93.92 | 51.483 | 53.179 | +1.36% | -0.07% | 0.87x | 7.4 | 2026-12-10T14:59:42.886025+00:00 | Not calibrated | WEAK 31/100 | HIGH 68/100 | Do nothing | WATCH |
+| 8 | TIA/USD | 0.2502 | 47.867 | 33.464 | +0.89% | -0.12% | 3.45x | 8.0 | 2026-12-10T14:59:42.886025+00:00 | Not calibrated | MODERATE 54/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 9 | DOT/USD | 0.5409 | 46.412 | 45.468 | +0.45% | +0.17% | 1.01x | 5.6 | 2026-12-10T14:59:42.886025+00:00 | Not calibrated | MODERATE 48/100 | HIGH 62/100 | Watch | WATCH |
+| 10 | MORPHO/USD | 1.30665 | 42.724 | 40.151 | +1.87% | -0.01% | 1.26x | 9.4 | 2026-12-10T14:59:42.886025+00:00 | Not calibrated | WEAK 31/100 | HIGH 66/100 | Do nothing | WATCH |
+| 11 | CC/USD | 0.07085 | 40.533 | 38.661 | +0.97% | +0.51% | 0.93x | 8.5 | 2026-12-10T14:59:42.886025+00:00 | Not calibrated | MODERATE 50/100 | HIGH 67/100 | Watch | WATCH |
+| 12 | XDC/USD | 0.02402 | 37.017 | 27.563 | +0.38% | -1.11% | 13.61x | 16.7 | 2026-12-10T14:59:42.886025+00:00 | Not calibrated | WEAK 44/100 | VERY_HIGH 76/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | VVV/USD | 86.522 | 26.117 | +0.26% | 0.50x |
-| 2 | FET/USD | 78.121 | 0.0928 | +0.65% | 0.62x |
-| 3 | CAP/USD | 71.713 | 0.099274 | -3.27% | 0.87x |
-| 4 | APE/USD | 67.234 | 0.05298 | +3.00% | 1.76x |
-| 5 | FIGHT/USD | 59.892 | 0.03076 | +2.81% | 0.52x |
-| 6 | AAVE/USD | 58.620 | 94.53 | +0.11% | 2.18x |
-| 7 | ENA/USD | 48.376 | 0.1005 | -0.40% | 0.83x |
-| 8 | DOT/USD | 47.990 | 0.5414 | -0.04% | 0.64x |
-| 9 | GRASS/USD | 44.752 | 0.2907 | +0.35% | 0.52x |
-| 10 | MORPHO/USD | 42.855 | 1.31289 | +0.08% | 0.93x |
-| 11 | PEPE/USD | 39.031 | 3.678e-06 | -0.08% | 1.18x |
-| 12 | TIA/USD | 36.605 | 0.2506 | -0.04% | 1.73x |
+| 1 | CAP/USD | 90.964 | 0.100923 | -3.40% | 1.40x |
+| 2 | VVV/USD | 83.741 | 26.019 | -0.05% | 0.84x |
+| 3 | FET/USD | 83.522 | 0.0929 | +0.22% | 0.96x |
+| 4 | APE/USD | 67.537 | 0.05444 | +0.49% | 1.01x |
+| 5 | BLESS/USD | 67.488 | 0.01764 | -0.36% | 0.73x |
+| 6 | AAVE/USD | 53.179 | 93.92 | -0.07% | 0.87x |
+| 7 | GRASS/USD | 49.549 | 0.2939 | +0.80% | 1.71x |
+| 8 | DOT/USD | 45.468 | 0.5409 | +0.17% | 1.01x |
+| 9 | MORPHO/USD | 40.151 | 1.30665 | -0.01% | 1.26x |
+| 10 | CC/USD | 38.661 | 0.07085 | +0.51% | 0.93x |
+| 11 | TIA/USD | 33.464 | 0.2502 | -0.12% | 3.45x |
+| 12 | XDC/USD | 27.563 | 0.02402 | -1.11% | 13.61x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -60,8 +60,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 3689; predictions: 34654; observations: 2234235.
-- Matured sampled outcomes across 1/6/24/48h: 97732; gap abstentions: 36561. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 3690; predictions: 34666; observations: 2234820.
+- Matured sampled outcomes across 1/6/24/48h: 97776; gap abstentions: 36561. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 648 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -77,33 +77,35 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 48571503289 · **Generation:** 3689 · **Legacy run:** 48571503289
-**Main quote time:** 2026-12-10T14:49:26.438480+00:00 · **Legacy report time:** 2026-12-10T14:50:06.750599+00:00
+**Writer:** 48573576679 · **Generation:** 3690 · **Legacy run:** 48573576679
+**Main quote time:** 2026-12-10T14:59:51.266170+00:00 · **Legacy report time:** 2026-12-10T15:00:32.482091+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | APE/USD ⭐ | 0.05298 | 89.82 | +3.00% | 1.76x | STRONG 95/100 | HIGH 66/100 | Consider small entry |
-| 2 | VVV/USD | 26.117 | 82.85 | +0.26% | 0.50x | STRONG 71/100 | VERY_HIGH 70/100 | Watch |
-| 3 | FET/USD | 0.0928 | 77.62 | +0.65% | 0.62x | MODERATE 59/100 | VERY_HIGH 82/100 | Watch |
-| 4 | AAVE/USD | 94.53 | 70.97 | +0.11% | 2.18x | STRONG 80/100 | HIGH 55/100 | Watch |
-| 5 | FIGHT/USD | 0.03076 | 69.13 | +2.81% | 0.52x | MODERATE 50/100 | EXTREME 87/100 | Do nothing |
-| 6 | CAP/USD | 0.099274 | 54.02 | -3.27% | 0.87x | WEAK 17/100 | VERY_HIGH 84/100 | Do nothing |
-| 7 | ENA/USD | 0.1005 | 44.70 | -0.40% | 0.83x | WEAK 27/100 | HIGH 68/100 | Do nothing |
-| 8 | DOT/USD | 0.5414 | 44.25 | -0.04% | 0.64x | WEAK 27/100 | VERY_HIGH 76/100 | Do nothing |
-| 9 | TIA/USD | 0.2506 | 43.74 | -0.04% | 1.73x | WEAK 42/100 | VERY_HIGH 73/100 | Watch |
-| 10 | MORPHO/USD ⭐ | 1.31289 | 42.57 | +0.08% | 0.93x | MODERATE 46/100 | VERY_HIGH 73/100 | Watch |
-| 11 | GRASS/USD ⭐ | 0.2907 | 41.72 | +0.35% | 0.52x | MODERATE 56/100 | VERY_HIGH 81/100 | Watch |
-| 12 | PEPE/USD | 3.678e-06 | 40.45 | -0.08% | 1.18x | WEAK 30/100 | HIGH 68/100 | Do nothing |
+| 1 | FET/USD ⭐ | 0.0929 | 84.21 | +0.22% | 0.96x | STRONG 77/100 | HIGH 68/100 | Watch |
+| 2 | VVV/USD | 26.019 | 81.94 | -0.05% | 0.84x | MODERATE 46/100 | HIGH 68/100 | Watch |
+| 3 | CAP/USD ⭐ | 0.100923 | 77.93 | -3.40% | 1.40x | MODERATE 69/100 | HIGH 65/100 | Do nothing |
+| 4 | APE/USD ⭐ | 0.05444 | 70.06 | +0.49% | 1.01x | STRONG 75/100 | VERY_HIGH 73/100 | Watch |
+| 5 | BLESS/USD | 0.01764 | 63.00 | -0.36% | 0.73x | WEAK 22/100 | EXTREME 98/100 | Do nothing |
+| 6 | GRASS/USD ⭐ | 0.2939 | 60.63 | +0.80% | 1.71x | STRONG 75/100 | VERY_HIGH 72/100 | Watch |
+| 7 | AAVE/USD | 93.92 | 51.48 | -0.07% | 0.87x | WEAK 31/100 | HIGH 68/100 | Do nothing |
+| 8 | TIA/USD | 0.2502 | 47.87 | -0.12% | 3.45x | MODERATE 54/100 | VERY_HIGH 73/100 | Watch |
+| 9 | DOT/USD | 0.5409 | 46.41 | +0.17% | 1.01x | MODERATE 48/100 | HIGH 62/100 | Watch |
+| 10 | MORPHO/USD | 1.30665 | 42.72 | -0.01% | 1.26x | WEAK 31/100 | HIGH 66/100 | Do nothing |
+| 11 | CC/USD ⭐ | 0.07085 | 40.53 | +0.51% | 0.93x | MODERATE 60/100 | HIGH 67/100 | Watch |
+| 12 | XDC/USD | 0.02402 | 37.02 | -1.11% | 13.61x | WEAK 44/100 | VERY_HIGH 76/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | APE/USD ⭐ | 0.05304 | 75.23 | +0.44% | 1.73x | 5570 | STRONG 83/100 | VERY_HIGH 72/100 | Watch |
-| 2 | MORPHO/USD ⭐ | 1.3129 | 54.07 | +0.11% | 1.11x | 3060 | MODERATE 62/100 | HIGH 67/100 | Watch |
-| 3 | GRASS/USD ⭐ | 0.2907 | 46.18 | +0.28% | 1.07x | 1370 | MODERATE 63/100 | VERY_HIGH 73/100 | Watch |
+| 1 | CAP/USD ⭐ | 0.100396 | 81.82 | +0.73% | 1.01x | 18200 | STRONG 71/100 | VERY_HIGH 74/100 | Watch |
+| 2 | FET/USD ⭐ | 0.0931 | 81.65 | +0.54% | 1.41x | 6811 | STRONG 86/100 | HIGH 67/100 | Watch |
+| 3 | APE/USD ⭐ | 0.05496 | 77.94 | +1.61% | 1.52x | 5580 | STRONG 84/100 | VERY_HIGH 72/100 | Watch |
+| 4 | GRASS/USD ⭐ | 0.2939 | 70.92 | +1.27% | 3.35x | 1412 | STRONG 95/100 | HIGH 66/100 | Consider small entry |
+| 5 | CC/USD ⭐ | 0.07075 | 41.08 | +0.80% | 1.78x | 4818 | STRONG 76/100 | HIGH 60/100 | Consider small entry |
 
-**Same-run overlap:** APE/USD, MORPHO/USD, GRASS/USD
+**Same-run overlap:** FET/USD, CAP/USD, APE/USD, GRASS/USD, CC/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
