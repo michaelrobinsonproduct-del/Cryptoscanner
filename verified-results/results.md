@@ -2,12 +2,12 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-10T08:44:42.073912+00:00
+**UTC as-of:** 2026-12-10T08:56:57.261023+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48506690896
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48508310732
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 12bad2ebcf25d90c7b42d6f3129c2adf30bed390 (atomic ledger/results publication)
-**Ledger generation:** 3654 (remote push/readback verified)
+**Previous ledger commit:** 33e3e40892a7b9261b70f1bda44f3ea1decd3858 (atomic ledger/results publication)
+**Ledger generation:** 3655 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 9s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 620; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 602; valid market observations: 599; OHLC screened: 24.
@@ -16,19 +16,19 @@
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | TAO/USD | 151.8255 | 60.673 | 59.696 | +1.13% | -0.04% | 1.12x | 6.5 | 2026-12-10T08:44:33.330165+00:00 | Not calibrated | WEAK 40/100 | HIGH 68/100 | Watch | WATCH |
-| 2 | DOT/USD | 0.5488 | 55.455 | 59.441 | +1.91% | -0.13% | 0.66x | 5.5 | 2026-12-10T08:44:33.330165+00:00 | Not calibrated | WEAK 33/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 3 | FET/USD | 0.0895 | 55.015 | 60.167 | +2.99% | +0.33% | 0.32x | 11.2 | 2026-12-10T08:44:33.330165+00:00 | Not calibrated | MODERATE 53/100 | VERY_HIGH 76/100 | Watch | WATCH |
-| 4 | STRN/USD | 0.114193 | 26.747 | 38.883 | +0.26% | -2.27% | 0.92x | 25.7 | 2026-12-10T08:44:33.330165+00:00 | Not calibrated | WEAK 8/100 | VERY_HIGH 84/100 | Do nothing | WATCH |
+| 1 | STRN/USD | 0.115932 | 67.549 | 61.677 | +1.78% | +1.01% | 1.08x | 2.8 | 2026-12-10T08:56:48.400204+00:00 | Not calibrated | MODERATE 69/100 | HIGH 62/100 | Watch | WATCH |
+| 2 | DOT/USD | 0.5453 | 49.690 | 56.540 | +1.26% | -0.91% | 0.77x | 1.8 | 2026-12-10T08:56:48.400204+00:00 | Not calibrated | WEAK 30/100 | HIGH 68/100 | Do nothing | WATCH |
+| 3 | TAO/USD | 150.8879 | 49.370 | 54.486 | +0.51% | -0.73% | 0.85x | 8.1 | 2026-12-10T08:56:48.400204+00:00 | Not calibrated | WEAK 30/100 | HIGH 68/100 | Do nothing | WATCH |
+| 4 | FET/USD | 0.0882 | 27.658 | 43.513 | +1.50% | -2.11% | 0.47x | 22.7 | 2026-12-10T08:56:48.400204+00:00 | Not calibrated | WEAK 9/100 | EXTREME 92/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | FET/USD | 60.167 | 0.0895 | +0.33% | 0.32x |
-| 2 | TAO/USD | 59.696 | 151.8255 | -0.04% | 1.12x |
-| 3 | DOT/USD | 59.441 | 0.5488 | -0.13% | 0.66x |
-| 4 | STRN/USD | 38.883 | 0.114193 | -2.27% | 0.92x |
+| 1 | STRN/USD | 61.677 | 0.115932 | +1.01% | 1.08x |
+| 2 | DOT/USD | 56.540 | 0.5453 | -0.91% | 0.77x |
+| 3 | TAO/USD | 54.486 | 150.8879 | -0.73% | 0.85x |
+| 4 | FET/USD | 43.513 | 0.0882 | -2.11% | 0.47x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -44,8 +44,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 3654; predictions: 34373; observations: 2213659.
-- Matured sampled outcomes across 1/6/24/48h: 96766; gap abstentions: 36549. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 3655; predictions: 34377; observations: 2214258.
+- Matured sampled outcomes across 1/6/24/48h: 96802; gap abstentions: 36549. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 648 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -61,23 +61,23 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 48506690896 · **Generation:** 3654 · **Legacy run:** 48506690896
-**Main quote time:** 2026-12-10T08:44:42.073912+00:00 · **Legacy report time:** 2026-12-10T08:45:25.482804+00:00
+**Writer:** 48508310732 · **Generation:** 3655 · **Legacy run:** 48508310732
+**Main quote time:** 2026-12-10T08:56:57.261023+00:00 · **Legacy report time:** 2026-12-10T08:57:38.312329+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | TAO/USD | 151.8255 | 60.67 | -0.04% | 1.12x | WEAK 40/100 | HIGH 68/100 | Watch |
-| 2 | DOT/USD | 0.5488 | 55.45 | -0.13% | 0.66x | WEAK 33/100 | VERY_HIGH 76/100 | Do nothing |
-| 3 | FET/USD | 0.0895 | 55.02 | +0.33% | 0.32x | MODERATE 53/100 | VERY_HIGH 76/100 | Watch |
-| 4 | STRN/USD | 0.114193 | 26.75 | -2.27% | 0.92x | WEAK 8/100 | VERY_HIGH 84/100 | Do nothing |
+| 1 | STRN/USD ⭐ | 0.115932 | 67.55 | +1.01% | 1.08x | STRONG 79/100 | HIGH 62/100 | Watch |
+| 2 | DOT/USD | 0.5453 | 49.69 | -0.91% | 0.77x | WEAK 30/100 | HIGH 68/100 | Do nothing |
+| 3 | TAO/USD | 150.8879 | 49.37 | -0.73% | 0.85x | WEAK 30/100 | HIGH 68/100 | Do nothing |
+| 4 | FET/USD | 0.0882 | 27.66 | -2.11% | 0.47x | WEAK 9/100 | EXTREME 92/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
+| 1 | STRN/USD ⭐ | 0.115816 | 57.88 | +1.01% | 1.08x | 27668 | MODERATE 69/100 | HIGH 68/100 | Watch |
 
-**Same-run overlap:** None
+**Same-run overlap:** STRN/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
