@@ -2,33 +2,35 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-10T23:39:18.464389+00:00
+**UTC as-of:** 2026-12-10T23:50:11.234231+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48673685531
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48675262883
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 45928850e43454e99d551dc54167f25b8e11dbc7 (atomic ledger/results publication)
-**Ledger generation:** 3733 (remote push/readback verified)
+**Previous ledger commit:** d7d2494de74fc4cbd4077ac8d14c4f65ceee91bd (atomic ledger/results publication)
+**Ledger generation:** 3734 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 620; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 602; valid market observations: 595; OHLC screened: 9.
+**Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 620; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 602; valid market observations: 595; OHLC screened: 8.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | GRASS/USD | 0.3119 | 66.979 | 72.120 | +10.13% | -0.22% | 0.60x | 19.2 | 2026-12-10T23:39:15.495817+00:00 | Not calibrated | WEAK 33/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
-| 2 | ALGO/USD | 0.09562 | 46.825 | 60.778 | +1.65% | -1.18% | 0.20x | 11.5 | 2026-12-10T23:39:15.495817+00:00 | Not calibrated | WEAK 23/100 | EXTREME 86/100 | Do nothing | WATCH |
-| 3 | APE/USD | 0.05068 | 40.428 | 53.147 | +4.19% | -1.13% | 0.29x | 17.8 | 2026-12-10T23:39:15.495817+00:00 | Not calibrated | WEAK 20/100 | EXTREME 91/100 | Do nothing | WATCH |
-| 4 | PEARL/USD | 1.4578 | 33.540 | 33.821 | +1.33% | +0.04% | 0.95x | 16.5 | 2026-12-10T23:39:15.495817+00:00 | Not calibrated | WEAK 32/100 | VERY_HIGH 73/100 | Do nothing | WATCH |
+| 1 | CAP/USD | 0.100211 | 76.145 | 81.767 | +7.60% | -0.38% | 0.63x | 6.1 | 2026-12-10T23:50:09.000748+00:00 | Not calibrated | WEAK 43/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 2 | GRASS/USD | 0.3031 | 71.564 | 71.817 | +7.03% | -3.01% | 2.48x | 19.9 | 2026-12-10T23:50:09.000748+00:00 | Not calibrated | MODERATE 61/100 | VERY_HIGH 71/100 | Do nothing | WATCH |
+| 3 | ALGO/USD | 0.09599 | 63.916 | 65.639 | +2.04% | +0.81% | 0.42x | 7.3 | 2026-12-10T23:50:09.000748+00:00 | Not calibrated | MODERATE 62/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 4 | APE/USD | 0.05085 | 59.549 | 56.632 | +4.54% | +0.45% | 1.06x | 15.7 | 2026-12-10T23:50:09.000748+00:00 | Not calibrated | MODERATE 60/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 5 | PEARL/USD | 1.4599 | 35.396 | 35.181 | +1.48% | +0.28% | 0.88x | 15.8 | 2026-12-10T23:50:09.000748+00:00 | Not calibrated | WEAK 43/100 | VERY_HIGH 73/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | GRASS/USD | 72.120 | 0.3119 | -0.22% | 0.60x |
-| 2 | ALGO/USD | 60.778 | 0.09562 | -1.18% | 0.20x |
-| 3 | APE/USD | 53.147 | 0.05068 | -1.13% | 0.29x |
-| 4 | PEARL/USD | 33.821 | 1.4578 | +0.04% | 0.95x |
+| 1 | CAP/USD | 81.767 | 0.100211 | -0.38% | 0.63x |
+| 2 | GRASS/USD | 71.817 | 0.3031 | -3.01% | 2.48x |
+| 3 | ALGO/USD | 65.639 | 0.09599 | +0.81% | 0.42x |
+| 4 | APE/USD | 56.632 | 0.05085 | +0.45% | 1.06x |
+| 5 | PEARL/USD | 35.181 | 1.4599 | +0.28% | 0.88x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -44,15 +46,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 3733; predictions: 35078; observations: 2260248.
-- Matured sampled outcomes across 1/6/24/48h: 99596; gap abstentions: 36561. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 3734; predictions: 35083; observations: 2260843.
+- Matured sampled outcomes across 1/6/24/48h: 99639; gap abstentions: 36561. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 653 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 5; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 3; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -61,23 +63,24 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 48673685531 · **Generation:** 3733 · **Legacy run:** 48673685531
-**Main quote time:** 2026-12-10T23:39:18.464389+00:00 · **Legacy report time:** 2026-12-10T23:39:52.775434+00:00
+**Writer:** 48675262883 · **Generation:** 3734 · **Legacy run:** 48675262883
+**Main quote time:** 2026-12-10T23:50:11.234231+00:00 · **Legacy report time:** 2026-12-10T23:50:56.373389+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | GRASS/USD | 0.3119 | 66.98 | -0.22% | 0.60x | WEAK 33/100 | VERY_HIGH 82/100 | Do nothing |
-| 2 | ALGO/USD | 0.09562 | 46.82 | -1.18% | 0.20x | WEAK 23/100 | EXTREME 86/100 | Do nothing |
-| 3 | APE/USD | 0.05068 | 40.43 | -1.13% | 0.29x | WEAK 20/100 | EXTREME 91/100 | Do nothing |
-| 4 | PEARL/USD | 1.4578 | 33.54 | +0.04% | 0.95x | WEAK 32/100 | VERY_HIGH 73/100 | Do nothing |
+| 1 | CAP/USD | 0.100211 | 76.14 | -0.38% | 0.63x | WEAK 43/100 | VERY_HIGH 76/100 | Watch |
+| 2 | GRASS/USD | 0.3031 | 71.56 | -3.01% | 2.48x | MODERATE 61/100 | VERY_HIGH 71/100 | Do nothing |
+| 3 | ALGO/USD | 0.09599 | 63.92 | +0.81% | 0.42x | MODERATE 62/100 | VERY_HIGH 70/100 | Watch |
+| 4 | APE/USD ⭐ | 0.05085 | 59.55 | +0.45% | 1.06x | STRONG 70/100 | VERY_HIGH 73/100 | Watch |
+| 5 | PEARL/USD | 1.4599 | 35.40 | +0.28% | 0.88x | WEAK 43/100 | VERY_HIGH 73/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
+| 1 | APE/USD ⭐ | 0.05094 | 73.24 | +0.45% | 1.06x | 6879 | STRONG 77/100 | VERY_HIGH 73/100 | Watch |
 
-**Same-run overlap:** None
+**Same-run overlap:** APE/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
