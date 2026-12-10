@@ -2,12 +2,12 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-10T05:48:40.575515+00:00
+**UTC as-of:** 2026-12-10T05:59:11.258432+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48481845828
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48483126572
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 54508c866083d05e14ebd1650bdfb2ff9def60f5 (atomic ledger/results publication)
-**Ledger generation:** 3638 (remote push/readback verified)
+**Previous ledger commit:** 72826a7e0e0bab0bc176db0dc1aa0c0aba329c7d (atomic ledger/results publication)
+**Ledger generation:** 3639 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 8s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 620; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 602; valid market observations: 598; OHLC screened: 24.
@@ -16,33 +16,33 @@
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | VVV/USD | 25.349 | 71.917 | 60.785 | +1.99% | -0.77% | 2.60x | 8.3 | 2026-12-10T05:48:32.920489+00:00 | Not calibrated | MODERATE 66/100 | HIGH 61/100 | Watch | WATCH |
-| 2 | XMR/USD | 360.49 | 67.373 | 57.760 | +0.91% | -0.16% | 2.04x | 7.2 | 2026-12-10T05:48:32.920489+00:00 | Not calibrated | MODERATE 64/100 | HIGH 61/100 | Watch | WATCH |
-| 3 | DOT/USD | 0.5427 | 60.554 | 47.846 | +0.78% | -0.46% | 8.15x | 5.5 | 2026-12-10T05:48:32.920489+00:00 | Not calibrated | MODERATE 60/100 | HIGH 61/100 | Watch | WATCH |
-| 4 | FET/USD | 0.0879 | 51.986 | 42.645 | +1.15% | -0.34% | 2.10x | 22.8 | 2026-12-10T05:48:32.920489+00:00 | Not calibrated | MODERATE 46/100 | VERY_HIGH 73/100 | Watch | WATCH |
-| 5 | TAO/USD | 151.5587 | 51.693 | 60.725 | +0.96% | -0.38% | 0.29x | 1.9 | 2026-12-10T05:48:32.920489+00:00 | Not calibrated | WEAK 31/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 6 | XPL/USD | 0.02474 | 46.341 | 36.432 | +0.69% | -0.56% | 2.27x | 8.1 | 2026-12-10T05:48:32.920489+00:00 | Not calibrated | MODERATE 53/100 | HIGH 66/100 | Watch | WATCH |
-| 7 | TRUST/USD | 0.07983 | 45.047 | 59.203 | +3.81% | -1.36% | 0.26x | 20.0 | 2026-12-10T05:48:32.920489+00:00 | Not calibrated | WEAK 18/100 | EXTREME 92/100 | Do nothing | WATCH |
-| 8 | AKE/USD | 0.00056486 | 39.433 | 45.744 | +3.61% | -0.02% | 0.38x | 22.9 | 2026-12-10T05:48:32.920489+00:00 | Not calibrated | WEAK 15/100 | EXTREME 93/100 | Do nothing | WATCH |
-| 9 | SUSHI/USD | 0.1297 | 37.549 | 38.469 | +3.26% | +0.54% | 0.64x | 30.9 | 2026-12-10T05:48:32.920489+00:00 | Not calibrated | WEAK 39/100 | EXTREME 94/100 | Do nothing | WATCH |
-| 10 | ZAMA/USD | 0.04167 | 34.356 | 38.724 | +2.51% | -0.19% | 0.66x | 19.2 | 2026-12-10T05:48:32.920489+00:00 | Not calibrated | WEAK 17/100 | EXTREME 94/100 | Do nothing | WATCH |
-| 11 | WIF/USD | 0.1173 | 32.722 | 36.476 | +1.38% | -0.68% | 0.96x | 8.5 | 2026-12-10T05:48:32.920489+00:00 | Not calibrated | WEAK 21/100 | VERY_HIGH 80/100 | Do nothing | WATCH |
+| 1 | VVV/USD | 25.377 | 76.933 | 61.985 | +2.10% | +0.26% | 2.36x | 7.5 | 2026-12-10T05:59:03.581044+00:00 | Not calibrated | STRONG 93/100 | HIGH 55/100 | Consider small entry | WATCH |
+| 2 | TRUST/USD | 0.08117 | 71.940 | 68.061 | +5.55% | +2.46% | 0.16x | 27.1 | 2026-12-10T05:59:03.581044+00:00 | Not calibrated | MODERATE 56/100 | VERY_HIGH 82/100 | Watch | WATCH |
+| 3 | DOT/USD | 0.5423 | 62.496 | 48.231 | +0.71% | -0.15% | 9.17x | 3.7 | 2026-12-10T05:59:03.581044+00:00 | Not calibrated | MODERATE 61/100 | HIGH 61/100 | Watch | WATCH |
+| 4 | XMR/USD | 359.4 | 56.066 | 55.337 | +0.60% | +0.68% | 0.73x | 7.8 | 2026-12-10T05:59:03.581044+00:00 | Not calibrated | MODERATE 58/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 5 | TAO/USD | 151.5206 | 49.566 | 58.450 | +0.93% | -0.22% | 0.22x | 6.1 | 2026-12-10T05:59:03.581044+00:00 | Not calibrated | WEAK 30/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 6 | TIA/USD | 0.249 | 43.167 | 30.241 | +0.40% | -0.28% | 2.43x | 8.0 | 2026-12-10T05:59:03.581044+00:00 | Not calibrated | MODERATE 52/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 7 | SUSHI/USD | 0.1306 | 40.511 | 47.425 | +3.98% | -0.46% | 0.54x | 23.0 | 2026-12-10T05:59:03.581044+00:00 | Not calibrated | WEAK 15/100 | EXTREME 100/100 | Do nothing | WATCH |
+| 8 | FET/USD | 0.0877 | 38.295 | 40.970 | +0.92% | -1.02% | 1.24x | 22.8 | 2026-12-10T05:59:03.581044+00:00 | Not calibrated | WEAK 19/100 | VERY_HIGH 84/100 | Do nothing | WATCH |
+| 9 | TRUMP/USD | 0.7747 | 37.325 | 37.827 | +1.07% | +0.44% | 0.73x | 7.7 | 2026-12-10T05:59:03.581044+00:00 | Not calibrated | MODERATE 49/100 | VERY_HIGH 75/100 | Watch | WATCH |
+| 10 | ZAMA/USD | 0.04142 | 32.045 | 39.188 | +1.89% | -1.00% | 0.79x | 9.7 | 2026-12-10T05:59:03.581044+00:00 | Not calibrated | WEAK 21/100 | VERY_HIGH 84/100 | Do nothing | WATCH |
+| 11 | RENDER/USD | 1.131 | 26.515 | 30.643 | +0.35% | -0.27% | 0.72x | 17.7 | 2026-12-10T05:59:03.581044+00:00 | Not calibrated | WEAK 13/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | VVV/USD | 60.785 | 25.349 | -0.77% | 2.60x |
-| 2 | TAO/USD | 60.725 | 151.5587 | -0.38% | 0.29x |
-| 3 | TRUST/USD | 59.203 | 0.07983 | -1.36% | 0.26x |
-| 4 | XMR/USD | 57.760 | 360.49 | -0.16% | 2.04x |
-| 5 | DOT/USD | 47.846 | 0.5427 | -0.46% | 8.15x |
-| 6 | AKE/USD | 45.744 | 0.00056486 | -0.02% | 0.38x |
-| 7 | FET/USD | 42.645 | 0.0879 | -0.34% | 2.10x |
-| 8 | ZAMA/USD | 38.724 | 0.04167 | -0.19% | 0.66x |
-| 9 | SUSHI/USD | 38.469 | 0.1297 | +0.54% | 0.64x |
-| 10 | WIF/USD | 36.476 | 0.1173 | -0.68% | 0.96x |
-| 11 | XPL/USD | 36.432 | 0.02474 | -0.56% | 2.27x |
+| 1 | TRUST/USD | 68.061 | 0.08117 | +2.46% | 0.16x |
+| 2 | VVV/USD | 61.985 | 25.377 | +0.26% | 2.36x |
+| 3 | TAO/USD | 58.450 | 151.5206 | -0.22% | 0.22x |
+| 4 | XMR/USD | 55.337 | 359.4 | +0.68% | 0.73x |
+| 5 | DOT/USD | 48.231 | 0.5423 | -0.15% | 9.17x |
+| 6 | SUSHI/USD | 47.425 | 0.1306 | -0.46% | 0.54x |
+| 7 | FET/USD | 40.970 | 0.0877 | -1.02% | 1.24x |
+| 8 | ZAMA/USD | 39.188 | 0.04142 | -1.00% | 0.79x |
+| 9 | TRUMP/USD | 37.827 | 0.7747 | +0.44% | 0.73x |
+| 10 | RENDER/USD | 30.643 | 1.131 | -0.27% | 0.72x |
+| 11 | TIA/USD | 30.241 | 0.249 | -0.28% | 2.43x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -58,8 +58,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 3638; predictions: 34216; observations: 2204090.
-- Matured sampled outcomes across 1/6/24/48h: 96333; gap abstentions: 36549. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 3639; predictions: 34227; observations: 2204688.
+- Matured sampled outcomes across 1/6/24/48h: 96382; gap abstentions: 36549. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 648 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -75,30 +75,30 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 48481845828 · **Generation:** 3638 · **Legacy run:** 48481845828
-**Main quote time:** 2026-12-10T05:48:40.575515+00:00 · **Legacy report time:** 2026-12-10T05:49:08.118253+00:00
+**Writer:** 48483126572 · **Generation:** 3639 · **Legacy run:** 48483126572
+**Main quote time:** 2026-12-10T05:59:11.258432+00:00 · **Legacy report time:** 2026-12-10T05:59:41.996018+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | VVV/USD | 25.349 | 71.92 | -0.77% | 2.60x | MODERATE 66/100 | HIGH 61/100 | Watch |
-| 2 | XMR/USD | 360.49 | 67.37 | -0.16% | 2.04x | MODERATE 64/100 | HIGH 61/100 | Watch |
-| 3 | DOT/USD | 0.5427 | 60.55 | -0.46% | 8.15x | MODERATE 60/100 | HIGH 61/100 | Watch |
-| 4 | FET/USD | 0.0879 | 51.99 | -0.34% | 2.10x | MODERATE 46/100 | VERY_HIGH 73/100 | Watch |
-| 5 | TAO/USD | 151.5587 | 51.69 | -0.38% | 0.29x | WEAK 31/100 | VERY_HIGH 76/100 | Do nothing |
-| 6 | XPL/USD | 0.02474 | 46.34 | -0.56% | 2.27x | MODERATE 53/100 | HIGH 66/100 | Watch |
-| 7 | TRUST/USD | 0.07983 | 45.05 | -1.36% | 0.26x | WEAK 18/100 | EXTREME 92/100 | Do nothing |
-| 8 | AKE/USD | 0.00056486 | 39.43 | -0.02% | 0.38x | WEAK 15/100 | EXTREME 93/100 | Do nothing |
-| 9 | SUSHI/USD | 0.1297 | 37.55 | +0.54% | 0.64x | WEAK 39/100 | EXTREME 94/100 | Do nothing |
-| 10 | ZAMA/USD | 0.04167 | 34.36 | -0.19% | 0.66x | WEAK 17/100 | EXTREME 94/100 | Do nothing |
-| 11 | WIF/USD | 0.1173 | 32.72 | -0.68% | 0.96x | WEAK 21/100 | VERY_HIGH 80/100 | Do nothing |
+| 1 | VVV/USD ⭐ | 25.377 | 76.93 | +0.26% | 2.36x | STRONG 100/100 | HIGH 55/100 | Consider small entry |
+| 2 | TRUST/USD | 0.08117 | 71.94 | +2.46% | 0.16x | MODERATE 56/100 | VERY_HIGH 82/100 | Watch |
+| 3 | DOT/USD | 0.5423 | 62.50 | -0.15% | 9.17x | MODERATE 61/100 | HIGH 61/100 | Watch |
+| 4 | XMR/USD | 359.4 | 56.07 | +0.68% | 0.73x | MODERATE 58/100 | VERY_HIGH 70/100 | Watch |
+| 5 | TAO/USD | 151.5206 | 49.57 | -0.22% | 0.22x | WEAK 30/100 | VERY_HIGH 76/100 | Do nothing |
+| 6 | TIA/USD | 0.249 | 43.17 | -0.28% | 2.43x | MODERATE 52/100 | VERY_HIGH 73/100 | Watch |
+| 7 | SUSHI/USD | 0.1306 | 40.51 | -0.46% | 0.54x | WEAK 15/100 | EXTREME 100/100 | Do nothing |
+| 8 | FET/USD | 0.0877 | 38.30 | -1.02% | 1.24x | WEAK 19/100 | VERY_HIGH 84/100 | Do nothing |
+| 9 | TRUMP/USD | 0.7747 | 37.32 | +0.44% | 0.73x | MODERATE 49/100 | VERY_HIGH 75/100 | Watch |
+| 10 | ZAMA/USD | 0.04142 | 32.05 | -1.00% | 0.79x | WEAK 21/100 | VERY_HIGH 84/100 | Do nothing |
+| 11 | RENDER/USD | 1.131 | 26.51 | -0.27% | 0.72x | WEAK 13/100 | VERY_HIGH 82/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
+| 1 | VVV/USD ⭐ | 25.377 | 66.08 | +0.26% | 2.36x | 10886 | STRONG 98/100 | HIGH 55/100 | Consider small entry |
 
-**Same-run overlap:** None
+**Same-run overlap:** VVV/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
