@@ -2,45 +2,45 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-10T19:19:53.935417+00:00
+**UTC as-of:** 2026-12-10T19:31:06.948030+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48625771033
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48627762170
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 326a7892a07d87f75c6e7521fde7d58ee609cab6 (atomic ledger/results publication)
-**Ledger generation:** 3711 (remote push/readback verified)
+**Previous ledger commit:** a77c65bb1aad3f3fc3d46d2df46b738f2d97d468 (atomic ledger/results publication)
+**Ledger generation:** 3712 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 6s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 620; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 602; valid market observations: 591; OHLC screened: 22.
+**Freshness:** Kraken public ticker client-observed, max quote age 9s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 620; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 602; valid market observations: 592; OHLC screened: 24.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | CAP/USD | 0.099137 | 103.537 | 85.478 | +6.44% | +0.61% | 4.11x | 3.4 | 2026-12-10T19:19:47.960488+00:00 | Not calibrated | STRONG 100/100 | HIGH 55/100 | Consider small entry | WATCH |
-| 2 | GRASS/USD | 0.3013 | 80.791 | 71.479 | +6.39% | +1.11% | 1.38x | 16.6 | 2026-12-10T19:19:47.960488+00:00 | Not calibrated | STRONG 80/100 | HIGH 66/100 | Watch | WATCH |
-| 3 | ALGO/USD | 0.0979 | 75.185 | 74.971 | +4.07% | -1.26% | 1.65x | 1.0 | 2026-12-10T19:19:47.960488+00:00 | Not calibrated | MODERATE 58/100 | HIGH 65/100 | Do nothing | WATCH |
-| 4 | JTO/USD | 0.15964 | 55.208 | 53.774 | +3.93% | -0.13% | 1.21x | 9.4 | 2026-12-10T19:19:47.960488+00:00 | Not calibrated | WEAK 38/100 | VERY_HIGH 80/100 | Watch | WATCH |
-| 5 | FET/USD | 0.0891 | 53.444 | 54.497 | +2.53% | -0.45% | 1.12x | 11.2 | 2026-12-10T19:19:47.960488+00:00 | Not calibrated | WEAK 32/100 | VERY_HIGH 74/100 | Do nothing | WATCH |
-| 6 | STRK/USD | 0.04429 | 51.611 | 57.636 | +2.81% | -1.60% | 1.20x | 9.0 | 2026-12-10T19:19:47.960488+00:00 | Not calibrated | WEAK 36/100 | VERY_HIGH 72/100 | Do nothing | WATCH |
-| 7 | MORPHO/USD | 1.29159 | 49.500 | 33.305 | +0.70% | +0.24% | 3.77x | 6.1 | 2026-12-10T19:19:47.960488+00:00 | Not calibrated | STRONG 80/100 | HIGH 67/100 | Watch | WATCH |
-| 8 | XPL/USD | 0.02538 | 43.837 | 53.280 | +3.30% | -0.86% | 0.49x | 7.9 | 2026-12-10T19:19:47.960488+00:00 | Not calibrated | WEAK 27/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
-| 9 | DGAI/USD | 0.76845 | 28.566 | 31.664 | +0.51% | -0.22% | 0.80x | 32.2 | 2026-12-10T19:19:47.960488+00:00 | Not calibrated | WEAK 9/100 | VERY_HIGH 80/100 | Do nothing | WATCH |
-| 10 | AKE/USD | 0.00055793 | 24.052 | 29.997 | +2.33% | +0.51% | 0.15x | 35.5 | 2026-12-10T19:19:47.960488+00:00 | Not calibrated | WEAK 27/100 | EXTREME 94/100 | Do nothing | WATCH |
+| 1 | ALGO/USD | 0.09896 | 103.444 | 76.432 | +5.20% | +2.40% | 4.78x | 15.2 | 2026-12-10T19:30:58.153186+00:00 | Not calibrated | STRONG 100/100 | HIGH 61/100 | Consider small entry | WATCH |
+| 2 | CAP/USD | 0.099293 | 91.416 | 76.597 | +6.61% | -0.04% | 2.89x | 20.8 | 2026-12-10T19:30:58.153186+00:00 | Not calibrated | MODERATE 66/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 3 | GRASS/USD | 0.3035 | 86.586 | 71.852 | +7.17% | +0.70% | 2.12x | 16.4 | 2026-12-10T19:30:58.153186+00:00 | Not calibrated | STRONG 93/100 | HIGH 66/100 | Consider small entry | WATCH |
+| 4 | JTO/USD | 0.16005 | 73.167 | 54.408 | +4.20% | +0.79% | 2.48x | 11.9 | 2026-12-10T19:30:58.153186+00:00 | Not calibrated | STRONG 87/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 5 | STRK/USD | 0.04406 | 46.507 | 51.600 | +2.27% | +0.34% | 0.32x | 13.6 | 2026-12-10T19:30:58.153186+00:00 | Not calibrated | MODERATE 48/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 6 | FET/USD | 0.0892 | 45.760 | 49.633 | +2.65% | +0.11% | 0.56x | 22.5 | 2026-12-10T19:30:58.153186+00:00 | Not calibrated | WEAK 33/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
+| 7 | XPL/USD | 0.02528 | 43.676 | 46.680 | +2.89% | -0.04% | 0.72x | 15.8 | 2026-12-10T19:30:58.153186+00:00 | Not calibrated | WEAK 22/100 | EXTREME 87/100 | Do nothing | WATCH |
+| 8 | AAVE/USD | 93.14 | 43.338 | 44.144 | +0.52% | +0.29% | 0.77x | 5.4 | 2026-12-10T19:30:58.153186+00:00 | Not calibrated | MODERATE 52/100 | HIGH 62/100 | Watch | WATCH |
+| 9 | DGAI/USD | 0.76919 | 36.270 | 34.281 | +0.61% | +0.26% | 1.07x | 28.4 | 2026-12-10T19:30:58.153186+00:00 | Not calibrated | WEAK 43/100 | VERY_HIGH 74/100 | Watch | WATCH |
+| 10 | MORPHO/USD | 1.2943 | 28.881 | 33.322 | +0.91% | -1.32% | 1.22x | 9.0 | 2026-12-10T19:30:58.153186+00:00 | Not calibrated | WEAK 24/100 | VERY_HIGH 84/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | CAP/USD | 85.478 | 0.099137 | +0.61% | 4.11x |
-| 2 | ALGO/USD | 74.971 | 0.0979 | -1.26% | 1.65x |
-| 3 | GRASS/USD | 71.479 | 0.3013 | +1.11% | 1.38x |
-| 4 | STRK/USD | 57.636 | 0.04429 | -1.60% | 1.20x |
-| 5 | FET/USD | 54.497 | 0.0891 | -0.45% | 1.12x |
-| 6 | JTO/USD | 53.774 | 0.15964 | -0.13% | 1.21x |
-| 7 | XPL/USD | 53.280 | 0.02538 | -0.86% | 0.49x |
-| 8 | MORPHO/USD | 33.305 | 1.29159 | +0.24% | 3.77x |
-| 9 | DGAI/USD | 31.664 | 0.76845 | -0.22% | 0.80x |
-| 10 | AKE/USD | 29.997 | 0.00055793 | +0.51% | 0.15x |
+| 1 | CAP/USD | 76.597 | 0.099293 | -0.04% | 2.89x |
+| 2 | ALGO/USD | 76.432 | 0.09896 | +2.40% | 4.78x |
+| 3 | GRASS/USD | 71.852 | 0.3035 | +0.70% | 2.12x |
+| 4 | JTO/USD | 54.408 | 0.16005 | +0.79% | 2.48x |
+| 5 | STRK/USD | 51.600 | 0.04406 | +0.34% | 0.32x |
+| 6 | FET/USD | 49.633 | 0.0892 | +0.11% | 0.56x |
+| 7 | XPL/USD | 46.680 | 0.02528 | -0.04% | 0.72x |
+| 8 | AAVE/USD | 44.144 | 93.14 | +0.29% | 0.77x |
+| 9 | DGAI/USD | 34.281 | 0.76919 | +0.26% | 1.07x |
+| 10 | MORPHO/USD | 33.322 | 1.2943 | -1.32% | 1.22x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -56,15 +56,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 3711; predictions: 34915; observations: 2247173.
-- Matured sampled outcomes across 1/6/24/48h: 98545; gap abstentions: 36561. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 3712; predictions: 34925; observations: 2247765.
+- Matured sampled outcomes across 1/6/24/48h: 98578; gap abstentions: 36561. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 652 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 12; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 14; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -73,32 +73,32 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 48625771033 · **Generation:** 3711 · **Legacy run:** 48625771033
-**Main quote time:** 2026-12-10T19:19:53.935417+00:00 · **Legacy report time:** 2026-12-10T19:20:44.245749+00:00
+**Writer:** 48627762170 · **Generation:** 3712 · **Legacy run:** 48627762170
+**Main quote time:** 2026-12-10T19:31:06.948030+00:00 · **Legacy report time:** 2026-12-10T19:31:54.759440+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | CAP/USD | 0.099137 | 103.54 | +0.61% | 4.11x | STRONG 100/100 | HIGH 55/100 | Consider small entry |
-| 2 | GRASS/USD ⭐ | 0.3013 | 80.79 | +1.11% | 1.38x | STRONG 90/100 | HIGH 66/100 | Watch |
-| 3 | ALGO/USD ⭐ | 0.0979 | 75.18 | -1.26% | 1.65x | MODERATE 68/100 | HIGH 65/100 | Do nothing |
-| 4 | JTO/USD ⭐ | 0.15964 | 55.21 | -0.13% | 1.21x | MODERATE 48/100 | VERY_HIGH 80/100 | Watch |
-| 5 | FET/USD ⭐ | 0.0891 | 53.44 | -0.45% | 1.12x | WEAK 42/100 | VERY_HIGH 74/100 | Watch |
-| 6 | STRK/USD | 0.04429 | 51.61 | -1.60% | 1.20x | WEAK 36/100 | VERY_HIGH 72/100 | Do nothing |
-| 7 | MORPHO/USD | 1.29159 | 49.50 | +0.24% | 3.77x | STRONG 80/100 | HIGH 67/100 | Watch |
-| 8 | XPL/USD | 0.02538 | 43.84 | -0.86% | 0.49x | WEAK 27/100 | VERY_HIGH 81/100 | Do nothing |
-| 9 | DGAI/USD | 0.76845 | 28.57 | -0.22% | 0.80x | WEAK 9/100 | VERY_HIGH 80/100 | Do nothing |
-| 10 | AKE/USD | 0.00055793 | 24.05 | +0.51% | 0.15x | WEAK 27/100 | EXTREME 94/100 | Do nothing |
+| 1 | ALGO/USD ⭐ | 0.09896 | 103.44 | +2.40% | 4.78x | STRONG 100/100 | HIGH 61/100 | Consider small entry |
+| 2 | CAP/USD | 0.099293 | 91.42 | -0.04% | 2.89x | MODERATE 66/100 | VERY_HIGH 73/100 | Watch |
+| 3 | GRASS/USD ⭐ | 0.3035 | 86.59 | +0.70% | 2.12x | STRONG 100/100 | HIGH 66/100 | Consider small entry |
+| 4 | JTO/USD ⭐ | 0.16005 | 73.17 | +0.79% | 2.48x | STRONG 97/100 | VERY_HIGH 73/100 | Watch |
+| 5 | STRK/USD | 0.04406 | 46.51 | +0.34% | 0.32x | MODERATE 48/100 | VERY_HIGH 76/100 | Watch |
+| 6 | FET/USD | 0.0892 | 45.76 | +0.11% | 0.56x | WEAK 33/100 | VERY_HIGH 82/100 | Do nothing |
+| 7 | XPL/USD | 0.02528 | 43.68 | -0.04% | 0.72x | WEAK 22/100 | EXTREME 87/100 | Do nothing |
+| 8 | AAVE/USD | 93.14 | 43.34 | +0.29% | 0.77x | MODERATE 52/100 | HIGH 62/100 | Watch |
+| 9 | DGAI/USD ⭐ | 0.76919 | 36.27 | +0.26% | 1.07x | MODERATE 53/100 | VERY_HIGH 74/100 | Watch |
+| 10 | MORPHO/USD | 1.2943 | 28.88 | -1.32% | 1.22x | WEAK 24/100 | VERY_HIGH 84/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | ALGO/USD ⭐ | 0.09842 | 91.09 | +0.93% | 3.45x | 8729 | STRONG 100/100 | HIGH 61/100 | Consider small entry |
-| 2 | GRASS/USD ⭐ | 0.2999 | 68.54 | +0.20% | 1.46x | 1811 | MODERATE 69/100 | VERY_HIGH 72/100 | Watch |
-| 3 | JTO/USD ⭐ | 0.15964 | 67.82 | +0.66% | 1.32x | 2017 | STRONG 84/100 | VERY_HIGH 73/100 | Watch |
-| 4 | FET/USD ⭐ | 0.0891 | 60.25 | +0.11% | 1.02x | 6604 | MODERATE 55/100 | VERY_HIGH 74/100 | Watch |
+| 1 | ALGO/USD ⭐ | 0.0991 | 95.80 | +2.40% | 4.78x | 8882 | STRONG 100/100 | HIGH 61/100 | Consider small entry |
+| 2 | JTO/USD ⭐ | 0.16006 | 73.82 | +0.79% | 2.48x | 2034 | STRONG 97/100 | VERY_HIGH 73/100 | Watch |
+| 3 | GRASS/USD ⭐ | 0.3052 | 72.78 | +0.70% | 2.12x | 1815 | STRONG 96/100 | HIGH 66/100 | Consider small entry |
+| 4 | DGAI/USD ⭐ | 0.76928 | 39.02 | +0.26% | 1.07x | 38721 | MODERATE 55/100 | VERY_HIGH 74/100 | Watch |
 
-**Same-run overlap:** GRASS/USD, ALGO/USD, JTO/USD, FET/USD
+**Same-run overlap:** ALGO/USD, GRASS/USD, JTO/USD, DGAI/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
