@@ -2,41 +2,43 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-11T00:14:42.955002+00:00
+**UTC as-of:** 2026-12-11T00:26:12.418219+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48679046257
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48680546276
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** bcb8daa8e798e42b77a2775c1c20783be71fda8d (atomic ledger/results publication)
-**Ledger generation:** 3736 (remote push/readback verified)
+**Previous ledger commit:** 1d87973bb727513ca9fbcbeb6db43eefb0ff47d7 (atomic ledger/results publication)
+**Ledger generation:** 3737 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 4s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 620; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 602; valid market observations: 594; OHLC screened: 11.
+**Freshness:** Kraken public ticker client-observed, max quote age 7s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 620; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 602; valid market observations: 594; OHLC screened: 19.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | ALGO/USD | 0.09728 | 68.783 | 55.084 | +0.75% | +1.53% | 1.61x | 10.3 | 2026-12-11T00:14:38.969653+00:00 | Not calibrated | STRONG 74/100 | HIGH 61/100 | Watch | WATCH |
-| 2 | AVAX/USD | 5.597 | 54.828 | 39.560 | +0.25% | +0.05% | 4.89x | 5.4 | 2026-12-11T00:14:38.969653+00:00 | Not calibrated | STRONG 72/100 | HIGH 55/100 | Watch | WATCH |
-| 3 | XPL/USD | 0.02366 | 47.206 | 31.995 | +0.51% | +0.04% | 5.20x | 12.7 | 2026-12-11T00:14:38.969653+00:00 | Not calibrated | MODERATE 64/100 | HIGH 66/100 | Watch | WATCH |
-| 4 | XMR/USD | 345.27 | 43.758 | 43.489 | +0.52% | +0.37% | 0.84x | 18.2 | 2026-12-11T00:14:38.969653+00:00 | Not calibrated | MODERATE 47/100 | HIGH 68/100 | Watch | WATCH |
-| 5 | TRUST/USD | 0.07525 | 43.462 | 24.378 | +0.56% | +0.96% | 2.43x | 29.3 | 2026-12-11T00:14:38.969653+00:00 | Not calibrated | MODERATE 67/100 | VERY_HIGH 72/100 | Watch | WATCH |
-| 6 | XTEN/USD | 0.1698 | 41.233 | 34.389 | +1.13% | +0.42% | 1.48x | 11.8 | 2026-12-11T00:14:38.969653+00:00 | Not calibrated | MODERATE 61/100 | HIGH 66/100 | Watch | WATCH |
-| 7 | HBAR/USD | 0.04682 | 39.202 | 36.988 | +0.45% | +0.09% | 1.18x | 2.1 | 2026-12-11T00:14:38.969653+00:00 | Not calibrated | MODERATE 45/100 | HIGH 67/100 | Watch | WATCH |
-| 8 | PONS/USD | 0.107 | 36.414 | 31.703 | +1.33% | +0.95% | 1.00x | 18.7 | 2026-12-11T00:14:38.969653+00:00 | Not calibrated | WEAK 43/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 1 | ALGO/USD | 0.09719 | 66.006 | 54.418 | +0.65% | +0.36% | 1.98x | 10.3 | 2026-12-11T00:26:05.781200+00:00 | Not calibrated | STRONG 73/100 | HIGH 61/100 | Watch | WATCH |
+| 2 | LTC/USD | 36.17 | 63.458 | 54.954 | +0.39% | +0.53% | 1.59x | 5.5 | 2026-12-11T00:26:05.781200+00:00 | Not calibrated | STRONG 77/100 | HIGH 55/100 | Watch | WATCH |
+| 3 | NEAR/USD | 2.6252 | 56.294 | 54.477 | +0.25% | +0.27% | 1.05x | 4.6 | 2026-12-11T00:26:05.781200+00:00 | Not calibrated | MODERATE 63/100 | HIGH 62/100 | Watch | WATCH |
+| 4 | XMR/USD | 345.2 | 45.279 | 44.288 | +0.50% | +0.25% | 0.97x | 16.5 | 2026-12-11T00:26:05.781200+00:00 | Not calibrated | MODERATE 48/100 | HIGH 68/100 | Watch | WATCH |
+| 5 | CAP/USD | 0.100696 | 43.899 | 39.340 | +0.39% | +0.27% | 1.32x | 6.1 | 2026-12-11T00:26:05.781200+00:00 | Not calibrated | MODERATE 67/100 | HIGH 55/100 | Watch | WATCH |
+| 6 | XPL/USD | 0.02372 | 31.566 | 38.020 | +0.76% | +0.25% | 0.23x | 4.2 | 2026-12-11T00:26:05.781200+00:00 | Not calibrated | MODERATE 46/100 | VERY_HIGH 75/100 | Watch | WATCH |
+| 7 | XTEN/USD | 0.1689 | 30.846 | 33.538 | +0.60% | +0.18% | 0.64x | 5.9 | 2026-12-11T00:26:05.781200+00:00 | Not calibrated | WEAK 35/100 | VERY_HIGH 75/100 | Watch | WATCH |
+| 8 | PONS/USD | 0.1062 | 27.909 | 31.014 | +0.57% | +0.28% | 0.55x | 9.4 | 2026-12-11T00:26:05.781200+00:00 | Not calibrated | WEAK 44/100 | VERY_HIGH 75/100 | Watch | WATCH |
+| 9 | STRN/USD | 0.090652 | 23.598 | 39.716 | +1.52% | -1.63% | 0.21x | 37.6 | 2026-12-11T00:26:05.781200+00:00 | Not calibrated | WEAK 2/100 | EXTREME 92/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | ALGO/USD | 55.084 | 0.09728 | +1.53% | 1.61x |
-| 2 | XMR/USD | 43.489 | 345.27 | +0.37% | 0.84x |
-| 3 | AVAX/USD | 39.560 | 5.597 | +0.05% | 4.89x |
-| 4 | HBAR/USD | 36.988 | 0.04682 | +0.09% | 1.18x |
-| 5 | XTEN/USD | 34.389 | 0.1698 | +0.42% | 1.48x |
-| 6 | XPL/USD | 31.995 | 0.02366 | +0.04% | 5.20x |
-| 7 | PONS/USD | 31.703 | 0.107 | +0.95% | 1.00x |
-| 8 | TRUST/USD | 24.378 | 0.07525 | +0.96% | 2.43x |
+| 1 | LTC/USD | 54.954 | 36.17 | +0.53% | 1.59x |
+| 2 | NEAR/USD | 54.477 | 2.6252 | +0.27% | 1.05x |
+| 3 | ALGO/USD | 54.418 | 0.09719 | +0.36% | 1.98x |
+| 4 | XMR/USD | 44.288 | 345.2 | +0.25% | 0.97x |
+| 5 | STRN/USD | 39.716 | 0.090652 | -1.63% | 0.21x |
+| 6 | CAP/USD | 39.340 | 0.100696 | +0.27% | 1.32x |
+| 7 | XPL/USD | 38.020 | 0.02372 | +0.25% | 0.23x |
+| 8 | XTEN/USD | 33.538 | 0.1689 | +0.18% | 0.64x |
+| 9 | PONS/USD | 31.014 | 0.1062 | +0.28% | 0.55x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -52,15 +54,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 3736; predictions: 35097; observations: 2262032.
-- Matured sampled outcomes across 1/6/24/48h: 99750; gap abstentions: 36561. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 3737; predictions: 35106; observations: 2262626.
+- Matured sampled outcomes across 1/6/24/48h: 99800; gap abstentions: 36561. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 654 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 3; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 10; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -69,34 +71,34 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 48679046257 · **Generation:** 3736 · **Legacy run:** 48679046257
-**Main quote time:** 2026-12-11T00:14:42.955002+00:00 · **Legacy report time:** 2026-12-11T00:15:27.284886+00:00
+**Writer:** 48680546276 · **Generation:** 3737 · **Legacy run:** 48680546276
+**Main quote time:** 2026-12-11T00:26:12.418219+00:00 · **Legacy report time:** 2026-12-11T00:26:55.472820+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | ALGO/USD ⭐ | 0.09728 | 68.78 | +1.53% | 1.61x | STRONG 84/100 | HIGH 61/100 | Consider small entry |
-| 2 | AVAX/USD ⭐ | 5.597 | 54.83 | +0.05% | 4.89x | STRONG 82/100 | HIGH 55/100 | Watch |
-| 3 | XPL/USD | 0.02366 | 47.21 | +0.04% | 5.20x | MODERATE 64/100 | HIGH 66/100 | Watch |
-| 4 | XMR/USD | 345.27 | 43.76 | +0.37% | 0.84x | MODERATE 47/100 | HIGH 68/100 | Watch |
-| 5 | TRUST/USD | 0.07525 | 43.46 | +0.96% | 2.43x | MODERATE 67/100 | VERY_HIGH 72/100 | Watch |
-| 6 | XTEN/USD | 0.1698 | 41.23 | +0.42% | 1.48x | MODERATE 61/100 | HIGH 66/100 | Watch |
-| 7 | HBAR/USD ⭐ | 0.04682 | 39.20 | +0.09% | 1.18x | MODERATE 55/100 | HIGH 67/100 | Watch |
-| 8 | PONS/USD | 0.107 | 36.41 | +0.95% | 1.00x | WEAK 43/100 | VERY_HIGH 73/100 | Watch |
+| 1 | ALGO/USD ⭐ | 0.09719 | 66.01 | +0.36% | 1.98x | STRONG 83/100 | HIGH 61/100 | Consider small entry |
+| 2 | LTC/USD ⭐ | 36.17 | 63.46 | +0.53% | 1.59x | STRONG 87/100 | HIGH 55/100 | Consider small entry |
+| 3 | NEAR/USD ⭐ | 2.6252 | 56.29 | +0.27% | 1.05x | STRONG 73/100 | HIGH 62/100 | Watch |
+| 4 | XMR/USD | 345.2 | 45.28 | +0.25% | 0.97x | MODERATE 48/100 | HIGH 68/100 | Watch |
+| 5 | CAP/USD | 0.100696 | 43.90 | +0.27% | 1.32x | MODERATE 67/100 | HIGH 55/100 | Watch |
+| 6 | XPL/USD | 0.02372 | 31.57 | +0.25% | 0.23x | MODERATE 46/100 | VERY_HIGH 75/100 | Watch |
+| 7 | XTEN/USD | 0.1689 | 30.85 | +0.18% | 0.64x | WEAK 35/100 | VERY_HIGH 75/100 | Watch |
+| 8 | PONS/USD | 0.1062 | 27.91 | +0.28% | 0.55x | WEAK 44/100 | VERY_HIGH 75/100 | Watch |
+| 9 | STRN/USD | 0.090652 | 23.60 | -1.63% | 0.21x | WEAK 2/100 | EXTREME 92/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | XBT/USD | 46986.9 | 57.04 | +0.10% | 1.49x | 135789 | MODERATE 64/100 | HIGH 55/100 | Watch |
-| 2 | ALGO/USD ⭐ | 0.09774 | 56.95 | +1.25% | 1.39x | 13527 | STRONG 83/100 | HIGH 55/100 | Watch |
-| 3 | SUI/USD | 0.5713 | 51.37 | +0.14% | 2.87x | 4604 | STRONG 71/100 | HIGH 55/100 | Watch |
-| 4 | AVAX/USD ⭐ | 5.597 | 47.64 | +0.16% | 3.67x | 3193 | STRONG 79/100 | HIGH 55/100 | Watch |
-| 5 | ZEC/USD | 748.95 | 47.17 | +0.05% | 1.57x | 23640 | MODERATE 59/100 | HIGH 55/100 | Watch |
-| 6 | NIGHT/USD | 0.04128 | 46.48 | +0.10% | 1.26x | 30539 | MODERATE 48/100 | HIGH 55/100 | Watch |
-| 7 | DOT/USD | 0.5341 | 42.16 | +0.23% | 1.40x | 9426 | MODERATE 66/100 | HIGH 55/100 | Watch |
-| 8 | HBAR/USD ⭐ | 0.04678 | 41.28 | +0.28% | 1.10x | 4756 | MODERATE 66/100 | HIGH 67/100 | Watch |
+| 1 | LTC/USD ⭐ | 36.15 | 54.39 | +0.53% | 1.59x | 13636 | STRONG 82/100 | HIGH 55/100 | Consider small entry |
+| 2 | SUI/USD | 0.5709 | 51.70 | +0.12% | 2.31x | 4601 | STRONG 71/100 | HIGH 55/100 | Watch |
+| 3 | ALGO/USD ⭐ | 0.09718 | 49.70 | +0.36% | 1.98x | 13574 | STRONG 80/100 | HIGH 55/100 | Consider small entry |
+| 4 | AVAX/USD | 5.589 | 48.98 | +0.16% | 7.32x | 3129 | MODERATE 69/100 | HIGH 55/100 | Watch |
+| 5 | NEAR/USD ⭐ | 2.6252 | 46.87 | +0.27% | 1.05x | 15454 | MODERATE 68/100 | HIGH 62/100 | Watch |
+| 6 | DOT/USD | 0.5339 | 42.49 | +0.19% | 1.63x | 9506 | MODERATE 56/100 | HIGH 55/100 | Watch |
+| 7 | HBAR/USD | 0.04671 | 36.02 | +0.06% | 1.47x | 4753 | MODERATE 53/100 | HIGH 60/100 | Watch |
 
-**Same-run overlap:** ALGO/USD, AVAX/USD, HBAR/USD
+**Same-run overlap:** ALGO/USD, LTC/USD, NEAR/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
