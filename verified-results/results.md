@@ -2,35 +2,37 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-10T23:50:11.234231+00:00
+**UTC as-of:** 2026-12-11T00:01:10.251351+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48675262883
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48676802281
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** d7d2494de74fc4cbd4077ac8d14c4f65ceee91bd (atomic ledger/results publication)
-**Ledger generation:** 3734 (remote push/readback verified)
+**Previous ledger commit:** 343e3ee0edc6b541b0394d0b69c357d5a6c75895 (atomic ledger/results publication)
+**Ledger generation:** 3735 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 620; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 602; valid market observations: 595; OHLC screened: 8.
+**Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 620; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 602; valid market observations: 595; OHLC screened: 9.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | CAP/USD | 0.100211 | 76.145 | 81.767 | +7.60% | -0.38% | 0.63x | 6.1 | 2026-12-10T23:50:09.000748+00:00 | Not calibrated | WEAK 43/100 | VERY_HIGH 76/100 | Watch | WATCH |
-| 2 | GRASS/USD | 0.3031 | 71.564 | 71.817 | +7.03% | -3.01% | 2.48x | 19.9 | 2026-12-10T23:50:09.000748+00:00 | Not calibrated | MODERATE 61/100 | VERY_HIGH 71/100 | Do nothing | WATCH |
-| 3 | ALGO/USD | 0.09599 | 63.916 | 65.639 | +2.04% | +0.81% | 0.42x | 7.3 | 2026-12-10T23:50:09.000748+00:00 | Not calibrated | MODERATE 62/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 4 | APE/USD | 0.05085 | 59.549 | 56.632 | +4.54% | +0.45% | 1.06x | 15.7 | 2026-12-10T23:50:09.000748+00:00 | Not calibrated | MODERATE 60/100 | VERY_HIGH 73/100 | Watch | WATCH |
-| 5 | PEARL/USD | 1.4599 | 35.396 | 35.181 | +1.48% | +0.28% | 0.88x | 15.8 | 2026-12-10T23:50:09.000748+00:00 | Not calibrated | WEAK 43/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 1 | XMR/USD | 344.48 | 47.938 | 45.016 | +0.29% | -0.11% | 1.35x | 12.2 | 2026-12-11T00:01:07.077065+00:00 | Not calibrated | WEAK 39/100 | HIGH 67/100 | Watch | WATCH |
+| 2 | DGAI/USD | 0.75983 | 33.517 | 31.587 | +0.30% | +0.21% | 1.09x | 29.1 | 2026-12-11T00:01:07.077065+00:00 | Not calibrated | WEAK 42/100 | VERY_HIGH 74/100 | Watch | WATCH |
+| 3 | XPL/USD | 0.02361 | 24.549 | 34.724 | +0.30% | -0.93% | 0.45x | 4.2 | 2026-12-11T00:01:07.077065+00:00 | Not calibrated | WEAK 17/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
+| 4 | AERO/USD | 0.3298 | 24.030 | 25.518 | +0.33% | +1.45% | 0.13x | 18.2 | 2026-12-11T00:01:07.077065+00:00 | Not calibrated | WEAK 37/100 | VERY_HIGH 81/100 | Watch | WATCH |
+| 5 | ZRO/USD | 0.656 | 19.239 | 21.153 | +0.31% | -0.31% | 0.96x | 30.5 | 2026-12-11T00:01:07.077065+00:00 | Not calibrated | WEAK 5/100 | EXTREME 85/100 | Do nothing | WATCH |
+| 6 | TRUST/USD | 0.07554 | 17.638 | 25.215 | +0.95% | -0.36% | 0.42x | 33.1 | 2026-12-11T00:01:07.077065+00:00 | Not calibrated | WEAK 4/100 | EXTREME 93/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | CAP/USD | 81.767 | 0.100211 | -0.38% | 0.63x |
-| 2 | GRASS/USD | 71.817 | 0.3031 | -3.01% | 2.48x |
-| 3 | ALGO/USD | 65.639 | 0.09599 | +0.81% | 0.42x |
-| 4 | APE/USD | 56.632 | 0.05085 | +0.45% | 1.06x |
-| 5 | PEARL/USD | 35.181 | 1.4599 | +0.28% | 0.88x |
+| 1 | XMR/USD | 45.016 | 344.48 | -0.11% | 1.35x |
+| 2 | XPL/USD | 34.724 | 0.02361 | -0.93% | 0.45x |
+| 3 | DGAI/USD | 31.587 | 0.75983 | +0.21% | 1.09x |
+| 4 | AERO/USD | 25.518 | 0.3298 | +1.45% | 0.13x |
+| 5 | TRUST/USD | 25.215 | 0.07554 | -0.36% | 0.42x |
+| 6 | ZRO/USD | 21.153 | 0.656 | -0.31% | 0.96x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -46,9 +48,9 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 3734; predictions: 35083; observations: 2260843.
-- Matured sampled outcomes across 1/6/24/48h: 99639; gap abstentions: 36561. Per-horizon counts require independent audit; do not infer held-out lift.
-- Observed +30% hits: 653 (sampled only; not a success-rate estimate).
+- Persisted scans: 3735; predictions: 35089; observations: 2261438.
+- Matured sampled outcomes across 1/6/24/48h: 99694; gap abstentions: 36561. Per-horizon counts require independent audit; do not infer held-out lift.
+- Observed +30% hits: 654 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
@@ -63,24 +65,25 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 48675262883 · **Generation:** 3734 · **Legacy run:** 48675262883
-**Main quote time:** 2026-12-10T23:50:11.234231+00:00 · **Legacy report time:** 2026-12-10T23:50:56.373389+00:00
+**Writer:** 48676802281 · **Generation:** 3735 · **Legacy run:** 48676802281
+**Main quote time:** 2026-12-11T00:01:10.251351+00:00 · **Legacy report time:** 2026-12-11T00:02:03.372148+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | CAP/USD | 0.100211 | 76.14 | -0.38% | 0.63x | WEAK 43/100 | VERY_HIGH 76/100 | Watch |
-| 2 | GRASS/USD | 0.3031 | 71.56 | -3.01% | 2.48x | MODERATE 61/100 | VERY_HIGH 71/100 | Do nothing |
-| 3 | ALGO/USD | 0.09599 | 63.92 | +0.81% | 0.42x | MODERATE 62/100 | VERY_HIGH 70/100 | Watch |
-| 4 | APE/USD ⭐ | 0.05085 | 59.55 | +0.45% | 1.06x | STRONG 70/100 | VERY_HIGH 73/100 | Watch |
-| 5 | PEARL/USD | 1.4599 | 35.40 | +0.28% | 0.88x | WEAK 43/100 | VERY_HIGH 73/100 | Watch |
+| 1 | XMR/USD | 344.48 | 47.94 | -0.11% | 1.35x | WEAK 39/100 | HIGH 67/100 | Watch |
+| 2 | DGAI/USD ⭐ | 0.75983 | 33.52 | +0.21% | 1.09x | MODERATE 52/100 | VERY_HIGH 74/100 | Watch |
+| 3 | XPL/USD | 0.02361 | 24.55 | -0.93% | 0.45x | WEAK 17/100 | VERY_HIGH 81/100 | Do nothing |
+| 4 | AERO/USD | 0.3298 | 24.03 | +1.45% | 0.13x | WEAK 37/100 | VERY_HIGH 81/100 | Watch |
+| 5 | ZRO/USD | 0.656 | 19.24 | -0.31% | 0.96x | WEAK 5/100 | EXTREME 85/100 | Do nothing |
+| 6 | TRUST/USD | 0.07554 | 17.64 | -0.36% | 0.42x | WEAK 4/100 | EXTREME 93/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | APE/USD ⭐ | 0.05094 | 73.24 | +0.45% | 1.06x | 6879 | STRONG 77/100 | VERY_HIGH 73/100 | Watch |
+| 1 | DGAI/USD ⭐ | 0.75991 | 35.16 | +0.21% | 1.09x | 39612 | MODERATE 53/100 | VERY_HIGH 74/100 | Watch |
 
-**Same-run overlap:** APE/USD
+**Same-run overlap:** DGAI/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
