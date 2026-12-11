@@ -2,49 +2,49 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-11T13:10:34.103372+00:00
+**UTC as-of:** 2026-12-11T13:25:21.985626+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48788424065
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48790891260
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** a0c7a94f26fd73ed1f10493b14133d75837af3d8 (atomic ledger/results publication)
-**Ledger generation:** 3795 (remote push/readback verified)
+**Previous ledger commit:** 1104075fbb6a58a53b63d81e0e93c1f75a52e857 (atomic ledger/results publication)
+**Ledger generation:** 3796 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 8s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Freshness:** Kraken public ticker client-observed, max quote age 7s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 620; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 602; valid market observations: 596; OHLC screened: 24.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | GRASS/USD | 0.3239 | 98.522 | 74.292 | +6.58% | +1.85% | 6.10x | 21.7 | 2026-12-11T13:10:25.661524+00:00 | Not calibrated | STRONG 94/100 | HIGH 67/100 | Consider small entry | WATCH |
-| 2 | LTC/USD | 37.21 | 82.867 | 73.891 | +3.27% | +0.03% | 1.88x | 8.1 | 2026-12-11T13:10:25.661524+00:00 | Not calibrated | STRONG 76/100 | HIGH 55/100 | Watch | WATCH |
-| 3 | ENA/USD | 0.0967 | 80.479 | 65.479 | +4.09% | +0.00% | 8.69x | 10.4 | 2026-12-11T13:10:25.661524+00:00 | Not calibrated | STRONG 80/100 | HIGH 61/100 | Watch | WATCH |
-| 4 | SENT/USD | 0.024753 | 79.544 | 72.420 | +6.65% | +1.28% | 1.07x | 6.9 | 2026-12-11T13:10:25.661524+00:00 | Not calibrated | STRONG 75/100 | VERY_HIGH 74/100 | Watch | WATCH |
-| 5 | XLM/USD | 0.11954 | 73.449 | 63.111 | +1.92% | -0.64% | 2.35x | 2.6 | 2026-12-11T13:10:25.661524+00:00 | Not calibrated | MODERATE 67/100 | HIGH 61/100 | Watch | WATCH |
-| 6 | DOT/USD | 0.5512 | 70.904 | 56.629 | +3.40% | -0.14% | 3.00x | 1.8 | 2026-12-11T13:10:25.661524+00:00 | Not calibrated | MODERATE 65/100 | HIGH 66/100 | Watch | WATCH |
-| 7 | NEAR/USD | 2.6291 | 67.428 | 55.528 | +0.40% | -0.62% | 3.09x | 4.6 | 2026-12-11T13:10:25.661524+00:00 | Not calibrated | MODERATE 64/100 | HIGH 61/100 | Watch | WATCH |
-| 8 | GBP/USD | 1.29557 | 62.300 | 57.523 | +0.40% | -0.04% | 1.50x | 0.5 | 2026-12-11T13:10:25.661524+00:00 | Not calibrated | MODERATE 51/100 | HIGH 61/100 | Watch | WATCH |
-| 9 | PIEVERSE/USD | 4.6779 | 60.648 | 68.567 | +6.76% | -0.10% | 0.26x | 18.8 | 2026-12-11T13:10:25.661524+00:00 | Not calibrated | WEAK 30/100 | EXTREME 87/100 | Do nothing | WATCH |
-| 10 | BILL/USD | 0.0039 | 60.103 | 65.198 | +5.98% | -0.54% | 0.76x | 15.4 | 2026-12-11T13:10:25.661524+00:00 | Not calibrated | WEAK 30/100 | EXTREME 86/100 | Do nothing | WATCH |
-| 11 | ALGO/USD | 0.09884 | 58.343 | 65.967 | +2.36% | +0.04% | 0.22x | 11.1 | 2026-12-11T13:10:25.661524+00:00 | Not calibrated | WEAK 44/100 | VERY_HIGH 76/100 | Watch | WATCH |
-| 12 | TRX/USD | 0.269348 | 57.425 | 42.799 | +0.39% | -0.07% | 10.24x | 1.7 | 2026-12-11T13:10:25.661524+00:00 | Not calibrated | MODERATE 59/100 | HIGH 61/100 | Watch | WATCH |
+| 1 | CAP/USD | 0.108836 | 91.368 | 81.156 | +8.50% | +2.33% | 0.86x | 6.0 | 2026-12-11T13:25:15.278038+00:00 | Not calibrated | STRONG 76/100 | HIGH 62/100 | Watch | WATCH |
+| 2 | SENT/USD | 0.024826 | 80.612 | 70.608 | +6.96% | +0.33% | 1.84x | 10.5 | 2026-12-11T13:25:15.278038+00:00 | Not calibrated | STRONG 80/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 3 | ENA/USD | 0.0964 | 76.438 | 62.990 | +3.77% | -0.31% | 12.50x | 10.4 | 2026-12-11T13:25:15.278038+00:00 | Not calibrated | MODERATE 63/100 | HIGH 67/100 | Watch | WATCH |
+| 4 | GRASS/USD | 0.326 | 75.834 | 76.122 | +7.27% | +0.71% | 0.62x | 18.4 | 2026-12-11T13:25:15.278038+00:00 | Not calibrated | MODERATE 63/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 5 | XLM/USD | 0.119543 | 70.926 | 63.136 | +1.92% | +0.00% | 1.78x | 2.0 | 2026-12-11T13:25:15.278038+00:00 | Not calibrated | STRONG 70/100 | HIGH 55/100 | Watch | WATCH |
+| 6 | DOT/USD | 0.5504 | 69.807 | 55.532 | +3.25% | -0.15% | 2.95x | 1.8 | 2026-12-11T13:25:15.278038+00:00 | Not calibrated | MODERATE 65/100 | HIGH 66/100 | Watch | WATCH |
+| 7 | TRUST/USD | 0.08069 | 67.406 | 70.790 | +7.83% | -3.68% | 3.51x | 26.0 | 2026-12-11T13:25:15.278038+00:00 | Not calibrated | MODERATE 54/100 | VERY_HIGH 77/100 | Do nothing | WATCH |
+| 8 | NEAR/USD | 2.6288 | 67.365 | 55.064 | +0.39% | -0.01% | 2.24x | 5.3 | 2026-12-11T13:25:15.278038+00:00 | Not calibrated | MODERATE 64/100 | HIGH 61/100 | Watch | WATCH |
+| 9 | LTC/USD | 37.03 | 66.363 | 73.078 | +2.78% | -0.54% | 0.60x | 2.7 | 2026-12-11T13:25:15.278038+00:00 | Not calibrated | WEAK 38/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 10 | PIEVERSE/USD | 4.6712 | 62.567 | 69.800 | +6.61% | -0.14% | 0.35x | 16.3 | 2026-12-11T13:25:15.278038+00:00 | Not calibrated | WEAK 31/100 | EXTREME 87/100 | Do nothing | WATCH |
+| 11 | FHE/USD | 0.01922 | 60.988 | 65.422 | +7.25% | -0.72% | 0.92x | 20.8 | 2026-12-11T13:25:15.278038+00:00 | Not calibrated | WEAK 25/100 | EXTREME 92/100 | Do nothing | WATCH |
+| 12 | GBP/USD | 1.2952 | 59.498 | 57.477 | +0.37% | -0.03% | 1.22x | 0.2 | 2026-12-11T13:25:15.278038+00:00 | Not calibrated | WEAK 40/100 | HIGH 68/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | GRASS/USD | 74.292 | 0.3239 | +1.85% | 6.10x |
-| 2 | LTC/USD | 73.891 | 37.21 | +0.03% | 1.88x |
-| 3 | SENT/USD | 72.420 | 0.024753 | +1.28% | 1.07x |
-| 4 | PIEVERSE/USD | 68.567 | 4.6779 | -0.10% | 0.26x |
-| 5 | ALGO/USD | 65.967 | 0.09884 | +0.04% | 0.22x |
-| 6 | ENA/USD | 65.479 | 0.0967 | +0.00% | 8.69x |
-| 7 | BILL/USD | 65.198 | 0.0039 | -0.54% | 0.76x |
-| 8 | XLM/USD | 63.111 | 0.11954 | -0.64% | 2.35x |
-| 9 | GBP/USD | 57.523 | 1.29557 | -0.04% | 1.50x |
-| 10 | DOT/USD | 56.629 | 0.5512 | -0.14% | 3.00x |
-| 11 | NEAR/USD | 55.528 | 2.6291 | -0.62% | 3.09x |
-| 12 | TRX/USD | 42.799 | 0.269348 | -0.07% | 10.24x |
+| 1 | CAP/USD | 81.156 | 0.108836 | +2.33% | 0.86x |
+| 2 | GRASS/USD | 76.122 | 0.326 | +0.71% | 0.62x |
+| 3 | LTC/USD | 73.078 | 37.03 | -0.54% | 0.60x |
+| 4 | TRUST/USD | 70.790 | 0.08069 | -3.68% | 3.51x |
+| 5 | SENT/USD | 70.608 | 0.024826 | +0.33% | 1.84x |
+| 6 | PIEVERSE/USD | 69.800 | 4.6712 | -0.14% | 0.35x |
+| 7 | FHE/USD | 65.422 | 0.01922 | -0.72% | 0.92x |
+| 8 | XLM/USD | 63.136 | 0.119543 | +0.00% | 1.78x |
+| 9 | ENA/USD | 62.990 | 0.0964 | -0.31% | 12.50x |
+| 10 | GBP/USD | 57.477 | 1.2952 | -0.03% | 1.22x |
+| 11 | DOT/USD | 55.532 | 0.5504 | -0.15% | 2.95x |
+| 12 | NEAR/USD | 55.064 | 2.6288 | -0.01% | 2.24x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -60,15 +60,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 3795; predictions: 35791; observations: 2297163.
-- Matured sampled outcomes across 1/6/24/48h: 102331; gap abstentions: 36561. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 3796; predictions: 35803; observations: 2297759.
+- Matured sampled outcomes across 1/6/24/48h: 102383; gap abstentions: 36561. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 703 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 2; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 4; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -77,33 +77,31 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 48788424065 · **Generation:** 3795 · **Legacy run:** 48788424065
-**Main quote time:** 2026-12-11T13:10:34.103372+00:00 · **Legacy report time:** 2026-12-11T13:11:09.208943+00:00
+**Writer:** 48790891260 · **Generation:** 3796 · **Legacy run:** 48790891260
+**Main quote time:** 2026-12-11T13:25:21.985626+00:00 · **Legacy report time:** 2026-12-11T13:26:07.428303+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | GRASS/USD ⭐ | 0.3239 | 98.52 | +1.85% | 6.10x | STRONG 100/100 | HIGH 67/100 | Consider small entry |
-| 2 | LTC/USD | 37.21 | 82.87 | +0.03% | 1.88x | STRONG 76/100 | HIGH 55/100 | Watch |
-| 3 | ENA/USD | 0.0967 | 80.48 | +0.00% | 8.69x | STRONG 80/100 | HIGH 61/100 | Watch |
-| 4 | SENT/USD ⭐ | 0.024753 | 79.54 | +1.28% | 1.07x | STRONG 85/100 | VERY_HIGH 74/100 | Watch |
-| 5 | XLM/USD | 0.11954 | 73.45 | -0.64% | 2.35x | MODERATE 67/100 | HIGH 61/100 | Watch |
-| 6 | DOT/USD | 0.5512 | 70.90 | -0.14% | 3.00x | MODERATE 65/100 | HIGH 66/100 | Watch |
-| 7 | NEAR/USD | 2.6291 | 67.43 | -0.62% | 3.09x | MODERATE 64/100 | HIGH 61/100 | Watch |
-| 8 | GBP/USD | 1.29557 | 62.30 | -0.04% | 1.50x | MODERATE 51/100 | HIGH 61/100 | Watch |
-| 9 | PIEVERSE/USD | 4.6779 | 60.65 | -0.10% | 0.26x | WEAK 30/100 | EXTREME 87/100 | Do nothing |
-| 10 | BILL/USD | 0.0039 | 60.10 | -0.54% | 0.76x | WEAK 30/100 | EXTREME 86/100 | Do nothing |
-| 11 | ALGO/USD | 0.09884 | 58.34 | +0.04% | 0.22x | WEAK 44/100 | VERY_HIGH 76/100 | Watch |
-| 12 | TRX/USD | 0.269348 | 57.42 | -0.07% | 10.24x | MODERATE 59/100 | HIGH 61/100 | Watch |
+| 1 | CAP/USD | 0.108836 | 91.37 | +2.33% | 0.86x | STRONG 76/100 | HIGH 62/100 | Watch |
+| 2 | SENT/USD ⭐ | 0.024826 | 80.61 | +0.33% | 1.84x | STRONG 90/100 | VERY_HIGH 73/100 | Watch |
+| 3 | ENA/USD | 0.0964 | 76.44 | -0.31% | 12.50x | MODERATE 63/100 | HIGH 67/100 | Watch |
+| 4 | GRASS/USD | 0.326 | 75.83 | +0.71% | 0.62x | MODERATE 63/100 | VERY_HIGH 76/100 | Watch |
+| 5 | XLM/USD | 0.119543 | 70.93 | +0.00% | 1.78x | STRONG 70/100 | HIGH 55/100 | Watch |
+| 6 | DOT/USD | 0.5504 | 69.81 | -0.15% | 2.95x | MODERATE 65/100 | HIGH 66/100 | Watch |
+| 7 | TRUST/USD | 0.08069 | 67.41 | -3.68% | 3.51x | MODERATE 54/100 | VERY_HIGH 77/100 | Do nothing |
+| 8 | NEAR/USD | 2.6288 | 67.37 | -0.01% | 2.24x | MODERATE 64/100 | HIGH 61/100 | Watch |
+| 9 | LTC/USD | 37.03 | 66.36 | -0.54% | 0.60x | WEAK 38/100 | VERY_HIGH 76/100 | Watch |
+| 10 | PIEVERSE/USD | 4.6712 | 62.57 | -0.14% | 0.35x | WEAK 31/100 | EXTREME 87/100 | Do nothing |
+| 11 | FHE/USD | 0.01922 | 60.99 | -0.72% | 0.92x | WEAK 25/100 | EXTREME 92/100 | Do nothing |
+| 12 | GBP/USD | 1.2952 | 59.50 | -0.03% | 1.22x | WEAK 40/100 | HIGH 68/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | GRASS/USD ⭐ | 0.3248 | 89.64 | +1.85% | 6.10x | 3138 | STRONG 100/100 | HIGH 61/100 | Consider small entry |
-| 2 | TRUST/USD | 0.08362 | 82.86 | +0.66% | 2.35x | 5791 | STRONG 86/100 | HIGH 67/100 | Consider small entry |
-| 3 | SENT/USD ⭐ | 0.024761 | 79.14 | +1.28% | 1.07x | 4140 | STRONG 85/100 | VERY_HIGH 74/100 | Watch |
+| 1 | SENT/USD ⭐ | 0.024798 | 75.31 | +0.33% | 1.84x | 4167 | STRONG 93/100 | HIGH 67/100 | Consider small entry |
 
-**Same-run overlap:** GRASS/USD, SENT/USD
+**Same-run overlap:** SENT/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
