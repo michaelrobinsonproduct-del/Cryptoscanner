@@ -2,45 +2,47 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-12T02:11:44.255613+00:00
+**UTC as-of:** 2026-12-12T02:25:18.473499+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48916901456
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/48918462562
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 4e71f23162c5b7ad379440176bd37af288316c96 (atomic ledger/results publication)
-**Ledger generation:** 3855 (remote push/readback verified)
+**Previous ledger commit:** f6855ee3bc7be83f40d4a1f89f9b3b326de5b01c (atomic ledger/results publication)
+**Ledger generation:** 3856 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 8s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Freshness:** Kraken public ticker client-observed, max quote age 9s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 621; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 603; valid market observations: 601; OHLC screened: 24.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | ETH/USD | 1456.01 | 63.809 | 58.449 | +0.50% | +0.04% | 1.51x | 0.1 | 2026-12-12T02:11:35.969310+00:00 | Not calibrated | MODERATE 67/100 | HIGH 55/100 | Watch | WATCH |
-| 2 | XRP/USD | 0.7774 | 63.267 | 57.929 | +0.43% | +0.06% | 1.50x | 0.1 | 2026-12-12T02:11:35.969310+00:00 | Not calibrated | MODERATE 67/100 | HIGH 55/100 | Watch | WATCH |
-| 3 | SOL/USD | 57.51 | 61.401 | 56.819 | +0.38% | -0.05% | 1.48x | 1.7 | 2026-12-12T02:11:35.969310+00:00 | Not calibrated | MODERATE 51/100 | HIGH 61/100 | Watch | WATCH |
-| 4 | XBT/USD | 47425.1 | 60.460 | 62.334 | +1.05% | +0.11% | 0.76x | 0.0 | 2026-12-12T02:11:35.969310+00:00 | Not calibrated | MODERATE 50/100 | HIGH 62/100 | Watch | WATCH |
-| 5 | ZEC/USD | 721.42 | 50.982 | 59.305 | +0.62% | -0.04% | 0.19x | 0.1 | 2026-12-12T02:11:35.969310+00:00 | Not calibrated | WEAK 30/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 6 | XDG/USD | 0.0474882 | 46.440 | 51.400 | +0.44% | -0.05% | 0.53x | 0.3 | 2026-12-12T02:11:35.969310+00:00 | Not calibrated | WEAK 28/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 7 | SYRUP/USD | 0.06984 | 45.749 | 48.179 | +4.05% | +0.78% | 0.37x | 22.9 | 2026-12-12T02:11:35.969310+00:00 | Not calibrated | WEAK 43/100 | EXTREME 94/100 | Do nothing | WATCH |
-| 8 | AVAX/USD | 5.728 | 45.563 | 40.381 | +0.85% | -0.05% | 1.54x | 3.5 | 2026-12-12T02:11:35.969310+00:00 | Not calibrated | WEAK 43/100 | HIGH 66/100 | Watch | WATCH |
-| 9 | TRX/USD | 0.2686 | 41.634 | 44.924 | +0.35% | -0.00% | 0.67x | 0.7 | 2026-12-12T02:11:35.969310+00:00 | Not calibrated | WEAK 26/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 10 | ENA/USD | 0.0979 | 37.965 | 48.089 | +1.66% | -0.31% | 0.14x | 10.2 | 2026-12-12T02:11:35.969310+00:00 | Not calibrated | WEAK 19/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
+| 1 | SYRUP/USD | 0.07039 | 69.566 | 59.722 | +4.87% | +0.50% | 1.73x | 11.3 | 2026-12-12T02:25:09.063544+00:00 | Not calibrated | STRONG 75/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 2 | TRX/USD | 0.26859 | 60.387 | 45.390 | +0.35% | -0.00% | 5.89x | 0.8 | 2026-12-12T02:25:09.063544+00:00 | Not calibrated | MODERATE 60/100 | HIGH 61/100 | Watch | WATCH |
+| 3 | XBT/USD | 47363.2 | 59.747 | 61.410 | +0.92% | -0.21% | 0.94x | 0.0 | 2026-12-12T02:25:09.063544+00:00 | Not calibrated | WEAK 35/100 | HIGH 68/100 | Watch | WATCH |
+| 4 | ETH/USD | 1454.22 | 49.974 | 57.584 | +0.37% | -0.20% | 0.34x | 0.1 | 2026-12-12T02:25:09.063544+00:00 | Not calibrated | WEAK 30/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 5 | SOL/USD | 57.44 | 49.413 | 55.962 | +0.26% | -0.21% | 0.45x | 1.7 | 2026-12-12T02:25:09.063544+00:00 | Not calibrated | WEAK 30/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 6 | ZEC/USD | 719.72 | 48.601 | 56.881 | +0.39% | -0.32% | 0.33x | 1.7 | 2026-12-12T02:25:09.063544+00:00 | Not calibrated | WEAK 29/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 7 | XDG/USD | 0.0474289 | 45.774 | 49.131 | +0.31% | -0.18% | 0.76x | 2.8 | 2026-12-12T02:25:09.063544+00:00 | Not calibrated | WEAK 28/100 | HIGH 68/100 | Do nothing | WATCH |
+| 8 | ENA/USD | 0.0978 | 43.451 | 47.338 | +1.56% | +0.00% | 0.61x | 10.2 | 2026-12-12T02:25:09.063544+00:00 | Not calibrated | WEAK 37/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 9 | HBAR/USD | 0.04676 | 42.177 | 35.195 | +0.28% | +0.21% | 1.59x | 4.3 | 2026-12-12T02:25:09.063544+00:00 | Not calibrated | MODERATE 66/100 | HIGH 60/100 | Watch | WATCH |
+| 10 | PEARL/USD | 1.6363 | 35.231 | 32.163 | +0.57% | +0.31% | 1.15x | 17.8 | 2026-12-12T02:25:09.063544+00:00 | Not calibrated | MODERATE 48/100 | HIGH 68/100 | Watch | WATCH |
+| 11 | AVAX/USD | 5.721 | 29.407 | 38.597 | +0.72% | -0.23% | 0.19x | 5.2 | 2026-12-12T02:25:09.063544+00:00 | Not calibrated | WEAK 20/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | XBT/USD | 62.334 | 47425.1 | +0.11% | 0.76x |
-| 2 | ZEC/USD | 59.305 | 721.42 | -0.04% | 0.19x |
-| 3 | ETH/USD | 58.449 | 1456.01 | +0.04% | 1.51x |
-| 4 | XRP/USD | 57.929 | 0.7774 | +0.06% | 1.50x |
-| 5 | SOL/USD | 56.819 | 57.51 | -0.05% | 1.48x |
-| 6 | XDG/USD | 51.400 | 0.0474882 | -0.05% | 0.53x |
-| 7 | SYRUP/USD | 48.179 | 0.06984 | +0.78% | 0.37x |
-| 8 | ENA/USD | 48.089 | 0.0979 | -0.31% | 0.14x |
-| 9 | TRX/USD | 44.924 | 0.2686 | -0.00% | 0.67x |
-| 10 | AVAX/USD | 40.381 | 5.728 | -0.05% | 1.54x |
+| 1 | XBT/USD | 61.410 | 47363.2 | -0.21% | 0.94x |
+| 2 | SYRUP/USD | 59.722 | 0.07039 | +0.50% | 1.73x |
+| 3 | ETH/USD | 57.584 | 1454.22 | -0.20% | 0.34x |
+| 4 | ZEC/USD | 56.881 | 719.72 | -0.32% | 0.33x |
+| 5 | SOL/USD | 55.962 | 57.44 | -0.21% | 0.45x |
+| 6 | XDG/USD | 49.131 | 0.0474289 | -0.18% | 0.76x |
+| 7 | ENA/USD | 47.338 | 0.0978 | +0.00% | 0.61x |
+| 8 | TRX/USD | 45.390 | 0.26859 | -0.00% | 5.89x |
+| 9 | AVAX/USD | 38.597 | 5.721 | -0.23% | 0.19x |
+| 10 | HBAR/USD | 35.195 | 0.04676 | +0.21% | 1.59x |
+| 11 | PEARL/USD | 32.163 | 1.6363 | +0.31% | 1.15x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -56,15 +58,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 3855; predictions: 36498; observations: 2333140.
-- Matured sampled outcomes across 1/6/24/48h: 105162; gap abstentions: 36561. Per-horizon counts require independent audit; do not infer held-out lift.
-- Observed +30% hits: 765 (sampled only; not a success-rate estimate).
+- Persisted scans: 3856; predictions: 36509; observations: 2333741.
+- Matured sampled outcomes across 1/6/24/48h: 105190; gap abstentions: 36561. Per-horizon counts require independent audit; do not infer held-out lift.
+- Observed +30% hits: 766 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 14; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 13; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -73,29 +75,30 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 48916901456 · **Generation:** 3855 · **Legacy run:** 48916901456
-**Main quote time:** 2026-12-12T02:11:44.255613+00:00 · **Legacy report time:** 2026-12-12T02:12:28.735319+00:00
+**Writer:** 48918462562 · **Generation:** 3856 · **Legacy run:** 48918462562
+**Main quote time:** 2026-12-12T02:25:18.473499+00:00 · **Legacy report time:** 2026-12-12T02:26:04.758933+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | ETH/USD | 1456.01 | 63.81 | +0.04% | 1.51x | MODERATE 67/100 | HIGH 55/100 | Watch |
-| 2 | XRP/USD ⭐ | 0.7774 | 63.27 | +0.06% | 1.50x | STRONG 77/100 | HIGH 55/100 | Watch |
-| 3 | SOL/USD | 57.51 | 61.40 | -0.05% | 1.48x | MODERATE 51/100 | HIGH 61/100 | Watch |
-| 4 | XBT/USD | 47425.1 | 60.46 | +0.11% | 0.76x | MODERATE 50/100 | HIGH 62/100 | Watch |
-| 5 | ZEC/USD | 721.42 | 50.98 | -0.04% | 0.19x | WEAK 30/100 | VERY_HIGH 76/100 | Do nothing |
-| 6 | XDG/USD | 0.0474882 | 46.44 | -0.05% | 0.53x | WEAK 28/100 | VERY_HIGH 76/100 | Do nothing |
-| 7 | SYRUP/USD | 0.06984 | 45.75 | +0.78% | 0.37x | WEAK 43/100 | EXTREME 94/100 | Do nothing |
-| 8 | AVAX/USD | 5.728 | 45.56 | -0.05% | 1.54x | WEAK 43/100 | HIGH 66/100 | Watch |
-| 9 | TRX/USD | 0.2686 | 41.63 | -0.00% | 0.67x | WEAK 26/100 | VERY_HIGH 76/100 | Do nothing |
-| 10 | ENA/USD | 0.0979 | 37.96 | -0.31% | 0.14x | WEAK 19/100 | VERY_HIGH 82/100 | Do nothing |
+| 1 | SYRUP/USD ⭐ | 0.07039 | 69.57 | +0.50% | 1.73x | STRONG 85/100 | VERY_HIGH 73/100 | Watch |
+| 2 | TRX/USD | 0.26859 | 60.39 | -0.00% | 5.89x | MODERATE 60/100 | HIGH 61/100 | Watch |
+| 3 | XBT/USD | 47363.2 | 59.75 | -0.21% | 0.94x | WEAK 35/100 | HIGH 68/100 | Watch |
+| 4 | ETH/USD | 1454.22 | 49.97 | -0.20% | 0.34x | WEAK 30/100 | VERY_HIGH 76/100 | Do nothing |
+| 5 | SOL/USD | 57.44 | 49.41 | -0.21% | 0.45x | WEAK 30/100 | VERY_HIGH 76/100 | Do nothing |
+| 6 | ZEC/USD | 719.72 | 48.60 | -0.32% | 0.33x | WEAK 29/100 | VERY_HIGH 76/100 | Do nothing |
+| 7 | XDG/USD | 0.0474289 | 45.77 | -0.18% | 0.76x | WEAK 28/100 | HIGH 68/100 | Do nothing |
+| 8 | ENA/USD | 0.0978 | 43.45 | +0.00% | 0.61x | WEAK 37/100 | VERY_HIGH 76/100 | Watch |
+| 9 | HBAR/USD | 0.04676 | 42.18 | +0.21% | 1.59x | MODERATE 66/100 | HIGH 60/100 | Watch |
+| 10 | PEARL/USD | 1.6363 | 35.23 | +0.31% | 1.15x | MODERATE 48/100 | HIGH 68/100 | Watch |
+| 11 | AVAX/USD | 5.721 | 29.41 | -0.23% | 0.19x | WEAK 20/100 | VERY_HIGH 81/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | XRP/USD ⭐ | 0.7773 | 58.92 | +0.06% | 1.50x | 26123 | STRONG 74/100 | HIGH 55/100 | Watch |
+| 1 | SYRUP/USD ⭐ | 0.07053 | 71.17 | +0.50% | 1.73x | 2155 | STRONG 86/100 | VERY_HIGH 73/100 | Watch |
 
-**Same-run overlap:** XRP/USD
+**Same-run overlap:** SYRUP/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
