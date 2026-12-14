@@ -2,49 +2,49 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-14T13:41:43.551766+00:00
+**UTC as-of:** 2026-12-14T13:51:45.918388+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/49299450697
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/49301380359
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** e11e70a71ea2df2cdc043135fc660dc1cb3d8fb2 (atomic ledger/results publication)
-**Ledger generation:** 4115 (remote push/readback verified)
+**Previous ledger commit:** 1f0536be208acfc576c48d74aa4a8c9ac4daa3ef (atomic ledger/results publication)
+**Ledger generation:** 4116 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 9s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Freshness:** Kraken public ticker client-observed, max quote age 8s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 621; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 603; valid market observations: 602; OHLC screened: 24.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | TAO/USD | 155.1484 | 99.502 | 77.092 | +4.64% | +1.48% | 2.51x | 12.0 | 2026-12-14T13:41:34.432496+00:00 | Not calibrated | STRONG 100/100 | HIGH 61/100 | Consider small entry | WATCH |
-| 2 | HYPE/USD | 62.33 | 71.184 | 64.222 | +1.43% | +0.70% | 1.35x | 1.6 | 2026-12-14T13:41:34.432496+00:00 | Not calibrated | STRONG 81/100 | HIGH 55/100 | Watch | WATCH |
-| 3 | MON/USD | 0.00744 | 64.265 | 70.853 | +10.06% | -0.14% | 0.41x | 27.0 | 2026-12-14T13:41:34.432496+00:00 | Not calibrated | WEAK 27/100 | EXTREME 88/100 | Do nothing | WATCH |
-| 4 | PIEVERSE/USD | 4.9852 | 60.365 | 42.397 | +2.11% | +0.59% | 2.78x | 10.4 | 2026-12-14T13:41:34.432496+00:00 | Not calibrated | STRONG 80/100 | HIGH 66/100 | Watch | WATCH |
-| 5 | TRUMP/USD | 0.8056 | 55.606 | 70.177 | +9.95% | -2.46% | 0.77x | 17.4 | 2026-12-14T13:41:34.432496+00:00 | Not calibrated | WEAK 28/100 | VERY_HIGH 83/100 | Do nothing | WATCH |
-| 6 | FARTCOIN/USD | 0.05867 | 52.888 | 37.546 | +1.52% | +0.07% | 4.81x | 10.2 | 2026-12-14T13:41:34.432496+00:00 | Not calibrated | MODERATE 66/100 | HIGH 66/100 | Watch | WATCH |
-| 7 | WLFI/USD | 0.00677 | 50.706 | 61.416 | +6.45% | -1.02% | 0.44x | 29.7 | 2026-12-14T13:41:34.432496+00:00 | Not calibrated | WEAK 20/100 | EXTREME 100/100 | Do nothing | WATCH |
-| 8 | DOT/USD | 0.5594 | 50.553 | 34.746 | +0.56% | +0.16% | 3.44x | 3.6 | 2026-12-14T13:41:34.432496+00:00 | Not calibrated | STRONG 70/100 | HIGH 60/100 | Watch | WATCH |
-| 9 | TIA/USD | 0.2409 | 45.672 | 44.866 | +2.38% | -0.33% | 1.25x | 8.3 | 2026-12-14T13:41:34.432496+00:00 | Not calibrated | WEAK 33/100 | VERY_HIGH 73/100 | Do nothing | WATCH |
-| 10 | SUI/USD | 0.5794 | 41.060 | 40.079 | +0.38% | +0.21% | 0.99x | 3.5 | 2026-12-14T13:41:34.432496+00:00 | Not calibrated | MODERATE 51/100 | HIGH 62/100 | Watch | WATCH |
-| 11 | TRX/USD | 0.27795 | 38.962 | 39.294 | +0.63% | +0.04% | 0.95x | 1.0 | 2026-12-14T13:41:34.432496+00:00 | Not calibrated | WEAK 39/100 | HIGH 67/100 | Watch | WATCH |
-| 12 | UNI/USD | 4.0162 | 38.025 | 47.351 | +1.53% | -0.04% | 0.09x | 4.2 | 2026-12-14T13:41:34.432496+00:00 | Not calibrated | WEAK 24/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 1 | TAO/USD | 158.1397 | 116.812 | 96.095 | +6.66% | +1.14% | 3.86x | 4.9 | 2026-12-14T13:51:38.014519+00:00 | Not calibrated | STRONG 100/100 | HIGH 55/100 | Consider small entry | WATCH |
+| 2 | HYPE/USD | 62.41 | 69.086 | 65.135 | +1.56% | -0.18% | 1.48x | 1.6 | 2026-12-14T13:51:38.014519+00:00 | Not calibrated | MODERATE 55/100 | HIGH 61/100 | Watch | WATCH |
+| 3 | TRUMP/USD | 0.8036 | 63.876 | 70.778 | +9.68% | -0.38% | 0.50x | 16.2 | 2026-12-14T13:51:38.014519+00:00 | Not calibrated | WEAK 32/100 | EXTREME 87/100 | Do nothing | WATCH |
+| 4 | MON/USD | 0.00741 | 63.027 | 70.773 | +9.62% | +0.00% | 0.23x | 27.0 | 2026-12-14T13:51:38.014519+00:00 | Not calibrated | WEAK 42/100 | VERY_HIGH 82/100 | Watch | WATCH |
+| 5 | DOT/USD | 0.5648 | 62.645 | 42.548 | +1.53% | +1.02% | 4.49x | 1.8 | 2026-12-14T13:51:38.014519+00:00 | Not calibrated | STRONG 86/100 | HIGH 60/100 | Watch | WATCH |
+| 6 | SOL/USD | 57.59 | 54.233 | 56.082 | +0.28% | +0.07% | 0.78x | 1.7 | 2026-12-14T13:51:38.014519+00:00 | Not calibrated | MODERATE 47/100 | HIGH 62/100 | Watch | WATCH |
+| 7 | WLFI/USD | 0.00676 | 47.754 | 60.458 | +6.29% | -0.88% | 0.17x | 29.7 | 2026-12-14T13:51:38.014519+00:00 | Not calibrated | WEAK 19/100 | EXTREME 100/100 | Do nothing | WATCH |
+| 8 | UNI/USD | 4.0278 | 46.230 | 49.075 | +1.82% | +0.17% | 0.63x | 5.0 | 2026-12-14T13:51:38.014519+00:00 | Not calibrated | WEAK 43/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 9 | STRK/USD | 0.03864 | 44.415 | 33.507 | +0.60% | -0.82% | 4.00x | 18.1 | 2026-12-14T13:51:38.014519+00:00 | Not calibrated | MODERATE 47/100 | HIGH 67/100 | Watch | WATCH |
+| 10 | TRX/USD | 0.278098 | 43.486 | 39.438 | +0.69% | +0.14% | 1.34x | 1.7 | 2026-12-14T13:51:38.014519+00:00 | Not calibrated | MODERATE 57/100 | HIGH 60/100 | Watch | WATCH |
+| 11 | SUI/USD | 0.5804 | 43.340 | 42.224 | +0.55% | +0.05% | 1.09x | 1.7 | 2026-12-14T13:51:38.014519+00:00 | Not calibrated | MODERATE 47/100 | HIGH 62/100 | Watch | WATCH |
+| 12 | ADA/USD | 0.124116 | 32.747 | 40.272 | +0.35% | +0.09% | 0.20x | 5.2 | 2026-12-14T13:51:38.014519+00:00 | Not calibrated | WEAK 36/100 | VERY_HIGH 70/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | TAO/USD | 77.092 | 155.1484 | +1.48% | 2.51x |
-| 2 | MON/USD | 70.853 | 0.00744 | -0.14% | 0.41x |
-| 3 | TRUMP/USD | 70.177 | 0.8056 | -2.46% | 0.77x |
-| 4 | HYPE/USD | 64.222 | 62.33 | +0.70% | 1.35x |
-| 5 | WLFI/USD | 61.416 | 0.00677 | -1.02% | 0.44x |
-| 6 | UNI/USD | 47.351 | 4.0162 | -0.04% | 0.09x |
-| 7 | TIA/USD | 44.866 | 0.2409 | -0.33% | 1.25x |
-| 8 | PIEVERSE/USD | 42.397 | 4.9852 | +0.59% | 2.78x |
-| 9 | SUI/USD | 40.079 | 0.5794 | +0.21% | 0.99x |
-| 10 | TRX/USD | 39.294 | 0.27795 | +0.04% | 0.95x |
-| 11 | FARTCOIN/USD | 37.546 | 0.05867 | +0.07% | 4.81x |
-| 12 | DOT/USD | 34.746 | 0.5594 | +0.16% | 3.44x |
+| 1 | TAO/USD | 96.095 | 158.1397 | +1.14% | 3.86x |
+| 2 | TRUMP/USD | 70.778 | 0.8036 | -0.38% | 0.50x |
+| 3 | MON/USD | 70.773 | 0.00741 | +0.00% | 0.23x |
+| 4 | HYPE/USD | 65.135 | 62.41 | -0.18% | 1.48x |
+| 5 | WLFI/USD | 60.458 | 0.00676 | -0.88% | 0.17x |
+| 6 | SOL/USD | 56.082 | 57.59 | +0.07% | 0.78x |
+| 7 | UNI/USD | 49.075 | 4.0278 | +0.17% | 0.63x |
+| 8 | DOT/USD | 42.548 | 0.5648 | +1.02% | 4.49x |
+| 9 | SUI/USD | 42.224 | 0.5804 | +0.05% | 1.09x |
+| 10 | ADA/USD | 40.272 | 0.124116 | +0.09% | 0.20x |
+| 11 | TRX/USD | 39.438 | 0.278098 | +0.14% | 1.34x |
+| 12 | STRK/USD | 33.507 | 0.03864 | -0.82% | 4.00x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -60,8 +60,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 4115; predictions: 39553; observations: 2489586.
-- Matured sampled outcomes across 1/6/24/48h: 117367; gap abstentions: 36561. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 4116; predictions: 39565; observations: 2490188.
+- Matured sampled outcomes across 1/6/24/48h: 117403; gap abstentions: 36561. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 975 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -77,32 +77,31 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 49299450697 · **Generation:** 4115 · **Legacy run:** 49299450697
-**Main quote time:** 2026-12-14T13:41:43.551766+00:00 · **Legacy report time:** 2026-12-14T13:42:23.117058+00:00
+**Writer:** 49301380359 · **Generation:** 4116 · **Legacy run:** 49301380359
+**Main quote time:** 2026-12-14T13:51:45.918388+00:00 · **Legacy report time:** 2026-12-14T13:52:24.933171+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | TAO/USD ⭐ | 155.1484 | 99.50 | +1.48% | 2.51x | STRONG 100/100 | HIGH 61/100 | Consider small entry |
-| 2 | HYPE/USD ⭐ | 62.33 | 71.18 | +0.70% | 1.35x | STRONG 91/100 | HIGH 55/100 | Watch |
-| 3 | MON/USD | 0.00744 | 64.27 | -0.14% | 0.41x | WEAK 27/100 | EXTREME 88/100 | Do nothing |
-| 4 | PIEVERSE/USD | 4.9852 | 60.37 | +0.59% | 2.78x | STRONG 80/100 | HIGH 66/100 | Watch |
-| 5 | TRUMP/USD | 0.8056 | 55.61 | -2.46% | 0.77x | WEAK 28/100 | VERY_HIGH 83/100 | Do nothing |
-| 6 | FARTCOIN/USD | 0.05867 | 52.89 | +0.07% | 4.81x | MODERATE 66/100 | HIGH 66/100 | Watch |
-| 7 | WLFI/USD | 0.00677 | 50.71 | -1.02% | 0.44x | WEAK 20/100 | EXTREME 100/100 | Do nothing |
-| 8 | DOT/USD | 0.5594 | 50.55 | +0.16% | 3.44x | STRONG 70/100 | HIGH 60/100 | Watch |
-| 9 | TIA/USD | 0.2409 | 45.67 | -0.33% | 1.25x | WEAK 33/100 | VERY_HIGH 73/100 | Do nothing |
-| 10 | SUI/USD | 0.5794 | 41.06 | +0.21% | 0.99x | MODERATE 51/100 | HIGH 62/100 | Watch |
-| 11 | TRX/USD | 0.27795 | 38.96 | +0.04% | 0.95x | WEAK 39/100 | HIGH 67/100 | Watch |
-| 12 | UNI/USD | 4.0162 | 38.02 | -0.04% | 0.09x | WEAK 24/100 | VERY_HIGH 76/100 | Do nothing |
+| 1 | TAO/USD ⭐ | 158.1397 | 116.81 | +1.14% | 3.86x | STRONG 100/100 | HIGH 55/100 | Consider small entry |
+| 2 | HYPE/USD | 62.41 | 69.09 | -0.18% | 1.48x | MODERATE 55/100 | HIGH 61/100 | Watch |
+| 3 | TRUMP/USD | 0.8036 | 63.88 | -0.38% | 0.50x | WEAK 32/100 | EXTREME 87/100 | Do nothing |
+| 4 | MON/USD | 0.00741 | 63.03 | +0.00% | 0.23x | WEAK 42/100 | VERY_HIGH 82/100 | Watch |
+| 5 | DOT/USD | 0.5648 | 62.65 | +1.02% | 4.49x | STRONG 86/100 | HIGH 60/100 | Watch |
+| 6 | SOL/USD | 57.59 | 54.23 | +0.07% | 0.78x | MODERATE 47/100 | HIGH 62/100 | Watch |
+| 7 | WLFI/USD | 0.00676 | 47.75 | -0.88% | 0.17x | WEAK 19/100 | EXTREME 100/100 | Do nothing |
+| 8 | UNI/USD | 4.0278 | 46.23 | +0.17% | 0.63x | WEAK 43/100 | VERY_HIGH 70/100 | Watch |
+| 9 | STRK/USD | 0.03864 | 44.41 | -0.82% | 4.00x | MODERATE 47/100 | HIGH 67/100 | Watch |
+| 10 | TRX/USD | 0.278098 | 43.49 | +0.14% | 1.34x | MODERATE 57/100 | HIGH 60/100 | Watch |
+| 11 | SUI/USD | 0.5804 | 43.34 | +0.05% | 1.09x | MODERATE 47/100 | HIGH 62/100 | Watch |
+| 12 | ADA/USD | 0.124116 | 32.75 | +0.09% | 0.20x | WEAK 36/100 | VERY_HIGH 70/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | TAO/USD ⭐ | 155.7462 | 93.58 | +1.48% | 2.51x | 6559 | STRONG 100/100 | HIGH 55/100 | Consider small entry |
-| 2 | HYPE/USD ⭐ | 62.33 | 66.24 | +0.70% | 1.35x | 10237 | STRONG 88/100 | HIGH 55/100 | Watch |
+| 1 | TAO/USD ⭐ | 158.4709 | 95.58 | +1.14% | 3.86x | 6907 | STRONG 100/100 | HIGH 61/100 | Consider small entry |
 
-**Same-run overlap:** TAO/USD, HYPE/USD
+**Same-run overlap:** TAO/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
