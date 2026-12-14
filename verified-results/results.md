@@ -2,31 +2,35 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-14T22:48:09.100773+00:00
+**UTC as-of:** 2026-12-14T22:57:46.801425+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/49411911288
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/49413713645
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 8cbbf1258b6d849b551dc88e1a4cff8d25dbae2a (atomic ledger/results publication)
-**Ledger generation:** 4169 (remote push/readback verified)
+**Previous ledger commit:** e075184a0dee5cf0554006a6ecc0b8a31ee35d77 (atomic ledger/results publication)
+**Ledger generation:** 4170 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 4s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 621; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 603; valid market observations: 602; OHLC screened: 12.
+**Freshness:** Kraken public ticker client-observed, max quote age 5s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 621; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 603; valid market observations: 602; OHLC screened: 17.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | STRK/USD | 0.04129 | 92.778 | 78.639 | +7.50% | +0.62% | 2.10x | 19.4 | 2026-12-14T22:48:04.612240+00:00 | Not calibrated | STRONG 96/100 | HIGH 61/100 | Consider small entry | WATCH |
-| 2 | TRX/USD | 0.277408 | 47.110 | 40.445 | +0.44% | -0.11% | 1.72x | 1.2 | 2026-12-14T22:48:04.612240+00:00 | Not calibrated | WEAK 44/100 | HIGH 61/100 | Watch | WATCH |
-| 3 | CAP/USD | 0.129641 | 33.514 | 35.547 | +1.24% | -0.26% | 0.93x | 21.0 | 2026-12-14T22:48:04.612240+00:00 | Not calibrated | WEAK 12/100 | VERY_HIGH 80/100 | Do nothing | WATCH |
+| 1 | STRK/USD | 0.04117 | 89.049 | 80.023 | +7.19% | -1.19% | 2.72x | 17.0 | 2026-12-14T22:57:42.087492+00:00 | Not calibrated | STRONG 70/100 | VERY_HIGH 71/100 | Watch | WATCH |
+| 2 | CRO/USD | 0.03536 | 61.597 | 62.531 | +7.25% | -1.40% | 1.60x | 31.0 | 2026-12-14T22:57:42.087492+00:00 | Not calibrated | WEAK 41/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
+| 3 | FIGHT/USD | 0.04088 | 58.623 | 60.584 | +8.09% | +0.39% | 0.61x | 36.8 | 2026-12-14T22:57:42.087492+00:00 | Not calibrated | WEAK 44/100 | EXTREME 87/100 | Do nothing | WATCH |
+| 4 | TRX/USD | 0.277413 | 55.327 | 40.720 | +0.44% | -0.08% | 10.05x | 0.7 | 2026-12-14T22:57:42.087492+00:00 | Not calibrated | MODERATE 58/100 | HIGH 61/100 | Watch | WATCH |
+| 5 | CAP/USD | 0.129256 | 35.038 | 40.770 | +0.93% | +0.25% | 0.30x | 6.1 | 2026-12-14T22:57:42.087492+00:00 | Not calibrated | MODERATE 48/100 | VERY_HIGH 70/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | STRK/USD | 78.639 | 0.04129 | +0.62% | 2.10x |
-| 2 | TRX/USD | 40.445 | 0.277408 | -0.11% | 1.72x |
-| 3 | CAP/USD | 35.547 | 0.129641 | -0.26% | 0.93x |
+| 1 | STRK/USD | 80.023 | 0.04117 | -1.19% | 2.72x |
+| 2 | CRO/USD | 62.531 | 0.03536 | -1.40% | 1.60x |
+| 3 | FIGHT/USD | 60.584 | 0.04088 | +0.39% | 0.61x |
+| 4 | CAP/USD | 40.770 | 0.129256 | +0.25% | 0.30x |
+| 5 | TRX/USD | 40.720 | 0.277413 | -0.08% | 10.05x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -42,15 +46,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 4169; predictions: 40088; observations: 2522084.
-- Matured sampled outcomes across 1/6/24/48h: 119461; gap abstentions: 36561. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 4170; predictions: 40093; observations: 2522686.
+- Matured sampled outcomes across 1/6/24/48h: 119504; gap abstentions: 36561. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 975 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 9; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 12; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -59,22 +63,24 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 49411911288 · **Generation:** 4169 · **Legacy run:** 49411911288
-**Main quote time:** 2026-12-14T22:48:09.100773+00:00 · **Legacy report time:** 2026-12-14T22:48:31.874966+00:00
+**Writer:** 49413713645 · **Generation:** 4170 · **Legacy run:** 49413713645
+**Main quote time:** 2026-12-14T22:57:46.801425+00:00 · **Legacy report time:** 2026-12-14T22:58:16.426566+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | STRK/USD ⭐ | 0.04129 | 92.78 | +0.62% | 2.10x | STRONG 100/100 | HIGH 61/100 | Consider small entry |
-| 2 | TRX/USD | 0.277408 | 47.11 | -0.11% | 1.72x | WEAK 44/100 | HIGH 61/100 | Watch |
-| 3 | CAP/USD | 0.129641 | 33.51 | -0.26% | 0.93x | WEAK 12/100 | VERY_HIGH 80/100 | Do nothing |
+| 1 | STRK/USD | 0.04117 | 89.05 | -1.19% | 2.72x | STRONG 70/100 | VERY_HIGH 71/100 | Watch |
+| 2 | CRO/USD | 0.03536 | 61.60 | -1.40% | 1.60x | WEAK 41/100 | VERY_HIGH 82/100 | Do nothing |
+| 3 | FIGHT/USD | 0.04088 | 58.62 | +0.39% | 0.61x | WEAK 44/100 | EXTREME 87/100 | Do nothing |
+| 4 | TRX/USD | 0.277413 | 55.33 | -0.08% | 10.05x | MODERATE 58/100 | HIGH 61/100 | Watch |
+| 5 | CAP/USD | 0.129256 | 35.04 | +0.25% | 0.30x | MODERATE 48/100 | VERY_HIGH 70/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | STRK/USD ⭐ | 0.04134 | 84.29 | +0.62% | 2.10x | 6628 | STRONG 97/100 | HIGH 67/100 | Consider small entry |
+| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
 
-**Same-run overlap:** STRK/USD
+**Same-run overlap:** None
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
