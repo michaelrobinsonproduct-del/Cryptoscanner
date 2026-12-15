@@ -2,49 +2,49 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-15T04:48:04.983910+00:00
+**UTC as-of:** 2026-12-15T04:57:17.471439+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/49465430488
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/49466738015
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 62cfdf542cf4f9b920168dd8ffa4504df6e0be02 (atomic ledger/results publication)
-**Ledger generation:** 4206 (remote push/readback verified)
+**Previous ledger commit:** 0e9e79b28631f76e0df82c9e7adf5893bdb02c53 (atomic ledger/results publication)
+**Ledger generation:** 4207 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 7s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 621; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 603; valid market observations: 602; OHLC screened: 23.
+**Kraken online /USD pairs:** 621; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 603; valid market observations: 602; OHLC screened: 24.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | MON/USD | 0.0077 | 91.081 | 77.569 | +5.91% | +1.71% | 1.50x | 13.0 | 2026-12-15T04:47:58.409055+00:00 | Not calibrated | STRONG 86/100 | HIGH 61/100 | Watch | WATCH |
-| 2 | INJ/USD | 4.827 | 81.102 | 66.034 | +4.41% | +0.94% | 2.04x | 10.4 | 2026-12-15T04:47:58.409055+00:00 | Not calibrated | STRONG 91/100 | HIGH 61/100 | Consider small entry | WATCH |
-| 3 | QNT/USD | 114.79 | 77.081 | 61.721 | +3.24% | +1.11% | 1.98x | 8.7 | 2026-12-15T04:47:58.409055+00:00 | Not calibrated | STRONG 84/100 | HIGH 55/100 | Consider small entry | WATCH |
-| 4 | ALGO/USD | 0.09291 | 65.854 | 52.253 | +2.10% | +0.10% | 2.31x | 11.8 | 2026-12-15T04:47:58.409055+00:00 | Not calibrated | STRONG 73/100 | HIGH 61/100 | Watch | WATCH |
-| 5 | NIGHT/USD | 0.03472 | 63.708 | 52.284 | +0.90% | -0.72% | 2.81x | 2.9 | 2026-12-15T04:47:58.409055+00:00 | Not calibrated | MODERATE 62/100 | HIGH 61/100 | Watch | WATCH |
-| 6 | SENT/USD | 0.022924 | 59.006 | 40.266 | +1.93% | +0.75% | 4.12x | 8.3 | 2026-12-15T04:47:58.409055+00:00 | Not calibrated | STRONG 85/100 | HIGH 67/100 | Watch | WATCH |
-| 7 | XAUT/USD | 3677.8 | 53.948 | 38.798 | +0.84% | +0.03% | 3.69x | 0.3 | 2026-12-15T04:47:58.409055+00:00 | Not calibrated | STRONG 72/100 | HIGH 60/100 | Watch | WATCH |
-| 8 | ENA/USD | 0.1004 | 48.440 | 44.364 | +0.90% | +0.50% | 1.16x | 10.0 | 2026-12-15T04:47:58.409055+00:00 | Not calibrated | MODERATE 59/100 | HIGH 62/100 | Watch | WATCH |
-| 9 | TIA/USD | 0.2308 | 45.492 | 46.248 | +2.31% | +0.83% | 0.51x | 4.3 | 2026-12-15T04:47:58.409055+00:00 | Not calibrated | MODERATE 53/100 | VERY_HIGH 75/100 | Watch | WATCH |
-| 10 | XMR/USD | 354.7 | 44.630 | 47.773 | +0.42% | +0.45% | 0.46x | 20.3 | 2026-12-15T04:47:58.409055+00:00 | Not calibrated | WEAK 42/100 | VERY_HIGH 82/100 | Watch | WATCH |
-| 11 | ICNT/USD | 0.4458 | 44.501 | 42.162 | +2.20% | -0.42% | 1.45x | 20.2 | 2026-12-15T04:47:58.409055+00:00 | Not calibrated | WEAK 32/100 | VERY_HIGH 73/100 | Do nothing | WATCH |
-| 12 | ARB/USD | 0.0974 | 36.409 | 36.063 | +0.52% | +0.31% | 0.88x | 10.3 | 2026-12-15T04:47:58.409055+00:00 | Not calibrated | WEAK 43/100 | HIGH 68/100 | Watch | WATCH |
+| 1 | QNT/USD | 115.03 | 76.392 | 63.435 | +3.45% | -0.41% | 2.91x | 8.7 | 2026-12-15T04:57:10.212511+00:00 | Not calibrated | MODERATE 68/100 | HIGH 61/100 | Watch | WATCH |
+| 2 | NEAR/USD | 2.3024 | 73.802 | 53.165 | +0.30% | +1.18% | 2.48x | 7.8 | 2026-12-15T04:57:10.212511+00:00 | Not calibrated | STRONG 92/100 | HIGH 55/100 | Consider small entry | WATCH |
+| 3 | MON/USD | 0.00775 | 72.069 | 74.605 | +6.60% | +0.13% | 0.68x | 25.8 | 2026-12-15T04:57:10.212511+00:00 | Not calibrated | MODERATE 46/100 | VERY_HIGH 82/100 | Watch | WATCH |
+| 4 | ALGO/USD | 0.09331 | 71.988 | 55.966 | +2.54% | +0.20% | 3.58x | 10.7 | 2026-12-15T04:57:10.212511+00:00 | Not calibrated | STRONG 86/100 | HIGH 61/100 | Consider small entry | WATCH |
+| 5 | NIGHT/USD | 0.0348 | 69.466 | 53.927 | +1.13% | +0.17% | 2.47x | 2.9 | 2026-12-15T04:57:10.212511+00:00 | Not calibrated | STRONG 80/100 | HIGH 55/100 | Watch | WATCH |
+| 6 | SAPIEN/USD | 0.04132 | 66.404 | 69.989 | +7.55% | +0.83% | 0.23x | 14.6 | 2026-12-15T04:57:10.212511+00:00 | Not calibrated | MODERATE 58/100 | VERY_HIGH 81/100 | Watch | WATCH |
+| 7 | ADA/USD | 0.1181 | 59.791 | 43.537 | +0.34% | +0.25% | 2.50x | 6.0 | 2026-12-15T04:57:10.212511+00:00 | Not calibrated | STRONG 85/100 | HIGH 55/100 | Watch | WATCH |
+| 8 | XAUT/USD | 3681.2 | 54.795 | 39.455 | +0.94% | +0.07% | 7.83x | 0.3 | 2026-12-15T04:57:10.212511+00:00 | Not calibrated | STRONG 72/100 | HIGH 60/100 | Watch | WATCH |
+| 9 | TIA/USD | 0.2329 | 53.979 | 48.511 | +3.24% | +0.96% | 1.07x | 12.9 | 2026-12-15T04:57:10.212511+00:00 | Not calibrated | MODERATE 57/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 10 | DOT/USD | 0.5461 | 52.239 | 39.438 | +0.91% | +0.68% | 1.94x | 1.8 | 2026-12-15T04:57:10.212511+00:00 | Not calibrated | STRONG 71/100 | HIGH 60/100 | Watch | WATCH |
+| 11 | ZEC/USD | 635.49 | 50.741 | 54.318 | +0.44% | +0.76% | 0.26x | 7.6 | 2026-12-15T04:57:10.212511+00:00 | Not calibrated | MODERATE 55/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 12 | TAO/USD | 144.8004 | 50.468 | 51.437 | +0.32% | +0.04% | 0.88x | 11.6 | 2026-12-15T04:57:10.212511+00:00 | Not calibrated | WEAK 40/100 | HIGH 68/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | MON/USD | 77.569 | 0.0077 | +1.71% | 1.50x |
-| 2 | INJ/USD | 66.034 | 4.827 | +0.94% | 2.04x |
-| 3 | QNT/USD | 61.721 | 114.79 | +1.11% | 1.98x |
-| 4 | NIGHT/USD | 52.284 | 0.03472 | -0.72% | 2.81x |
-| 5 | ALGO/USD | 52.253 | 0.09291 | +0.10% | 2.31x |
-| 6 | XMR/USD | 47.773 | 354.7 | +0.45% | 0.46x |
-| 7 | TIA/USD | 46.248 | 0.2308 | +0.83% | 0.51x |
-| 8 | ENA/USD | 44.364 | 0.1004 | +0.50% | 1.16x |
-| 9 | ICNT/USD | 42.162 | 0.4458 | -0.42% | 1.45x |
-| 10 | SENT/USD | 40.266 | 0.022924 | +0.75% | 4.12x |
-| 11 | XAUT/USD | 38.798 | 3677.8 | +0.03% | 3.69x |
-| 12 | ARB/USD | 36.063 | 0.0974 | +0.31% | 0.88x |
+| 1 | MON/USD | 74.605 | 0.00775 | +0.13% | 0.68x |
+| 2 | SAPIEN/USD | 69.989 | 0.04132 | +0.83% | 0.23x |
+| 3 | QNT/USD | 63.435 | 115.03 | -0.41% | 2.91x |
+| 4 | ALGO/USD | 55.966 | 0.09331 | +0.20% | 3.58x |
+| 5 | ZEC/USD | 54.318 | 635.49 | +0.76% | 0.26x |
+| 6 | NIGHT/USD | 53.927 | 0.0348 | +0.17% | 2.47x |
+| 7 | NEAR/USD | 53.165 | 2.3024 | +1.18% | 2.48x |
+| 8 | TAO/USD | 51.437 | 144.8004 | +0.04% | 0.88x |
+| 9 | TIA/USD | 48.511 | 0.2329 | +0.96% | 1.07x |
+| 10 | ADA/USD | 43.537 | 0.1181 | +0.25% | 2.50x |
+| 11 | XAUT/USD | 39.455 | 3681.2 | +0.07% | 7.83x |
+| 12 | DOT/USD | 39.438 | 0.5461 | +0.68% | 1.94x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -60,15 +60,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 4206; predictions: 40412; observations: 2544358.
-- Matured sampled outcomes across 1/6/24/48h: 120642; gap abstentions: 36561. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 4207; predictions: 40424; observations: 2544960.
+- Matured sampled outcomes across 1/6/24/48h: 120669; gap abstentions: 36561. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 979 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 11; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 7; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -77,35 +77,37 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 49465430488 · **Generation:** 4206 · **Legacy run:** 49465430488
-**Main quote time:** 2026-12-15T04:48:04.983910+00:00 · **Legacy report time:** 2026-12-15T04:48:35.178631+00:00
+**Writer:** 49466738015 · **Generation:** 4207 · **Legacy run:** 49466738015
+**Main quote time:** 2026-12-15T04:57:17.471439+00:00 · **Legacy report time:** 2026-12-15T04:57:37.909466+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | MON/USD ⭐ | 0.0077 | 91.08 | +1.71% | 1.50x | STRONG 96/100 | HIGH 61/100 | Watch |
-| 2 | INJ/USD ⭐ | 4.827 | 81.10 | +0.94% | 2.04x | STRONG 100/100 | HIGH 61/100 | Consider small entry |
-| 3 | QNT/USD ⭐ | 114.79 | 77.08 | +1.11% | 1.98x | STRONG 94/100 | HIGH 55/100 | Consider small entry |
-| 4 | ALGO/USD ⭐ | 0.09291 | 65.85 | +0.10% | 2.31x | STRONG 83/100 | HIGH 61/100 | Watch |
-| 5 | NIGHT/USD | 0.03472 | 63.71 | -0.72% | 2.81x | MODERATE 62/100 | HIGH 61/100 | Watch |
-| 6 | SENT/USD ⭐ | 0.022924 | 59.01 | +0.75% | 4.12x | STRONG 95/100 | HIGH 67/100 | Consider small entry |
-| 7 | XAUT/USD | 3677.8 | 53.95 | +0.03% | 3.69x | STRONG 72/100 | HIGH 60/100 | Watch |
-| 8 | ENA/USD | 0.1004 | 48.44 | +0.50% | 1.16x | MODERATE 59/100 | HIGH 62/100 | Watch |
-| 9 | TIA/USD | 0.2308 | 45.49 | +0.83% | 0.51x | MODERATE 53/100 | VERY_HIGH 75/100 | Watch |
-| 10 | XMR/USD | 354.7 | 44.63 | +0.45% | 0.46x | WEAK 42/100 | VERY_HIGH 82/100 | Watch |
-| 11 | ICNT/USD | 0.4458 | 44.50 | -0.42% | 1.45x | WEAK 32/100 | VERY_HIGH 73/100 | Do nothing |
-| 12 | ARB/USD | 0.0974 | 36.41 | +0.31% | 0.88x | WEAK 43/100 | HIGH 68/100 | Watch |
+| 1 | QNT/USD | 115.03 | 76.39 | -0.41% | 2.91x | MODERATE 68/100 | HIGH 61/100 | Watch |
+| 2 | NEAR/USD ⭐ | 2.3024 | 73.80 | +1.18% | 2.48x | STRONG 100/100 | HIGH 55/100 | Consider small entry |
+| 3 | MON/USD | 0.00775 | 72.07 | +0.13% | 0.68x | MODERATE 46/100 | VERY_HIGH 82/100 | Watch |
+| 4 | ALGO/USD ⭐ | 0.09331 | 71.99 | +0.20% | 3.58x | STRONG 96/100 | HIGH 61/100 | Consider small entry |
+| 5 | NIGHT/USD ⭐ | 0.0348 | 69.47 | +0.17% | 2.47x | STRONG 90/100 | HIGH 55/100 | Watch |
+| 6 | SAPIEN/USD | 0.04132 | 66.40 | +0.83% | 0.23x | MODERATE 58/100 | VERY_HIGH 81/100 | Watch |
+| 7 | ADA/USD | 0.1181 | 59.79 | +0.25% | 2.50x | STRONG 85/100 | HIGH 55/100 | Watch |
+| 8 | XAUT/USD | 3681.2 | 54.80 | +0.07% | 7.83x | STRONG 72/100 | HIGH 60/100 | Watch |
+| 9 | TIA/USD ⭐ | 0.2329 | 53.98 | +0.96% | 1.07x | MODERATE 67/100 | VERY_HIGH 73/100 | Watch |
+| 10 | DOT/USD ⭐ | 0.5461 | 52.24 | +0.68% | 1.94x | STRONG 81/100 | HIGH 60/100 | Consider small entry |
+| 11 | ZEC/USD | 635.49 | 50.74 | +0.76% | 0.26x | MODERATE 55/100 | VERY_HIGH 70/100 | Watch |
+| 12 | TAO/USD | 144.8004 | 50.47 | +0.04% | 0.88x | WEAK 40/100 | HIGH 68/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | MON/USD ⭐ | 0.0077 | 84.72 | +1.71% | 1.50x | 7624 | STRONG 92/100 | HIGH 61/100 | Watch |
-| 2 | INJ/USD ⭐ | 4.827 | 83.17 | +0.94% | 2.04x | 4479 | STRONG 100/100 | HIGH 61/100 | Consider small entry |
-| 3 | QNT/USD ⭐ | 114.79 | 78.94 | +1.11% | 1.98x | 5880 | STRONG 94/100 | HIGH 55/100 | Consider small entry |
-| 4 | ALGO/USD ⭐ | 0.09291 | 60.81 | +0.10% | 2.31x | 6671 | STRONG 85/100 | HIGH 55/100 | Watch |
-| 5 | SENT/USD ⭐ | 0.02288 | 53.59 | +0.75% | 4.12x | 4058 | STRONG 92/100 | HIGH 67/100 | Consider small entry |
+| 1 | ICNT/USD | 0.4489 | 69.72 | +0.22% | 3.47x | 6650 | STRONG 85/100 | HIGH 61/100 | Watch |
+| 2 | ALGO/USD ⭐ | 0.09331 | 69.21 | +0.20% | 3.58x | 6702 | STRONG 100/100 | HIGH 55/100 | Consider small entry |
+| 3 | TIA/USD ⭐ | 0.2325 | 66.87 | +0.96% | 1.07x | 2310 | STRONG 78/100 | HIGH 67/100 | Watch |
+| 4 | NIGHT/USD ⭐ | 0.0348 | 61.70 | +0.17% | 2.47x | 19477 | STRONG 86/100 | HIGH 55/100 | Watch |
+| 5 | ENA/USD | 0.1013 | 59.31 | +0.30% | 2.71x | 3296 | STRONG 85/100 | HIGH 55/100 | Watch |
+| 6 | NEAR/USD ⭐ | 2.3042 | 58.12 | +1.18% | 2.48x | 22413 | STRONG 94/100 | HIGH 55/100 | Consider small entry |
+| 7 | DOT/USD ⭐ | 0.5461 | 52.42 | +0.68% | 1.94x | 10228 | STRONG 81/100 | HIGH 60/100 | Consider small entry |
 
-**Same-run overlap:** MON/USD, INJ/USD, QNT/USD, ALGO/USD, SENT/USD
+**Same-run overlap:** NEAR/USD, ALGO/USD, NIGHT/USD, TIA/USD, DOT/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
