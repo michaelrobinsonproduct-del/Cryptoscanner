@@ -2,49 +2,49 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-16T23:00:35.817550+00:00
+**UTC as-of:** 2026-12-16T23:14:58.191207+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/49925820113
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/49928524923
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 063915646e12a9fd6bac24ae7cfd7466f90cb8d2 (atomic ledger/results publication)
-**Ledger generation:** 4431 (remote push/readback verified)
+**Previous ledger commit:** 906caca09b27ab30482e294bae9c6886c06c1328 (atomic ledger/results publication)
+**Ledger generation:** 4432 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 9s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Freshness:** Kraken public ticker client-observed, max quote age 7s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 623; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 605; valid market observations: 601; OHLC screened: 24.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | ZEC/USD | 641.27 | 94.210 | 80.897 | +3.93% | -0.34% | 4.71x | 3.3 | 2026-12-16T23:00:26.670860+00:00 | Not calibrated | STRONG 77/100 | HIGH 61/100 | Watch | WATCH |
-| 2 | VVV/USD | 24.622 | 89.374 | 90.707 | +6.97% | +0.11% | 0.81x | 6.5 | 2026-12-16T23:00:26.670860+00:00 | Not calibrated | MODERATE 65/100 | HIGH 62/100 | Watch | WATCH |
-| 3 | PIEVERSE/USD | 4.7568 | 87.249 | 72.984 | +8.18% | +0.74% | 2.06x | 9.5 | 2026-12-16T23:00:26.670860+00:00 | Not calibrated | STRONG 99/100 | HIGH 60/100 | Consider small entry | WATCH |
-| 4 | ENA/USD | 0.1006 | 83.207 | 70.633 | +4.36% | +0.00% | 2.26x | 10.0 | 2026-12-16T23:00:26.670860+00:00 | Not calibrated | STRONG 87/100 | HIGH 55/100 | Watch | WATCH |
-| 5 | PEPE/USD | 3.602e-06 | 76.351 | 72.525 | +4.19% | +0.22% | 1.27x | 2.8 | 2026-12-16T23:00:26.670860+00:00 | Not calibrated | STRONG 73/100 | HIGH 55/100 | Watch | WATCH |
-| 6 | TAO/USD | 150.0112 | 74.597 | 76.329 | +3.88% | +0.38% | 0.64x | 11.6 | 2026-12-16T23:00:26.670860+00:00 | Not calibrated | MODERATE 62/100 | VERY_HIGH 76/100 | Watch | WATCH |
-| 7 | RIVER/USD | 0.8721 | 74.288 | 65.149 | +5.58% | +0.51% | 1.66x | 12.7 | 2026-12-16T23:00:26.670860+00:00 | Not calibrated | STRONG 77/100 | HIGH 66/100 | Consider small entry | WATCH |
-| 8 | FARTCOIN/USD | 0.06494 | 74.230 | 76.624 | +11.66% | +0.65% | 0.44x | 12.3 | 2026-12-16T23:00:26.670860+00:00 | Not calibrated | MODERATE 62/100 | VERY_HIGH 76/100 | Watch | WATCH |
-| 9 | LIGHTER/USD | 2.3 | 70.454 | 70.369 | +6.88% | -0.30% | 1.16x | 17.4 | 2026-12-16T23:00:26.670860+00:00 | Not calibrated | WEAK 40/100 | VERY_HIGH 79/100 | Watch | WATCH |
-| 10 | TRX/USD | 0.280556 | 61.470 | 45.311 | +0.65% | +0.23% | 3.32x | 2.0 | 2026-12-16T23:00:26.670860+00:00 | Not calibrated | STRONG 86/100 | HIGH 55/100 | Watch | WATCH |
-| 11 | HYPE/USD | 63.1 | 60.395 | 65.490 | +1.73% | +0.29% | 0.35x | 3.2 | 2026-12-16T23:00:26.670860+00:00 | Not calibrated | MODERATE 60/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 12 | AVAX/USD | 5.659 | 56.260 | 59.484 | +3.08% | +0.12% | 0.62x | 5.3 | 2026-12-16T23:00:26.670860+00:00 | Not calibrated | MODERATE 48/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 1 | VVV/USD | 24.658 | 89.260 | 89.240 | +7.12% | -0.09% | 1.05x | 8.5 | 2026-12-16T23:14:50.945500+00:00 | Not calibrated | MODERATE 55/100 | HIGH 68/100 | Watch | WATCH |
+| 2 | RIVER/USD | 0.879 | 89.049 | 67.105 | +6.42% | +1.39% | 2.87x | 20.5 | 2026-12-16T23:14:50.945500+00:00 | Not calibrated | STRONG 90/100 | VERY_HIGH 72/100 | Watch | WATCH |
+| 3 | ENA/USD | 0.1009 | 84.908 | 67.914 | +4.67% | +0.40% | 3.48x | 19.8 | 2026-12-16T23:14:50.945500+00:00 | Not calibrated | STRONG 92/100 | HIGH 61/100 | Consider small entry | WATCH |
+| 4 | ZEC/USD | 644.75 | 80.906 | 85.397 | +4.50% | +0.20% | 0.45x | 2.2 | 2026-12-16T23:14:50.945500+00:00 | Not calibrated | STRONG 70/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 5 | HYPE/USD | 62.91 | 79.612 | 64.135 | +1.42% | +0.10% | 3.41x | 1.6 | 2026-12-16T23:14:50.945500+00:00 | Not calibrated | STRONG 85/100 | HIGH 55/100 | Watch | WATCH |
+| 6 | PEPE/USD | 3.6e-06 | 77.309 | 72.083 | +4.14% | +0.08% | 1.48x | 2.8 | 2026-12-16T23:14:50.945500+00:00 | Not calibrated | STRONG 74/100 | HIGH 55/100 | Watch | WATCH |
+| 7 | TAO/USD | 150.2656 | 75.750 | 78.391 | +4.05% | +0.71% | 0.38x | 10.0 | 2026-12-16T23:14:50.945500+00:00 | Not calibrated | MODERATE 68/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 8 | LIGHTER/USD | 2.301 | 62.090 | 66.015 | +6.92% | +0.52% | 0.35x | 26.1 | 2026-12-16T23:14:50.945500+00:00 | Not calibrated | MODERATE 51/100 | EXTREME 87/100 | Do nothing | WATCH |
+| 9 | FARTCOIN/USD | 0.06255 | 59.126 | 67.407 | +7.55% | -0.51% | 0.43x | 31.9 | 2026-12-16T23:14:50.945500+00:00 | Not calibrated | WEAK 25/100 | EXTREME 88/100 | Do nothing | WATCH |
+| 10 | AVAX/USD | 5.652 | 58.344 | 60.177 | +2.95% | +0.37% | 0.63x | 1.8 | 2026-12-16T23:14:50.945500+00:00 | Not calibrated | MODERATE 59/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 11 | TRX/USD | 0.2797 | 50.098 | 44.380 | +0.34% | -0.13% | 1.64x | 0.0 | 2026-12-16T23:14:50.945500+00:00 | Not calibrated | MODERATE 45/100 | HIGH 61/100 | Watch | WATCH |
+| 12 | UNI/USD | 3.8238 | 42.614 | 41.385 | +0.76% | +0.42% | 0.91x | 3.7 | 2026-12-16T23:14:50.945500+00:00 | Not calibrated | MODERATE 51/100 | HIGH 62/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | VVV/USD | 90.707 | 24.622 | +0.11% | 0.81x |
-| 2 | ZEC/USD | 80.897 | 641.27 | -0.34% | 4.71x |
-| 3 | FARTCOIN/USD | 76.624 | 0.06494 | +0.65% | 0.44x |
-| 4 | TAO/USD | 76.329 | 150.0112 | +0.38% | 0.64x |
-| 5 | PIEVERSE/USD | 72.984 | 4.7568 | +0.74% | 2.06x |
-| 6 | PEPE/USD | 72.525 | 3.602e-06 | +0.22% | 1.27x |
-| 7 | ENA/USD | 70.633 | 0.1006 | +0.00% | 2.26x |
-| 8 | LIGHTER/USD | 70.369 | 2.3 | -0.30% | 1.16x |
-| 9 | HYPE/USD | 65.490 | 63.1 | +0.29% | 0.35x |
-| 10 | RIVER/USD | 65.149 | 0.8721 | +0.51% | 1.66x |
-| 11 | AVAX/USD | 59.484 | 5.659 | +0.12% | 0.62x |
-| 12 | TRX/USD | 45.311 | 0.280556 | +0.23% | 3.32x |
+| 1 | VVV/USD | 89.240 | 24.658 | -0.09% | 1.05x |
+| 2 | ZEC/USD | 85.397 | 644.75 | +0.20% | 0.45x |
+| 3 | TAO/USD | 78.391 | 150.2656 | +0.71% | 0.38x |
+| 4 | PEPE/USD | 72.083 | 3.6e-06 | +0.08% | 1.48x |
+| 5 | ENA/USD | 67.914 | 0.1009 | +0.40% | 3.48x |
+| 6 | FARTCOIN/USD | 67.407 | 0.06255 | -0.51% | 0.43x |
+| 7 | RIVER/USD | 67.105 | 0.879 | +1.39% | 2.87x |
+| 8 | LIGHTER/USD | 66.015 | 2.301 | +0.52% | 0.35x |
+| 9 | HYPE/USD | 64.135 | 62.91 | +0.10% | 3.41x |
+| 10 | AVAX/USD | 60.177 | 5.652 | +0.37% | 0.63x |
+| 11 | TRX/USD | 44.380 | 0.2797 | -0.13% | 1.64x |
+| 12 | UNI/USD | 41.385 | 3.8238 | +0.42% | 0.91x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -60,15 +60,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 4431; predictions: 43053; observations: 2678684.
-- Matured sampled outcomes across 1/6/24/48h: 126775; gap abstentions: 40438. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 4432; predictions: 43065; observations: 2679285.
+- Matured sampled outcomes across 1/6/24/48h: 126811; gap abstentions: 40448. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 982 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 8; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 9; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -77,33 +77,33 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 49925820113 · **Generation:** 4431 · **Legacy run:** 49925820113
-**Main quote time:** 2026-12-16T23:00:35.817550+00:00 · **Legacy report time:** 2026-12-16T23:01:14.130792+00:00
+**Writer:** 49928524923 · **Generation:** 4432 · **Legacy run:** 49928524923
+**Main quote time:** 2026-12-16T23:14:58.191207+00:00 · **Legacy report time:** 2026-12-16T23:15:28.830232+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | ZEC/USD | 641.27 | 94.21 | -0.34% | 4.71x | STRONG 77/100 | HIGH 61/100 | Watch |
-| 2 | VVV/USD | 24.622 | 89.37 | +0.11% | 0.81x | MODERATE 65/100 | HIGH 62/100 | Watch |
-| 3 | PIEVERSE/USD ⭐ | 4.7568 | 87.25 | +0.74% | 2.06x | STRONG 100/100 | HIGH 60/100 | Consider small entry |
-| 4 | ENA/USD | 0.1006 | 83.21 | +0.00% | 2.26x | STRONG 87/100 | HIGH 55/100 | Watch |
-| 5 | PEPE/USD ⭐ | 3.602e-06 | 76.35 | +0.22% | 1.27x | STRONG 83/100 | HIGH 55/100 | Watch |
-| 6 | TAO/USD | 150.0112 | 74.60 | +0.38% | 0.64x | MODERATE 62/100 | VERY_HIGH 76/100 | Watch |
-| 7 | RIVER/USD ⭐ | 0.8721 | 74.29 | +0.51% | 1.66x | STRONG 87/100 | HIGH 66/100 | Consider small entry |
-| 8 | FARTCOIN/USD | 0.06494 | 74.23 | +0.65% | 0.44x | MODERATE 62/100 | VERY_HIGH 76/100 | Watch |
-| 9 | LIGHTER/USD | 2.3 | 70.45 | -0.30% | 1.16x | WEAK 40/100 | VERY_HIGH 79/100 | Watch |
-| 10 | TRX/USD | 0.280556 | 61.47 | +0.23% | 3.32x | STRONG 86/100 | HIGH 55/100 | Watch |
-| 11 | HYPE/USD | 63.1 | 60.40 | +0.29% | 0.35x | MODERATE 60/100 | VERY_HIGH 70/100 | Watch |
-| 12 | AVAX/USD | 5.659 | 56.26 | +0.12% | 0.62x | MODERATE 48/100 | VERY_HIGH 70/100 | Watch |
+| 1 | VVV/USD ⭐ | 24.658 | 89.26 | -0.09% | 1.05x | MODERATE 65/100 | HIGH 68/100 | Watch |
+| 2 | RIVER/USD ⭐ | 0.879 | 89.05 | +1.39% | 2.87x | STRONG 100/100 | VERY_HIGH 72/100 | Watch |
+| 3 | ENA/USD ⭐ | 0.1009 | 84.91 | +0.40% | 3.48x | STRONG 100/100 | HIGH 61/100 | Consider small entry |
+| 4 | ZEC/USD | 644.75 | 80.91 | +0.20% | 0.45x | STRONG 70/100 | VERY_HIGH 70/100 | Watch |
+| 5 | HYPE/USD | 62.91 | 79.61 | +0.10% | 3.41x | STRONG 85/100 | HIGH 55/100 | Watch |
+| 6 | PEPE/USD | 3.6e-06 | 77.31 | +0.08% | 1.48x | STRONG 74/100 | HIGH 55/100 | Watch |
+| 7 | TAO/USD | 150.2656 | 75.75 | +0.71% | 0.38x | MODERATE 68/100 | VERY_HIGH 70/100 | Watch |
+| 8 | LIGHTER/USD | 2.301 | 62.09 | +0.52% | 0.35x | MODERATE 51/100 | EXTREME 87/100 | Do nothing |
+| 9 | FARTCOIN/USD | 0.06255 | 59.13 | -0.51% | 0.43x | WEAK 25/100 | EXTREME 88/100 | Do nothing |
+| 10 | AVAX/USD | 5.652 | 58.34 | +0.37% | 0.63x | MODERATE 59/100 | VERY_HIGH 70/100 | Watch |
+| 11 | TRX/USD | 0.2797 | 50.10 | -0.13% | 1.64x | MODERATE 45/100 | HIGH 61/100 | Watch |
+| 12 | UNI/USD | 3.8238 | 42.61 | +0.42% | 0.91x | MODERATE 51/100 | HIGH 62/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | PEPE/USD ⭐ | 3.602e-06 | 89.92 | +0.22% | 1.27x | 4703 | STRONG 90/100 | HIGH 55/100 | Watch |
-| 2 | PIEVERSE/USD ⭐ | 4.7311 | 75.07 | +0.74% | 2.06x | 2280 | STRONG 88/100 | VERY_HIGH 72/100 | Watch |
-| 3 | RIVER/USD ⭐ | 0.8721 | 71.93 | +0.51% | 1.66x | 2199 | STRONG 86/100 | HIGH 66/100 | Consider small entry |
+| 1 | ENA/USD ⭐ | 0.101 | 87.99 | +0.30% | 3.42x | 5223 | STRONG 100/100 | HIGH 55/100 | Consider small entry |
+| 2 | VVV/USD ⭐ | 24.592 | 84.14 | +0.15% | 1.37x | 11070 | STRONG 87/100 | HIGH 55/100 | Watch |
+| 3 | RIVER/USD ⭐ | 0.8815 | 76.61 | +0.79% | 2.62x | 2195 | STRONG 98/100 | HIGH 66/100 | Consider small entry |
 
-**Same-run overlap:** PIEVERSE/USD, PEPE/USD, RIVER/USD
+**Same-run overlap:** VVV/USD, RIVER/USD, ENA/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
