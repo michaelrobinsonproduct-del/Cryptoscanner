@@ -2,49 +2,49 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-16T18:57:02.536735+00:00
+**UTC as-of:** 2026-12-16T19:09:28.257041+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/49876595733
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/49879756400
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** b6afbd72cd2045b707580f988c1d5f58fc009342 (atomic ledger/results publication)
-**Ledger generation:** 4411 (remote push/readback verified)
+**Previous ledger commit:** 55452ab3cdd93c69b5efac5a280ac5b230e0b656 (atomic ledger/results publication)
+**Ledger generation:** 4412 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 8s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Freshness:** Kraken public ticker client-observed, max quote age 7s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 623; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 605; valid market observations: 601; OHLC screened: 24.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | PEPE/USD | 3.614e-06 | 96.424 | 74.882 | +4.54% | +2.06% | 2.12x | 5.5 | 2026-12-16T18:56:54.177360+00:00 | Not calibrated | STRONG 100/100 | HIGH 55/100 | Consider small entry | WATCH |
-| 2 | ENA/USD | 0.1001 | 92.522 | 66.681 | +3.84% | +2.97% | 2.10x | 10.0 | 2026-12-16T18:56:54.177360+00:00 | Not calibrated | STRONG 100/100 | HIGH 55/100 | Consider small entry | WATCH |
-| 3 | SENT/USD | 0.024702 | 91.821 | 69.693 | +8.93% | +1.43% | 7.16x | 12.6 | 2026-12-16T18:56:54.177360+00:00 | Not calibrated | STRONG 96/100 | VERY_HIGH 73/100 | Watch | WATCH |
-| 4 | FARTCOIN/USD | 0.06145 | 89.084 | 72.276 | +5.66% | +2.27% | 1.54x | 9.8 | 2026-12-16T18:56:54.177360+00:00 | Not calibrated | STRONG 90/100 | HIGH 55/100 | Consider small entry | WATCH |
-| 5 | WLD/USD | 0.2018 | 88.988 | 73.247 | +8.38% | +2.08% | 1.54x | 10.0 | 2026-12-16T18:56:54.177360+00:00 | Not calibrated | STRONG 89/100 | HIGH 60/100 | Consider small entry | WATCH |
-| 6 | ZEC/USD | 625.45 | 85.399 | 61.705 | +1.37% | +1.74% | 3.54x | 5.8 | 2026-12-16T18:56:54.177360+00:00 | Not calibrated | STRONG 98/100 | HIGH 55/100 | Consider small entry | WATCH |
-| 7 | FIL/USD | 0.3896 | 80.615 | 55.274 | +3.87% | +2.07% | 3.34x | 7.7 | 2026-12-16T18:56:54.177360+00:00 | Not calibrated | STRONG 95/100 | HIGH 60/100 | Consider small entry | WATCH |
-| 8 | TAO/USD | 149.7528 | 80.543 | 75.675 | +3.70% | +1.93% | 0.52x | 10.4 | 2026-12-16T18:56:54.177360+00:00 | Not calibrated | MODERATE 65/100 | VERY_HIGH 76/100 | Watch | WATCH |
-| 9 | ZRO/USD | 0.639 | 69.725 | 61.395 | +5.97% | +2.56% | 0.55x | 31.3 | 2026-12-16T18:56:54.177360+00:00 | Not calibrated | MODERATE 55/100 | EXTREME 87/100 | Do nothing | WATCH |
-| 10 | AVAX/USD | 5.561 | 68.630 | 46.631 | +1.29% | +1.40% | 8.45x | 5.4 | 2026-12-16T18:56:54.177360+00:00 | Not calibrated | STRONG 89/100 | HIGH 55/100 | Watch | WATCH |
-| 11 | LTC/USD | 40.82 | 68.354 | 56.168 | +0.52% | +1.17% | 1.64x | 4.9 | 2026-12-16T18:56:54.177360+00:00 | Not calibrated | STRONG 79/100 | HIGH 55/100 | Watch | WATCH |
-| 12 | HYPE/USD | 63.12 | 66.448 | 66.508 | +1.76% | +0.72% | 0.63x | 1.6 | 2026-12-16T18:56:54.177360+00:00 | Not calibrated | MODERATE 63/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 1 | PEPE/USD | 3.637e-06 | 104.334 | 80.003 | +5.21% | +1.87% | 5.42x | 8.3 | 2026-12-16T19:09:21.115091+00:00 | Not calibrated | STRONG 100/100 | HIGH 55/100 | Consider small entry | WATCH |
+| 2 | FARTCOIN/USD | 0.06126 | 88.668 | 69.054 | +5.33% | +0.92% | 2.70x | 11.4 | 2026-12-16T19:09:21.115091+00:00 | Not calibrated | STRONG 94/100 | HIGH 61/100 | Consider small entry | WATCH |
+| 3 | TAO/USD | 150.3521 | 87.454 | 83.798 | +4.11% | +0.92% | 0.91x | 0.0 | 2026-12-16T19:09:21.115091+00:00 | Not calibrated | STRONG 74/100 | HIGH 62/100 | Watch | WATCH |
+| 4 | ENA/USD | 0.1003 | 87.132 | 68.197 | +4.05% | +1.21% | 2.29x | 10.0 | 2026-12-16T19:09:21.115091+00:00 | Not calibrated | STRONG 99/100 | HIGH 55/100 | Consider small entry | WATCH |
+| 5 | SENT/USD | 0.024555 | 78.981 | 60.144 | +8.28% | +0.77% | 14.84x | 31.7 | 2026-12-16T19:09:21.115091+00:00 | Not calibrated | STRONG 84/100 | VERY_HIGH 79/100 | Watch | WATCH |
+| 6 | FIL/USD | 0.3897 | 77.814 | 55.413 | +3.89% | +1.48% | 4.07x | 7.7 | 2026-12-16T19:09:21.115091+00:00 | Not calibrated | STRONG 94/100 | HIGH 60/100 | Consider small entry | WATCH |
+| 7 | WLD/USD | 0.1988 | 72.177 | 73.225 | +6.77% | -0.79% | 1.29x | 10.1 | 2026-12-16T19:09:21.115091+00:00 | Not calibrated | WEAK 41/100 | VERY_HIGH 72/100 | Watch | WATCH |
+| 8 | PENGU/USD | 0.003128 | 71.464 | 50.989 | +3.10% | +1.09% | 5.32x | 6.4 | 2026-12-16T19:09:21.115091+00:00 | Not calibrated | STRONG 91/100 | HIGH 60/100 | Consider small entry | WATCH |
+| 9 | LTC/USD | 40.83 | 70.851 | 55.113 | +0.54% | +0.15% | 2.72x | 7.4 | 2026-12-16T19:09:21.115091+00:00 | Not calibrated | STRONG 80/100 | HIGH 55/100 | Watch | WATCH |
+| 10 | HYPE/USD | 63.24 | 69.846 | 67.073 | +1.95% | +0.48% | 1.04x | 3.2 | 2026-12-16T19:09:21.115091+00:00 | Not calibrated | STRONG 70/100 | HIGH 62/100 | Watch | WATCH |
+| 11 | ZEC/USD | 625.25 | 66.069 | 60.119 | +1.34% | +0.69% | 1.25x | 8.5 | 2026-12-16T19:09:21.115091+00:00 | Not calibrated | MODERATE 68/100 | HIGH 55/100 | Watch | WATCH |
+| 12 | ZRO/USD | 0.637 | 65.859 | 66.920 | +5.64% | +0.63% | 0.58x | 15.7 | 2026-12-16T19:09:21.115091+00:00 | Not calibrated | MODERATE 58/100 | VERY_HIGH 81/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | TAO/USD | 75.675 | 149.7528 | +1.93% | 0.52x |
-| 2 | PEPE/USD | 74.882 | 3.614e-06 | +2.06% | 2.12x |
-| 3 | WLD/USD | 73.247 | 0.2018 | +2.08% | 1.54x |
-| 4 | FARTCOIN/USD | 72.276 | 0.06145 | +2.27% | 1.54x |
-| 5 | SENT/USD | 69.693 | 0.024702 | +1.43% | 7.16x |
-| 6 | ENA/USD | 66.681 | 0.1001 | +2.97% | 2.10x |
-| 7 | HYPE/USD | 66.508 | 63.12 | +0.72% | 0.63x |
-| 8 | ZEC/USD | 61.705 | 625.45 | +1.74% | 3.54x |
-| 9 | ZRO/USD | 61.395 | 0.639 | +2.56% | 0.55x |
-| 10 | LTC/USD | 56.168 | 40.82 | +1.17% | 1.64x |
-| 11 | FIL/USD | 55.274 | 0.3896 | +2.07% | 3.34x |
-| 12 | AVAX/USD | 46.631 | 5.561 | +1.40% | 8.45x |
+| 1 | TAO/USD | 83.798 | 150.3521 | +0.92% | 0.91x |
+| 2 | PEPE/USD | 80.003 | 3.637e-06 | +1.87% | 5.42x |
+| 3 | WLD/USD | 73.225 | 0.1988 | -0.79% | 1.29x |
+| 4 | FARTCOIN/USD | 69.054 | 0.06126 | +0.92% | 2.70x |
+| 5 | ENA/USD | 68.197 | 0.1003 | +1.21% | 2.29x |
+| 6 | HYPE/USD | 67.073 | 63.24 | +0.48% | 1.04x |
+| 7 | ZRO/USD | 66.920 | 0.637 | +0.63% | 0.58x |
+| 8 | SENT/USD | 60.144 | 0.024555 | +0.77% | 14.84x |
+| 9 | ZEC/USD | 60.119 | 625.25 | +0.69% | 1.25x |
+| 10 | FIL/USD | 55.413 | 0.3897 | +1.48% | 4.07x |
+| 11 | LTC/USD | 55.113 | 40.83 | +0.15% | 2.72x |
+| 12 | PENGU/USD | 50.989 | 0.003128 | +1.09% | 5.32x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -60,15 +60,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 4411; predictions: 42817; observations: 2666664.
-- Matured sampled outcomes across 1/6/24/48h: 126011; gap abstentions: 40231. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 4412; predictions: 42829; observations: 2667265.
+- Matured sampled outcomes across 1/6/24/48h: 126047; gap abstentions: 40241. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 982 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 10; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 8; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -77,36 +77,36 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 49876595733 · **Generation:** 4411 · **Legacy run:** 49876595733
-**Main quote time:** 2026-12-16T18:57:02.536735+00:00 · **Legacy report time:** 2026-12-16T18:57:41.585965+00:00
+**Writer:** 49879756400 · **Generation:** 4412 · **Legacy run:** 49879756400
+**Main quote time:** 2026-12-16T19:09:28.257041+00:00 · **Legacy report time:** 2026-12-16T19:09:54.189628+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | PEPE/USD ⭐ | 3.614e-06 | 96.42 | +2.06% | 2.12x | STRONG 100/100 | HIGH 55/100 | Consider small entry |
-| 2 | ENA/USD ⭐ | 0.1001 | 92.52 | +2.97% | 2.10x | STRONG 100/100 | HIGH 55/100 | Consider small entry |
-| 3 | SENT/USD ⭐ | 0.024702 | 91.82 | +1.43% | 7.16x | STRONG 100/100 | VERY_HIGH 73/100 | Watch |
-| 4 | FARTCOIN/USD ⭐ | 0.06145 | 89.08 | +2.27% | 1.54x | STRONG 100/100 | HIGH 55/100 | Consider small entry |
-| 5 | WLD/USD ⭐ | 0.2018 | 88.99 | +2.08% | 1.54x | STRONG 99/100 | HIGH 60/100 | Consider small entry |
-| 6 | ZEC/USD | 625.45 | 85.40 | +1.74% | 3.54x | STRONG 98/100 | HIGH 55/100 | Consider small entry |
-| 7 | FIL/USD ⭐ | 0.3896 | 80.61 | +2.07% | 3.34x | STRONG 100/100 | HIGH 60/100 | Consider small entry |
-| 8 | TAO/USD | 149.7528 | 80.54 | +1.93% | 0.52x | MODERATE 65/100 | VERY_HIGH 76/100 | Watch |
-| 9 | ZRO/USD | 0.639 | 69.73 | +2.56% | 0.55x | MODERATE 55/100 | EXTREME 87/100 | Do nothing |
-| 10 | AVAX/USD | 5.561 | 68.63 | +1.40% | 8.45x | STRONG 89/100 | HIGH 55/100 | Watch |
-| 11 | LTC/USD | 40.82 | 68.35 | +1.17% | 1.64x | STRONG 79/100 | HIGH 55/100 | Watch |
-| 12 | HYPE/USD | 63.12 | 66.45 | +0.72% | 0.63x | MODERATE 63/100 | VERY_HIGH 70/100 | Watch |
+| 1 | PEPE/USD ⭐ | 3.637e-06 | 104.33 | +1.87% | 5.42x | STRONG 100/100 | HIGH 55/100 | Consider small entry |
+| 2 | FARTCOIN/USD ⭐ | 0.06126 | 88.67 | +0.92% | 2.70x | STRONG 100/100 | HIGH 61/100 | Consider small entry |
+| 3 | TAO/USD | 150.3521 | 87.45 | +0.92% | 0.91x | STRONG 74/100 | HIGH 62/100 | Watch |
+| 4 | ENA/USD ⭐ | 0.1003 | 87.13 | +1.21% | 2.29x | STRONG 100/100 | HIGH 55/100 | Consider small entry |
+| 5 | SENT/USD ⭐ | 0.024555 | 78.98 | +0.77% | 14.84x | STRONG 94/100 | VERY_HIGH 79/100 | Watch |
+| 6 | FIL/USD ⭐ | 0.3897 | 77.81 | +1.48% | 4.07x | STRONG 100/100 | HIGH 60/100 | Consider small entry |
+| 7 | WLD/USD | 0.1988 | 72.18 | -0.79% | 1.29x | WEAK 41/100 | VERY_HIGH 72/100 | Watch |
+| 8 | PENGU/USD | 0.003128 | 71.46 | +1.09% | 5.32x | STRONG 91/100 | HIGH 60/100 | Consider small entry |
+| 9 | LTC/USD | 40.83 | 70.85 | +0.15% | 2.72x | STRONG 80/100 | HIGH 55/100 | Watch |
+| 10 | HYPE/USD ⭐ | 63.24 | 69.85 | +0.48% | 1.04x | STRONG 80/100 | HIGH 62/100 | Watch |
+| 11 | ZEC/USD | 625.25 | 66.07 | +0.69% | 1.25x | MODERATE 68/100 | HIGH 55/100 | Watch |
+| 12 | ZRO/USD | 0.637 | 65.86 | +0.63% | 0.58x | MODERATE 58/100 | VERY_HIGH 81/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | PEPE/USD ⭐ | 3.62e-06 | 94.16 | +2.06% | 2.12x | 4921 | STRONG 100/100 | HIGH 55/100 | Consider small entry |
-| 2 | ENA/USD ⭐ | 0.1001 | 89.35 | +2.97% | 2.10x | 4945 | STRONG 100/100 | HIGH 55/100 | Consider small entry |
-| 3 | FARTCOIN/USD ⭐ | 0.06141 | 83.54 | +2.27% | 1.54x | 3197 | STRONG 92/100 | HIGH 61/100 | Consider small entry |
-| 4 | FIL/USD ⭐ | 0.3896 | 82.49 | +2.07% | 3.34x | 1909 | STRONG 100/100 | HIGH 60/100 | Consider small entry |
-| 5 | WLD/USD ⭐ | 0.2005 | 80.30 | +2.08% | 1.54x | 3953 | STRONG 95/100 | HIGH 60/100 | Consider small entry |
-| 6 | SENT/USD ⭐ | 0.024702 | 79.13 | +1.43% | 7.16x | 2193 | STRONG 100/100 | VERY_HIGH 73/100 | Watch |
+| 1 | PEPE/USD ⭐ | 3.637e-06 | 98.22 | +1.87% | 5.42x | 5140 | STRONG 100/100 | HIGH 55/100 | Consider small entry |
+| 2 | ENA/USD ⭐ | 0.1005 | 87.74 | +1.21% | 2.29x | 4985 | STRONG 100/100 | HIGH 61/100 | Consider small entry |
+| 3 | FARTCOIN/USD ⭐ | 0.06119 | 84.03 | +0.92% | 2.70x | 3194 | STRONG 100/100 | HIGH 61/100 | Consider small entry |
+| 4 | SENT/USD ⭐ | 0.024555 | 77.31 | +0.77% | 14.84x | 2211 | STRONG 99/100 | VERY_HIGH 73/100 | Watch |
+| 5 | FIL/USD ⭐ | 0.3897 | 76.09 | +1.48% | 4.07x | 1887 | STRONG 100/100 | HIGH 60/100 | Consider small entry |
+| 6 | HYPE/USD ⭐ | 63.29 | 71.64 | +0.48% | 1.04x | 17228 | STRONG 81/100 | HIGH 62/100 | Watch |
 
-**Same-run overlap:** PEPE/USD, ENA/USD, SENT/USD, FARTCOIN/USD, WLD/USD, FIL/USD
+**Same-run overlap:** PEPE/USD, FARTCOIN/USD, ENA/USD, SENT/USD, FIL/USD, HYPE/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
