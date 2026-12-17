@@ -2,12 +2,12 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-17T04:11:04.926529+00:00
+**UTC as-of:** 2026-12-17T04:25:59.620848+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/49972726081
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/49974767459
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 863e998dafd2f091222840a26727b91cbab631b2 (atomic ledger/results publication)
-**Ledger generation:** 4455 (remote push/readback verified)
+**Previous ledger commit:** 5cf5067b49807af0138c3e499f8d8c9fa20de43d (atomic ledger/results publication)
+**Ledger generation:** 4456 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 6s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 623; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 605; valid market observations: 601; OHLC screened: 24.
@@ -16,35 +16,35 @@
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | XMR/USD | 359.12 | 95.935 | 78.251 | +4.52% | +0.54% | 6.27x | 10.9 | 2026-12-17T04:10:58.686397+00:00 | Not calibrated | STRONG 98/100 | HIGH 61/100 | Consider small entry | WATCH |
-| 2 | HYPE/USD | 66.49 | 87.234 | 85.995 | +4.64% | +0.23% | 1.01x | 3.0 | 2026-12-17T04:10:58.686397+00:00 | Not calibrated | STRONG 79/100 | HIGH 62/100 | Watch | WATCH |
-| 3 | SOL/USD | 55.4 | 81.515 | 70.256 | +2.31% | +0.04% | 2.11x | 1.8 | 2026-12-17T04:10:58.686397+00:00 | Not calibrated | STRONG 86/100 | HIGH 55/100 | Watch | WATCH |
-| 4 | XRP/USD | 0.74373 | 80.428 | 65.105 | +1.50% | +0.06% | 3.16x | 0.8 | 2026-12-17T04:10:58.686397+00:00 | Not calibrated | STRONG 85/100 | HIGH 55/100 | Watch | WATCH |
-| 5 | FARTCOIN/USD | 0.06719 | 77.762 | 77.302 | +6.91% | +0.09% | 1.00x | 14.9 | 2026-12-17T04:10:58.686397+00:00 | Not calibrated | MODERATE 59/100 | HIGH 68/100 | Watch | WATCH |
-| 6 | XDG/USD | 0.044849 | 71.772 | 56.627 | +1.87% | +0.03% | 5.15x | 0.6 | 2026-12-17T04:10:58.686397+00:00 | Not calibrated | STRONG 81/100 | HIGH 55/100 | Watch | WATCH |
-| 7 | LINK/USD | 7.25975 | 69.320 | 78.183 | +4.37% | +0.13% | 0.05x | 7.9 | 2026-12-17T04:10:58.686397+00:00 | Not calibrated | MODERATE 55/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 8 | PEPE/USD | 3.76e-06 | 69.301 | 73.615 | +3.50% | +0.11% | 0.52x | 2.7 | 2026-12-17T04:10:58.686397+00:00 | Not calibrated | MODERATE 55/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 9 | XBT/USD | 44986.6 | 68.137 | 69.618 | +2.29% | -0.07% | 0.89x | 2.8 | 2026-12-17T04:10:58.686397+00:00 | Not calibrated | WEAK 39/100 | HIGH 68/100 | Watch | WATCH |
-| 10 | ETH/USD | 1394.42 | 67.615 | 72.448 | +2.62% | -0.07% | 0.55x | 1.8 | 2026-12-17T04:10:58.686397+00:00 | Not calibrated | WEAK 39/100 | VERY_HIGH 76/100 | Watch | WATCH |
-| 11 | LIGHTER/USD | 2.506 | 65.791 | 71.182 | +7.97% | +0.24% | 0.34x | 15.9 | 2026-12-17T04:10:58.686397+00:00 | Not calibrated | MODERATE 58/100 | VERY_HIGH 81/100 | Watch | WATCH |
-| 12 | PUMP/USD | 0.002541 | 62.870 | 66.150 | +4.91% | +0.83% | 0.26x | 11.8 | 2026-12-17T04:10:58.686397+00:00 | Not calibrated | MODERATE 56/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 1 | XMR/USD | 358.33 | 91.673 | 78.439 | +4.29% | -0.35% | 8.28x | 8.4 | 2026-12-17T04:25:53.642814+00:00 | Not calibrated | STRONG 76/100 | HIGH 61/100 | Watch | WATCH |
+| 2 | HYPE/USD | 66.03 | 81.488 | 80.920 | +3.92% | -0.84% | 1.48x | 3.0 | 2026-12-17T04:25:53.642814+00:00 | Not calibrated | MODERATE 61/100 | HIGH 61/100 | Watch | WATCH |
+| 3 | ENA/USD | 0.1066 | 80.528 | 72.412 | +4.20% | +1.24% | 1.19x | 9.4 | 2026-12-17T04:25:53.642814+00:00 | Not calibrated | STRONG 75/100 | HIGH 62/100 | Watch | WATCH |
+| 4 | LINK/USD | 7.29062 | 74.030 | 81.215 | +4.81% | +0.24% | 0.16x | 8.7 | 2026-12-17T04:25:53.642814+00:00 | Not calibrated | MODERATE 67/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 5 | FARTCOIN/USD | 0.06738 | 73.519 | 79.356 | +7.21% | +0.12% | 0.36x | 10.4 | 2026-12-17T04:25:53.642814+00:00 | Not calibrated | MODERATE 52/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 6 | ZEC/USD | 654.07 | 72.422 | 55.078 | +0.36% | +0.47% | 3.01x | 4.9 | 2026-12-17T04:25:53.642814+00:00 | Not calibrated | STRONG 91/100 | HIGH 55/100 | Consider small entry | WATCH |
+| 7 | PUMP/USD | 0.00256 | 70.591 | 73.764 | +5.70% | +0.16% | 0.60x | 7.8 | 2026-12-17T04:25:53.642814+00:00 | Not calibrated | MODERATE 55/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 8 | ETH/USD | 1396.39 | 68.196 | 74.324 | +2.77% | +0.07% | 0.35x | 0.1 | 2026-12-17T04:25:53.642814+00:00 | Not calibrated | MODERATE 54/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 9 | PEPE/USD | 3.777e-06 | 67.967 | 77.115 | +3.96% | -0.08% | 0.13x | 2.6 | 2026-12-17T04:25:53.642814+00:00 | Not calibrated | WEAK 39/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 10 | XBT/USD | 45029.6 | 67.582 | 71.680 | +2.38% | -0.04% | 0.61x | 0.0 | 2026-12-17T04:25:53.642814+00:00 | Not calibrated | WEAK 39/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 11 | NIGHT/USD | 0.0337 | 67.511 | 68.603 | +3.66% | +0.57% | 0.61x | 8.9 | 2026-12-17T04:25:53.642814+00:00 | Not calibrated | MODERATE 64/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 12 | LIGHTER/USD | 2.514 | 66.901 | 70.958 | +8.32% | +0.32% | 0.43x | 15.9 | 2026-12-17T04:25:53.642814+00:00 | Not calibrated | MODERATE 58/100 | VERY_HIGH 81/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | HYPE/USD | 85.995 | 66.49 | +0.23% | 1.01x |
-| 2 | XMR/USD | 78.251 | 359.12 | +0.54% | 6.27x |
-| 3 | LINK/USD | 78.183 | 7.25975 | +0.13% | 0.05x |
-| 4 | FARTCOIN/USD | 77.302 | 0.06719 | +0.09% | 1.00x |
-| 5 | PEPE/USD | 73.615 | 3.76e-06 | +0.11% | 0.52x |
-| 6 | ETH/USD | 72.448 | 1394.42 | -0.07% | 0.55x |
-| 7 | LIGHTER/USD | 71.182 | 2.506 | +0.24% | 0.34x |
-| 8 | SOL/USD | 70.256 | 55.4 | +0.04% | 2.11x |
-| 9 | XBT/USD | 69.618 | 44986.6 | -0.07% | 0.89x |
-| 10 | PUMP/USD | 66.150 | 0.002541 | +0.83% | 0.26x |
-| 11 | XRP/USD | 65.105 | 0.74373 | +0.06% | 3.16x |
-| 12 | XDG/USD | 56.627 | 0.044849 | +0.03% | 5.15x |
+| 1 | LINK/USD | 81.215 | 7.29062 | +0.24% | 0.16x |
+| 2 | HYPE/USD | 80.920 | 66.03 | -0.84% | 1.48x |
+| 3 | FARTCOIN/USD | 79.356 | 0.06738 | +0.12% | 0.36x |
+| 4 | XMR/USD | 78.439 | 358.33 | -0.35% | 8.28x |
+| 5 | PEPE/USD | 77.115 | 3.777e-06 | -0.08% | 0.13x |
+| 6 | ETH/USD | 74.324 | 1396.39 | +0.07% | 0.35x |
+| 7 | PUMP/USD | 73.764 | 0.00256 | +0.16% | 0.60x |
+| 8 | ENA/USD | 72.412 | 0.1066 | +1.24% | 1.19x |
+| 9 | XBT/USD | 71.680 | 45029.6 | -0.04% | 0.61x |
+| 10 | LIGHTER/USD | 70.958 | 2.514 | +0.32% | 0.43x |
+| 11 | NIGHT/USD | 68.603 | 0.0337 | +0.57% | 0.61x |
+| 12 | ZEC/USD | 55.078 | 654.07 | +0.47% | 3.01x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -60,15 +60,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 4455; predictions: 43332; observations: 2693108.
-- Matured sampled outcomes across 1/6/24/48h: 127684; gap abstentions: 40675. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 4456; predictions: 43344; observations: 2693709.
+- Matured sampled outcomes across 1/6/24/48h: 127732; gap abstentions: 40698. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 982 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 8; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 6; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -77,35 +77,32 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 49972726081 · **Generation:** 4455 · **Legacy run:** 49972726081
-**Main quote time:** 2026-12-17T04:11:04.926529+00:00 · **Legacy report time:** 2026-12-17T04:11:39.277086+00:00
+**Writer:** 49974767459 · **Generation:** 4456 · **Legacy run:** 49974767459
+**Main quote time:** 2026-12-17T04:25:59.620848+00:00 · **Legacy report time:** 2026-12-17T04:26:36.157634+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | XMR/USD ⭐ | 359.12 | 95.94 | +0.54% | 6.27x | STRONG 100/100 | HIGH 61/100 | Consider small entry |
-| 2 | HYPE/USD ⭐ | 66.49 | 87.23 | +0.23% | 1.01x | STRONG 89/100 | HIGH 62/100 | Watch |
-| 3 | SOL/USD | 55.4 | 81.51 | +0.04% | 2.11x | STRONG 86/100 | HIGH 55/100 | Watch |
-| 4 | XRP/USD ⭐ | 0.74373 | 80.43 | +0.06% | 3.16x | STRONG 95/100 | HIGH 55/100 | Watch |
-| 5 | FARTCOIN/USD ⭐ | 0.06719 | 77.76 | +0.09% | 1.00x | MODERATE 69/100 | HIGH 68/100 | Watch |
-| 6 | XDG/USD | 0.044849 | 71.77 | +0.03% | 5.15x | STRONG 81/100 | HIGH 55/100 | Watch |
-| 7 | LINK/USD | 7.25975 | 69.32 | +0.13% | 0.05x | MODERATE 55/100 | VERY_HIGH 70/100 | Watch |
-| 8 | PEPE/USD | 3.76e-06 | 69.30 | +0.11% | 0.52x | MODERATE 55/100 | VERY_HIGH 70/100 | Watch |
-| 9 | XBT/USD | 44986.6 | 68.14 | -0.07% | 0.89x | WEAK 39/100 | HIGH 68/100 | Watch |
-| 10 | ETH/USD | 1394.42 | 67.62 | -0.07% | 0.55x | WEAK 39/100 | VERY_HIGH 76/100 | Watch |
-| 11 | LIGHTER/USD | 2.506 | 65.79 | +0.24% | 0.34x | MODERATE 58/100 | VERY_HIGH 81/100 | Watch |
-| 12 | PUMP/USD | 0.002541 | 62.87 | +0.83% | 0.26x | MODERATE 56/100 | VERY_HIGH 76/100 | Watch |
+| 1 | XMR/USD | 358.33 | 91.67 | -0.35% | 8.28x | STRONG 76/100 | HIGH 61/100 | Watch |
+| 2 | HYPE/USD | 66.03 | 81.49 | -0.84% | 1.48x | MODERATE 61/100 | HIGH 61/100 | Watch |
+| 3 | ENA/USD ⭐ | 0.1066 | 80.53 | +1.24% | 1.19x | STRONG 85/100 | HIGH 62/100 | Watch |
+| 4 | LINK/USD | 7.29062 | 74.03 | +0.24% | 0.16x | MODERATE 67/100 | VERY_HIGH 70/100 | Watch |
+| 5 | FARTCOIN/USD | 0.06738 | 73.52 | +0.12% | 0.36x | MODERATE 52/100 | VERY_HIGH 76/100 | Watch |
+| 6 | ZEC/USD | 654.07 | 72.42 | +0.47% | 3.01x | STRONG 91/100 | HIGH 55/100 | Consider small entry |
+| 7 | PUMP/USD | 0.00256 | 70.59 | +0.16% | 0.60x | MODERATE 55/100 | VERY_HIGH 70/100 | Watch |
+| 8 | ETH/USD | 1396.39 | 68.20 | +0.07% | 0.35x | MODERATE 54/100 | VERY_HIGH 70/100 | Watch |
+| 9 | PEPE/USD | 3.777e-06 | 67.97 | -0.08% | 0.13x | WEAK 39/100 | VERY_HIGH 76/100 | Watch |
+| 10 | XBT/USD | 45029.6 | 67.58 | -0.04% | 0.61x | WEAK 39/100 | VERY_HIGH 76/100 | Watch |
+| 11 | NIGHT/USD | 0.0337 | 67.51 | +0.57% | 0.61x | MODERATE 64/100 | VERY_HIGH 70/100 | Watch |
+| 12 | LIGHTER/USD | 2.514 | 66.90 | +0.32% | 0.43x | MODERATE 58/100 | VERY_HIGH 81/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | HYPE/USD ⭐ | 66.49 | 94.71 | +0.23% | 1.01x | 16476 | STRONG 92/100 | HIGH 62/100 | Watch |
-| 2 | XMR/USD ⭐ | 359.95 | 92.93 | +0.54% | 6.27x | 10037 | STRONG 100/100 | HIGH 61/100 | Consider small entry |
-| 3 | NIGHT/USD | 0.0335 | 78.86 | +0.42% | 2.39x | 21818 | STRONG 94/100 | HIGH 55/100 | Consider small entry |
-| 4 | XRP/USD ⭐ | 0.74379 | 77.77 | +0.06% | 3.16x | 26601 | STRONG 94/100 | HIGH 55/100 | Watch |
-| 5 | FARTCOIN/USD ⭐ | 0.06719 | 76.12 | +0.09% | 1.00x | 3981 | MODERATE 68/100 | HIGH 68/100 | Watch |
+| 1 | ENA/USD ⭐ | 0.1065 | 85.10 | +1.24% | 1.19x | 5488 | STRONG 83/100 | HIGH 68/100 | Watch |
+| 2 | DOT/USD | 0.5483 | 73.07 | +0.44% | 1.10x | 12317 | STRONG 72/100 | HIGH 62/100 | Watch |
 
-**Same-run overlap:** XMR/USD, HYPE/USD, XRP/USD, FARTCOIN/USD
+**Same-run overlap:** ENA/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
