@@ -2,41 +2,39 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-20T06:47:22.618437+00:00
+**UTC as-of:** 2026-12-20T07:01:51.052809+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/50592263868
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/50593554986
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 5b201bd3eda1c5a0b9898896d3c80953acff0d44 (atomic ledger/results publication)
-**Ledger generation:** 4757 (remote push/readback verified)
+**Previous ledger commit:** 4ae9f65bc2786b9a5bcf69c500c4157475d735d5 (atomic ledger/results publication)
+**Ledger generation:** 4758 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 5s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 623; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 605; valid market observations: 602; OHLC screened: 18.
+**Freshness:** Kraken public ticker client-observed, max quote age 4s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 623; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 605; valid market observations: 602; OHLC screened: 15.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | STRK/USD | 0.0484 | 91.883 | 77.500 | +8.81% | -0.12% | 5.42x | 16.6 | 2026-12-20T06:47:17.667933+00:00 | Not calibrated | STRONG 71/100 | HIGH 67/100 | Watch | WATCH |
-| 2 | VVV/USD | 29.649 | 72.445 | 70.581 | +3.76% | +0.36% | 1.00x | 7.4 | 2026-12-20T06:47:17.667933+00:00 | Not calibrated | STRONG 71/100 | HIGH 62/100 | Watch | WATCH |
-| 3 | ALGO/USD | 0.1053 | 54.818 | 41.853 | +0.78% | -0.41% | 2.59x | 5.7 | 2026-12-20T06:47:17.667933+00:00 | Not calibrated | MODERATE 57/100 | HIGH 61/100 | Watch | WATCH |
-| 4 | RIVER/USD | 1.3179 | 53.772 | 57.582 | +10.05% | +0.09% | 0.57x | 40.7 | 2026-12-20T06:47:17.667933+00:00 | Not calibrated | WEAK 32/100 | EXTREME 97/100 | Do nothing | WATCH |
-| 5 | PONS/USD | 0.1593 | 50.554 | 50.086 | +3.58% | -0.06% | 1.08x | 12.6 | 2026-12-20T06:47:17.667933+00:00 | Not calibrated | WEAK 30/100 | EXTREME 86/100 | Do nothing | WATCH |
-| 6 | EIGEN/USD | 0.088 | 50.075 | 43.525 | +4.14% | +0.11% | 1.60x | 34.1 | 2026-12-20T06:47:17.667933+00:00 | Not calibrated | MODERATE 50/100 | VERY_HIGH 79/100 | Watch | WATCH |
-| 7 | QNT/USD | 125.01 | 49.923 | 36.996 | +0.40% | -0.41% | 23.26x | 6.4 | 2026-12-20T06:47:17.667933+00:00 | Not calibrated | MODERATE 55/100 | HIGH 61/100 | Watch | WATCH |
-| 8 | PROS/USD | 0.6023 | 31.491 | 24.796 | +0.32% | +0.67% | 1.34x | 18.3 | 2026-12-20T06:47:17.667933+00:00 | Not calibrated | MODERATE 56/100 | HIGH 66/100 | Watch | WATCH |
+| 1 | VVV/USD | 29.596 | 79.434 | 68.917 | +3.57% | -0.39% | 2.25x | 8.1 | 2026-12-20T07:01:46.837320+00:00 | Not calibrated | STRONG 70/100 | HIGH 61/100 | Watch | WATCH |
+| 2 | STRK/USD | 0.0478 | 72.941 | 79.163 | +7.46% | -2.14% | 1.45x | 14.7 | 2026-12-20T07:01:46.837320+00:00 | Not calibrated | MODERATE 51/100 | VERY_HIGH 71/100 | Do nothing | WATCH |
+| 3 | RIVER/USD | 1.3106 | 70.083 | 67.180 | +9.44% | -1.61% | 2.10x | 21.5 | 2026-12-20T07:01:46.837320+00:00 | Not calibrated | MODERATE 55/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
+| 4 | PONS/USD | 0.1583 | 36.644 | 45.497 | +2.93% | -1.00% | 0.61x | 12.6 | 2026-12-20T07:01:46.837320+00:00 | Not calibrated | WEAK 18/100 | EXTREME 94/100 | Do nothing | WATCH |
+| 5 | USELESS/USD | 0.1158 | 26.434 | 35.327 | +2.15% | -0.11% | 0.17x | 29.4 | 2026-12-20T07:01:46.837320+00:00 | Not calibrated | WEAK 8/100 | EXTREME 93/100 | Do nothing | WATCH |
+| 6 | PROS/USD | 0.6046 | 22.352 | 29.180 | +0.70% | +0.22% | 0.21x | 14.9 | 2026-12-20T07:01:46.837320+00:00 | Not calibrated | WEAK 36/100 | VERY_HIGH 81/100 | Watch | WATCH |
+| 7 | EIGEN/USD | 0.0865 | 21.863 | 30.803 | +2.37% | -1.71% | 0.96x | 34.8 | 2026-12-20T07:01:46.837320+00:00 | Not calibrated | WEAK 6/100 | EXTREME 96/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | STRK/USD | 77.500 | 0.0484 | -0.12% | 5.42x |
-| 2 | VVV/USD | 70.581 | 29.649 | +0.36% | 1.00x |
-| 3 | RIVER/USD | 57.582 | 1.3179 | +0.09% | 0.57x |
-| 4 | PONS/USD | 50.086 | 0.1593 | -0.06% | 1.08x |
-| 5 | EIGEN/USD | 43.525 | 0.088 | +0.11% | 1.60x |
-| 6 | ALGO/USD | 41.853 | 0.1053 | -0.41% | 2.59x |
-| 7 | QNT/USD | 36.996 | 125.01 | -0.41% | 23.26x |
-| 8 | PROS/USD | 24.796 | 0.6023 | +0.67% | 1.34x |
+| 1 | STRK/USD | 79.163 | 0.0478 | -2.14% | 1.45x |
+| 2 | VVV/USD | 68.917 | 29.596 | -0.39% | 2.25x |
+| 3 | RIVER/USD | 67.180 | 1.3106 | -1.61% | 2.10x |
+| 4 | PONS/USD | 45.497 | 0.1583 | -1.00% | 0.61x |
+| 5 | USELESS/USD | 35.327 | 0.1158 | -0.11% | 0.17x |
+| 6 | EIGEN/USD | 30.803 | 0.0865 | -1.71% | 0.96x |
+| 7 | PROS/USD | 29.180 | 0.6046 | +0.22% | 0.21x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -52,15 +50,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 4757; predictions: 46783; observations: 2874425.
-- Matured sampled outcomes across 1/6/24/48h: 138215; gap abstentions: 45431. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 4758; predictions: 46790; observations: 2875027.
+- Matured sampled outcomes across 1/6/24/48h: 138240; gap abstentions: 45443. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 994 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 10; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 8; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -69,28 +67,26 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 50592263868 · **Generation:** 4757 · **Legacy run:** 50592263868
-**Main quote time:** 2026-12-20T06:47:22.618437+00:00 · **Legacy report time:** 2026-12-20T06:48:03.423752+00:00
+**Writer:** 50593554986 · **Generation:** 4758 · **Legacy run:** 50593554986
+**Main quote time:** 2026-12-20T07:01:51.052809+00:00 · **Legacy report time:** 2026-12-20T07:02:24.861450+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | STRK/USD | 0.0484 | 91.88 | -0.12% | 5.42x | STRONG 71/100 | HIGH 67/100 | Watch |
-| 2 | VVV/USD ⭐ | 29.649 | 72.44 | +0.36% | 1.00x | STRONG 81/100 | HIGH 62/100 | Watch |
-| 3 | ALGO/USD | 0.1053 | 54.82 | -0.41% | 2.59x | MODERATE 57/100 | HIGH 61/100 | Watch |
-| 4 | RIVER/USD | 1.3179 | 53.77 | +0.09% | 0.57x | WEAK 32/100 | EXTREME 97/100 | Do nothing |
-| 5 | PONS/USD | 0.1593 | 50.55 | -0.06% | 1.08x | WEAK 30/100 | EXTREME 86/100 | Do nothing |
-| 6 | EIGEN/USD ⭐ | 0.088 | 50.08 | +0.11% | 1.60x | MODERATE 60/100 | VERY_HIGH 79/100 | Watch |
-| 7 | QNT/USD | 125.01 | 49.92 | -0.41% | 23.26x | MODERATE 55/100 | HIGH 61/100 | Watch |
-| 8 | PROS/USD | 0.6023 | 31.49 | +0.67% | 1.34x | MODERATE 56/100 | HIGH 66/100 | Watch |
+| 1 | VVV/USD | 29.596 | 79.43 | -0.39% | 2.25x | STRONG 70/100 | HIGH 61/100 | Watch |
+| 2 | STRK/USD | 0.0478 | 72.94 | -2.14% | 1.45x | MODERATE 51/100 | VERY_HIGH 71/100 | Do nothing |
+| 3 | RIVER/USD | 1.3106 | 70.08 | -1.61% | 2.10x | MODERATE 55/100 | VERY_HIGH 82/100 | Do nothing |
+| 4 | PONS/USD | 0.1583 | 36.64 | -1.00% | 0.61x | WEAK 18/100 | EXTREME 94/100 | Do nothing |
+| 5 | USELESS/USD | 0.1158 | 26.43 | -0.11% | 0.17x | WEAK 8/100 | EXTREME 93/100 | Do nothing |
+| 6 | PROS/USD | 0.6046 | 22.35 | +0.22% | 0.21x | WEAK 36/100 | VERY_HIGH 81/100 | Watch |
+| 7 | EIGEN/USD | 0.0865 | 21.86 | -1.71% | 0.96x | WEAK 6/100 | EXTREME 96/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | VVV/USD ⭐ | 29.649 | 79.00 | +0.36% | 1.00x | 7822 | STRONG 85/100 | HIGH 62/100 | Watch |
-| 2 | EIGEN/USD ⭐ | 0.088 | 67.76 | +0.11% | 1.60x | 1930 | MODERATE 69/100 | VERY_HIGH 79/100 | Watch |
+| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
 
-**Same-run overlap:** VVV/USD, EIGEN/USD
+**Same-run overlap:** None
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
