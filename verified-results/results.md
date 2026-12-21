@@ -2,35 +2,35 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-21T21:12:01.885308+00:00
+**UTC as-of:** 2026-12-21T21:26:52.095349+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/50899706064
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/50901643577
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 1847cb5bdc0b53c05490ba761fbe9641cb03e1de (atomic ledger/results publication)
-**Ledger generation:** 4926 (remote push/readback verified)
+**Previous ledger commit:** f8f67d9ac406b4fe2a028c7869d33fd2d94742d9 (atomic ledger/results publication)
+**Ledger generation:** 4927 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 6s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 623; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 605; valid market observations: 603; OHLC screened: 15.
+**Freshness:** Kraken public ticker client-observed, max quote age 5s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 623; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 605; valid market observations: 604; OHLC screened: 15.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | FUN/USD | 0.00854 | 74.344 | 70.091 | +6.48% | +0.12% | 1.37x | 11.7 | 2026-12-21T21:11:56.260872+00:00 | Not calibrated | MODERATE 67/100 | VERY_HIGH 73/100 | Watch | WATCH |
-| 2 | CC/USD | 0.07737 | 62.205 | 42.379 | +1.66% | +0.97% | 4.54x | 5.2 | 2026-12-21T21:11:56.260872+00:00 | Not calibrated | STRONG 86/100 | HIGH 60/100 | Watch | WATCH |
-| 3 | CAP/USD | 0.092832 | 47.952 | 39.007 | +1.19% | -0.10% | 1.94x | 0.5 | 2026-12-21T21:11:56.260872+00:00 | Not calibrated | WEAK 44/100 | VERY_HIGH 73/100 | Watch | WATCH |
-| 4 | AUD/USD | 0.64874 | 46.585 | 43.367 | +0.37% | -0.01% | 1.33x | 0.9 | 2026-12-21T21:11:56.260872+00:00 | Not calibrated | WEAK 43/100 | HIGH 61/100 | Watch | WATCH |
-| 5 | XTEN/USD | 0.1757 | 33.262 | 40.928 | +3.47% | -0.85% | 0.66x | 28.5 | 2026-12-21T21:11:56.260872+00:00 | Not calibrated | WEAK 12/100 | EXTREME 100/100 | Do nothing | WATCH |
+| 1 | FUN/USD | 0.00861 | 66.778 | 70.165 | +7.36% | +0.82% | 0.25x | 11.6 | 2026-12-21T21:26:46.913736+00:00 | Not calibrated | MODERATE 58/100 | EXTREME 88/100 | Do nothing | WATCH |
+| 2 | CC/USD | 0.07803 | 65.271 | 46.590 | +2.52% | +0.74% | 3.44x | 9.0 | 2026-12-21T21:26:46.913736+00:00 | Not calibrated | STRONG 88/100 | HIGH 60/100 | Watch | WATCH |
+| 3 | CAP/USD | 0.092829 | 38.990 | 39.208 | +1.19% | +0.05% | 0.95x | 0.1 | 2026-12-21T21:26:46.913736+00:00 | Not calibrated | WEAK 39/100 | VERY_HIGH 74/100 | Watch | WATCH |
+| 4 | AUD/USD | 0.64884 | 38.265 | 43.716 | +0.38% | +0.02% | 0.45x | 0.3 | 2026-12-21T21:26:46.913736+00:00 | Not calibrated | WEAK 39/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 5 | DRIFT/USD | 0.00599 | 29.097 | 34.204 | +1.51% | +0.39% | 0.30x | 15.0 | 2026-12-21T21:26:46.913736+00:00 | Not calibrated | WEAK 40/100 | EXTREME 88/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | FUN/USD | 70.091 | 0.00854 | +0.12% | 1.37x |
-| 2 | AUD/USD | 43.367 | 0.64874 | -0.01% | 1.33x |
-| 3 | CC/USD | 42.379 | 0.07737 | +0.97% | 4.54x |
-| 4 | XTEN/USD | 40.928 | 0.1757 | -0.85% | 0.66x |
-| 5 | CAP/USD | 39.007 | 0.092832 | -0.10% | 1.94x |
+| 1 | FUN/USD | 70.165 | 0.00861 | +0.82% | 0.25x |
+| 2 | CC/USD | 46.590 | 0.07803 | +0.74% | 3.44x |
+| 3 | AUD/USD | 43.716 | 0.64884 | +0.02% | 0.45x |
+| 4 | CAP/USD | 39.208 | 0.092829 | +0.05% | 0.95x |
+| 5 | DRIFT/USD | 34.204 | 0.00599 | +0.39% | 0.30x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -46,8 +46,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 4926; predictions: 48062; observations: 2976421.
-- Matured sampled outcomes across 1/6/24/48h: 141450; gap abstentions: 48205. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 4927; predictions: 48067; observations: 2977025.
+- Matured sampled outcomes across 1/6/24/48h: 141469; gap abstentions: 48228. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 994 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -63,25 +63,24 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 50899706064 · **Generation:** 4926 · **Legacy run:** 50899706064
-**Main quote time:** 2026-12-21T21:12:01.885308+00:00 · **Legacy report time:** 2026-12-21T21:12:36.556729+00:00
+**Writer:** 50901643577 · **Generation:** 4927 · **Legacy run:** 50901643577
+**Main quote time:** 2026-12-21T21:26:52.095349+00:00 · **Legacy report time:** 2026-12-21T21:27:29.101897+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | FUN/USD ⭐ | 0.00854 | 74.34 | +0.12% | 1.37x | STRONG 77/100 | VERY_HIGH 73/100 | Watch |
-| 2 | CC/USD ⭐ | 0.07737 | 62.20 | +0.97% | 4.54x | STRONG 96/100 | HIGH 60/100 | Consider small entry |
-| 3 | CAP/USD | 0.092832 | 47.95 | -0.10% | 1.94x | WEAK 44/100 | VERY_HIGH 73/100 | Watch |
-| 4 | AUD/USD | 0.64874 | 46.59 | -0.01% | 1.33x | WEAK 43/100 | HIGH 61/100 | Watch |
-| 5 | XTEN/USD | 0.1757 | 33.26 | -0.85% | 0.66x | WEAK 12/100 | EXTREME 100/100 | Do nothing |
+| 1 | FUN/USD | 0.00861 | 66.78 | +0.82% | 0.25x | MODERATE 58/100 | EXTREME 88/100 | Do nothing |
+| 2 | CC/USD ⭐ | 0.07803 | 65.27 | +0.74% | 3.44x | STRONG 98/100 | HIGH 60/100 | Consider small entry |
+| 3 | CAP/USD | 0.092829 | 38.99 | +0.05% | 0.95x | WEAK 39/100 | VERY_HIGH 74/100 | Watch |
+| 4 | AUD/USD | 0.64884 | 38.26 | +0.02% | 0.45x | WEAK 39/100 | VERY_HIGH 70/100 | Watch |
+| 5 | DRIFT/USD | 0.00599 | 29.10 | +0.39% | 0.30x | WEAK 40/100 | EXTREME 88/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | FUN/USD ⭐ | 0.00854 | 72.39 | +0.12% | 1.37x | 3329 | STRONG 76/100 | VERY_HIGH 73/100 | Watch |
-| 2 | CC/USD ⭐ | 0.07735 | 66.88 | +0.97% | 4.54x | 3205 | STRONG 98/100 | HIGH 60/100 | Consider small entry |
+| 1 | CC/USD ⭐ | 0.07803 | 64.53 | +0.74% | 3.44x | 3222 | STRONG 92/100 | HIGH 66/100 | Consider small entry |
 
-**Same-run overlap:** FUN/USD, CC/USD
+**Same-run overlap:** CC/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
