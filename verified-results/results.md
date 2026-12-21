@@ -2,33 +2,33 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-21T01:20:42.249743+00:00
+**UTC as-of:** 2026-12-21T01:36:41.525770+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/50705570528
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/50707824888
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 3c6fb0078b326e70655cb20f5a9b906931693bf0 (atomic ledger/results publication)
-**Ledger generation:** 4832 (remote push/readback verified)
+**Previous ledger commit:** 4315c6ed1e9369fa05304dd1d65b227323d882db (atomic ledger/results publication)
+**Ledger generation:** 4833 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 4s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 623; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 605; valid market observations: 604; OHLC screened: 9.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | ALGO/USD | 0.10905 | 71.869 | 71.801 | +2.60% | +0.93% | 0.54x | 2.8 | 2026-12-21T01:20:38.390977+00:00 | Not calibrated | MODERATE 66/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 2 | TRUST/USD | 0.08115 | 47.094 | 33.629 | +1.55% | -0.31% | 2.86x | 26.0 | 2026-12-21T01:20:38.390977+00:00 | Not calibrated | WEAK 44/100 | VERY_HIGH 78/100 | Watch | WATCH |
-| 3 | MON/USD | 0.00809 | 27.398 | 32.495 | +0.75% | +0.12% | 0.43x | 12.3 | 2026-12-21T01:20:38.390977+00:00 | Not calibrated | WEAK 29/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
-| 4 | PIEVERSE/USD | 3.7858 | 25.583 | 32.123 | +0.48% | +0.29% | 0.20x | 10.6 | 2026-12-21T01:20:38.390977+00:00 | Not calibrated | WEAK 38/100 | VERY_HIGH 81/100 | Watch | WATCH |
+| 1 | ALGO/USD | 0.10833 | 67.841 | 62.881 | +1.92% | -0.87% | 1.93x | 11.1 | 2026-12-21T01:36:38.796188+00:00 | Not calibrated | MODERATE 49/100 | HIGH 67/100 | Watch | WATCH |
+| 2 | MON/USD | 0.00815 | 35.968 | 31.538 | +1.49% | +0.49% | 1.20x | 24.6 | 2026-12-21T01:36:38.796188+00:00 | Not calibrated | WEAK 43/100 | VERY_HIGH 79/100 | Watch | WATCH |
+| 3 | PIEVERSE/USD | 3.7916 | 25.650 | 32.940 | +0.63% | +0.06% | 0.24x | 11.1 | 2026-12-21T01:36:38.796188+00:00 | Not calibrated | WEAK 28/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
+| 4 | TRUST/USD | 0.08015 | 21.486 | 28.419 | +0.30% | -1.21% | 0.91x | 18.7 | 2026-12-21T01:36:38.796188+00:00 | Not calibrated | WEAK 11/100 | VERY_HIGH 83/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | ALGO/USD | 71.801 | 0.10905 | +0.93% | 0.54x |
-| 2 | TRUST/USD | 33.629 | 0.08115 | -0.31% | 2.86x |
-| 3 | MON/USD | 32.495 | 0.00809 | +0.12% | 0.43x |
-| 4 | PIEVERSE/USD | 32.123 | 3.7858 | +0.29% | 0.20x |
+| 1 | ALGO/USD | 62.881 | 0.10833 | -0.87% | 1.93x |
+| 2 | PIEVERSE/USD | 32.940 | 3.7916 | +0.06% | 0.24x |
+| 3 | MON/USD | 31.538 | 0.00815 | +0.49% | 1.20x |
+| 4 | TRUST/USD | 28.419 | 0.08015 | -1.21% | 0.91x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -44,8 +44,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 4832; predictions: 47509; observations: 2919649.
-- Matured sampled outcomes across 1/6/24/48h: 140562; gap abstentions: 46259. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 4833; predictions: 47513; observations: 2920253.
+- Matured sampled outcomes across 1/6/24/48h: 140562; gap abstentions: 46301. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 994 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -61,23 +61,23 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 50705570528 · **Generation:** 4832 · **Legacy run:** 50705570528
-**Main quote time:** 2026-12-21T01:20:42.249743+00:00 · **Legacy report time:** 2026-12-21T01:21:26.355586+00:00
+**Writer:** 50707824888 · **Generation:** 4833 · **Legacy run:** 50707824888
+**Main quote time:** 2026-12-21T01:36:41.525770+00:00 · **Legacy report time:** 2026-12-21T01:37:08.925387+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | ALGO/USD | 0.10905 | 71.87 | +0.93% | 0.54x | MODERATE 66/100 | VERY_HIGH 70/100 | Watch |
-| 2 | TRUST/USD | 0.08115 | 47.09 | -0.31% | 2.86x | WEAK 44/100 | VERY_HIGH 78/100 | Watch |
-| 3 | MON/USD | 0.00809 | 27.40 | +0.12% | 0.43x | WEAK 29/100 | VERY_HIGH 81/100 | Do nothing |
-| 4 | PIEVERSE/USD | 3.7858 | 25.58 | +0.29% | 0.20x | WEAK 38/100 | VERY_HIGH 81/100 | Watch |
+| 1 | ALGO/USD | 0.10833 | 67.84 | -0.87% | 1.93x | MODERATE 49/100 | HIGH 67/100 | Watch |
+| 2 | MON/USD ⭐ | 0.00815 | 35.97 | +0.49% | 1.20x | MODERATE 53/100 | VERY_HIGH 79/100 | Watch |
+| 3 | PIEVERSE/USD | 3.7916 | 25.65 | +0.06% | 0.24x | WEAK 28/100 | VERY_HIGH 81/100 | Do nothing |
+| 4 | TRUST/USD | 0.08015 | 21.49 | -1.21% | 0.91x | WEAK 11/100 | VERY_HIGH 83/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
+| 1 | MON/USD ⭐ | 0.00813 | 38.30 | +0.49% | 1.20x | 2288 | MODERATE 54/100 | VERY_HIGH 79/100 | Watch |
 
-**Same-run overlap:** None
+**Same-run overlap:** MON/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
