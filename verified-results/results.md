@@ -2,37 +2,37 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-21T07:42:48.785133+00:00
+**UTC as-of:** 2026-12-21T07:57:31.334207+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/50753098515
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/50754514459
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 8ac9c189645681054b82b45062c9df3e54dd9a3f (atomic ledger/results publication)
-**Ledger generation:** 4859 (remote push/readback verified)
+**Previous ledger commit:** a6e685f0ff0417a69be5ad0f22411ea7f03c4162 (atomic ledger/results publication)
+**Ledger generation:** 4860 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 5s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Freshness:** Kraken public ticker client-observed, max quote age 4s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 623; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 605; valid market observations: 604; OHLC screened: 15.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | INJ/USD | 5.053 | 69.096 | 52.904 | +3.12% | +0.24% | 2.99x | 9.9 | 2026-12-21T07:42:43.806524+00:00 | Not calibrated | STRONG 90/100 | HIGH 60/100 | Watch | WATCH |
-| 2 | PIEVERSE/USD | 3.8301 | 51.986 | 38.214 | +1.66% | -0.25% | 5.38x | 13.9 | 2026-12-21T07:42:43.806524+00:00 | Not calibrated | MODERATE 51/100 | VERY_HIGH 72/100 | Watch | WATCH |
-| 3 | TAO/USD | 170.0927 | 45.330 | 52.105 | +0.45% | +0.18% | 0.23x | 5.3 | 2026-12-21T07:42:43.806524+00:00 | Not calibrated | WEAK 43/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 4 | UNI/USD | 4.481 | 44.528 | 48.484 | +1.66% | +0.51% | 0.35x | 5.1 | 2026-12-21T07:42:43.806524+00:00 | Not calibrated | MODERATE 52/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 5 | SKY/USD | 0.04511 | 37.449 | 37.381 | +1.19% | -0.31% | 1.16x | 4.4 | 2026-12-21T07:42:43.806524+00:00 | Not calibrated | WEAK 29/100 | VERY_HIGH 80/100 | Do nothing | WATCH |
-| 6 | DCR/USD | 7.468 | 24.593 | 27.691 | +0.34% | +0.03% | 0.68x | 10.7 | 2026-12-21T07:42:43.806524+00:00 | Not calibrated | WEAK 27/100 | EXTREME 88/100 | Do nothing | WATCH |
+| 1 | INJ/USD | 5.083 | 77.950 | 59.284 | +3.73% | +0.73% | 2.61x | 5.9 | 2026-12-21T07:57:27.205160+00:00 | Not calibrated | STRONG 94/100 | HIGH 60/100 | Consider small entry | WATCH |
+| 2 | TAO/USD | 170.4611 | 66.091 | 53.023 | +0.67% | +0.18% | 2.22x | 6.4 | 2026-12-21T07:57:27.205160+00:00 | Not calibrated | STRONG 78/100 | HIGH 55/100 | Watch | WATCH |
+| 3 | DCR/USD | 7.508 | 46.038 | 29.500 | +0.87% | +0.31% | 6.58x | 14.7 | 2026-12-21T07:57:27.205160+00:00 | Not calibrated | STRONG 73/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 4 | SKY/USD | 0.04529 | 39.834 | 39.118 | +1.59% | +0.31% | 0.92x | 6.6 | 2026-12-21T07:57:27.205160+00:00 | Not calibrated | MODERATE 50/100 | VERY_HIGH 74/100 | Watch | WATCH |
+| 5 | UNI/USD | 4.471 | 39.001 | 47.494 | +1.43% | -0.20% | 0.25x | 4.0 | 2026-12-21T07:57:27.205160+00:00 | Not calibrated | WEAK 25/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 6 | PIEVERSE/USD | 3.8115 | 35.438 | 36.241 | +1.16% | -0.25% | 1.04x | 10.8 | 2026-12-21T07:57:27.205160+00:00 | Not calibrated | WEAK 23/100 | VERY_HIGH 79/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | INJ/USD | 52.904 | 5.053 | +0.24% | 2.99x |
-| 2 | TAO/USD | 52.105 | 170.0927 | +0.18% | 0.23x |
-| 3 | UNI/USD | 48.484 | 4.481 | +0.51% | 0.35x |
-| 4 | PIEVERSE/USD | 38.214 | 3.8301 | -0.25% | 5.38x |
-| 5 | SKY/USD | 37.381 | 0.04511 | -0.31% | 1.16x |
-| 6 | DCR/USD | 27.691 | 7.468 | +0.03% | 0.68x |
+| 1 | INJ/USD | 59.284 | 5.083 | +0.73% | 2.61x |
+| 2 | TAO/USD | 53.023 | 170.4611 | +0.18% | 2.22x |
+| 3 | UNI/USD | 47.494 | 4.471 | -0.20% | 0.25x |
+| 4 | SKY/USD | 39.118 | 0.04529 | +0.31% | 0.92x |
+| 5 | PIEVERSE/USD | 36.241 | 3.8115 | -0.25% | 1.04x |
+| 6 | DCR/USD | 29.500 | 7.508 | +0.31% | 6.58x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -48,8 +48,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 4859; predictions: 47658; observations: 2935957.
-- Matured sampled outcomes across 1/6/24/48h: 140696; gap abstentions: 46943. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 4860; predictions: 47664; observations: 2936561.
+- Matured sampled outcomes across 1/6/24/48h: 140707; gap abstentions: 46962. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 994 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -65,25 +65,27 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 50753098515 · **Generation:** 4859 · **Legacy run:** 50753098515
-**Main quote time:** 2026-12-21T07:42:48.785133+00:00 · **Legacy report time:** 2026-12-21T07:43:29.503075+00:00
+**Writer:** 50754514459 · **Generation:** 4860 · **Legacy run:** 50754514459
+**Main quote time:** 2026-12-21T07:57:31.334207+00:00 · **Legacy report time:** 2026-12-21T07:58:03.824064+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | INJ/USD ⭐ | 5.053 | 69.10 | +0.24% | 2.99x | STRONG 100/100 | HIGH 60/100 | Consider small entry |
-| 2 | PIEVERSE/USD | 3.8301 | 51.99 | -0.25% | 5.38x | MODERATE 51/100 | VERY_HIGH 72/100 | Watch |
-| 3 | TAO/USD | 170.0927 | 45.33 | +0.18% | 0.23x | WEAK 43/100 | VERY_HIGH 70/100 | Watch |
-| 4 | UNI/USD | 4.481 | 44.53 | +0.51% | 0.35x | MODERATE 52/100 | VERY_HIGH 70/100 | Watch |
-| 5 | SKY/USD | 0.04511 | 37.45 | -0.31% | 1.16x | WEAK 29/100 | VERY_HIGH 80/100 | Do nothing |
-| 6 | DCR/USD | 7.468 | 24.59 | +0.03% | 0.68x | WEAK 27/100 | EXTREME 88/100 | Do nothing |
+| 1 | INJ/USD ⭐ | 5.083 | 77.95 | +0.73% | 2.61x | STRONG 100/100 | HIGH 60/100 | Consider small entry |
+| 2 | TAO/USD ⭐ | 170.4611 | 66.09 | +0.18% | 2.22x | STRONG 88/100 | HIGH 55/100 | Watch |
+| 3 | DCR/USD ⭐ | 7.508 | 46.04 | +0.31% | 6.58x | STRONG 83/100 | VERY_HIGH 73/100 | Watch |
+| 4 | SKY/USD | 0.04529 | 39.83 | +0.31% | 0.92x | MODERATE 50/100 | VERY_HIGH 74/100 | Watch |
+| 5 | UNI/USD | 4.471 | 39.00 | -0.20% | 0.25x | WEAK 25/100 | VERY_HIGH 76/100 | Do nothing |
+| 6 | PIEVERSE/USD | 3.8115 | 35.44 | -0.25% | 1.04x | WEAK 23/100 | VERY_HIGH 79/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | INJ/USD ⭐ | 5.046 | 70.03 | +0.24% | 2.99x | 3622 | STRONG 100/100 | HIGH 60/100 | Consider small entry |
+| 1 | INJ/USD ⭐ | 5.085 | 79.60 | +0.73% | 2.61x | 3677 | STRONG 100/100 | HIGH 60/100 | Consider small entry |
+| 2 | TAO/USD ⭐ | 170.4611 | 62.86 | +0.18% | 2.22x | 7625 | STRONG 86/100 | HIGH 55/100 | Watch |
+| 3 | DCR/USD ⭐ | 7.542 | 44.18 | +0.31% | 6.58x | 2261 | STRONG 87/100 | HIGH 67/100 | Consider small entry |
 
-**Same-run overlap:** INJ/USD
+**Same-run overlap:** INJ/USD, TAO/USD, DCR/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
