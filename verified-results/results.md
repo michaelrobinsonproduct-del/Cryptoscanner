@@ -2,37 +2,35 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-21T12:02:41.760019+00:00
+**UTC as-of:** 2026-12-21T12:17:39.604472+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/50794914984
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/50797404894
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 3fb2d2067f1e9ec610220117c0c27d932111fdcd (atomic ledger/results publication)
-**Ledger generation:** 4880 (remote push/readback verified)
+**Previous ledger commit:** 8e48e00b0d0f4c12492e30f5cf87ef5ea6d1d1d8 (atomic ledger/results publication)
+**Ledger generation:** 4881 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 4s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 623; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 605; valid market observations: 604; OHLC screened: 12.
+**Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 623; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 605; valid market observations: 604; OHLC screened: 11.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | TRUST/USD | 0.08891 | 91.641 | 73.356 | +11.26% | +0.66% | 5.20x | 12.4 | 2026-12-21T12:02:37.310767+00:00 | Not calibrated | STRONG 96/100 | HIGH 66/100 | Consider small entry | WATCH |
-| 2 | ENSO/USD | 0.331 | 52.708 | 60.080 | +6.12% | +0.18% | 0.17x | 27.2 | 2026-12-21T12:02:37.310767+00:00 | Not calibrated | WEAK 36/100 | EXTREME 94/100 | Do nothing | WATCH |
-| 3 | PROS/USD | 0.6877 | 42.962 | 43.226 | +3.04% | +0.95% | 0.50x | 20.4 | 2026-12-21T12:02:37.310767+00:00 | Not calibrated | WEAK 41/100 | EXTREME 87/100 | Do nothing | WATCH |
-| 4 | DRIFT/USD | 0.006083 | 41.337 | 46.080 | +3.08% | +0.06% | 0.49x | 13.1 | 2026-12-21T12:02:37.310767+00:00 | Not calibrated | WEAK 36/100 | EXTREME 88/100 | Do nothing | WATCH |
-| 5 | AUD/USD | 0.64827 | 37.983 | 39.988 | +0.29% | +0.00% | 0.80x | 1.1 | 2026-12-21T12:02:37.310767+00:00 | Not calibrated | WEAK 39/100 | HIGH 62/100 | Watch | WATCH |
-| 6 | PIEVERSE/USD | 3.7842 | 19.152 | 21.808 | +0.44% | -1.75% | 1.61x | 29.1 | 2026-12-21T12:02:37.310767+00:00 | Not calibrated | WEAK 20/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
+| 1 | ENSO/USD | 0.3404 | 67.401 | 64.103 | +9.14% | +1.47% | 0.59x | 23.5 | 2026-12-21T12:17:36.517409+00:00 | Not calibrated | MODERATE 54/100 | EXTREME 94/100 | Do nothing | WATCH |
+| 2 | SKY/USD | 0.04576 | 44.119 | 45.944 | +2.65% | -0.50% | 1.07x | 8.7 | 2026-12-21T12:17:36.517409+00:00 | Not calibrated | WEAK 32/100 | VERY_HIGH 73/100 | Do nothing | WATCH |
+| 3 | DRIFT/USD | 0.006091 | 34.112 | 46.211 | +3.22% | -1.20% | 0.39x | 14.8 | 2026-12-21T12:17:36.517409+00:00 | Not calibrated | WEAK 17/100 | EXTREME 98/100 | Do nothing | WATCH |
+| 4 | AUD/USD | 0.64822 | 33.621 | 40.184 | +0.28% | -0.01% | 0.35x | 0.8 | 2026-12-21T12:17:36.517409+00:00 | Not calibrated | WEAK 22/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 5 | PROS/USD | 0.676 | 32.731 | 26.372 | +1.29% | -1.73% | 6.66x | 29.6 | 2026-12-21T12:17:36.517409+00:00 | Not calibrated | WEAK 36/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | TRUST/USD | 73.356 | 0.08891 | +0.66% | 5.20x |
-| 2 | ENSO/USD | 60.080 | 0.331 | +0.18% | 0.17x |
-| 3 | DRIFT/USD | 46.080 | 0.006083 | +0.06% | 0.49x |
-| 4 | PROS/USD | 43.226 | 0.6877 | +0.95% | 0.50x |
-| 5 | AUD/USD | 39.988 | 0.64827 | +0.00% | 0.80x |
-| 6 | PIEVERSE/USD | 21.808 | 3.7842 | -1.75% | 1.61x |
+| 1 | ENSO/USD | 64.103 | 0.3404 | +1.47% | 0.59x |
+| 2 | DRIFT/USD | 46.211 | 0.006091 | -1.20% | 0.39x |
+| 3 | SKY/USD | 45.944 | 0.04576 | -0.50% | 1.07x |
+| 4 | AUD/USD | 40.184 | 0.64822 | -0.01% | 0.35x |
+| 5 | PROS/USD | 26.372 | 0.676 | -1.73% | 6.66x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -48,8 +46,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 4880; predictions: 47804; observations: 2948640.
-- Matured sampled outcomes across 1/6/24/48h: 140922; gap abstentions: 47328. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 4881; predictions: 47809; observations: 2949244.
+- Matured sampled outcomes across 1/6/24/48h: 140935; gap abstentions: 47362. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 994 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -65,25 +63,25 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 50794914984 · **Generation:** 4880 · **Legacy run:** 50794914984
-**Main quote time:** 2026-12-21T12:02:41.760019+00:00 · **Legacy report time:** 2026-12-21T12:03:20.367160+00:00
+**Writer:** 50797404894 · **Generation:** 4881 · **Legacy run:** 50797404894
+**Main quote time:** 2026-12-21T12:17:39.604472+00:00 · **Legacy report time:** 2026-12-21T12:18:17.440754+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | TRUST/USD ⭐ | 0.08891 | 91.64 | +0.66% | 5.20x | STRONG 100/100 | HIGH 66/100 | Consider small entry |
-| 2 | ENSO/USD | 0.331 | 52.71 | +0.18% | 0.17x | WEAK 36/100 | EXTREME 94/100 | Do nothing |
-| 3 | PROS/USD | 0.6877 | 42.96 | +0.95% | 0.50x | WEAK 41/100 | EXTREME 87/100 | Do nothing |
-| 4 | DRIFT/USD | 0.006083 | 41.34 | +0.06% | 0.49x | WEAK 36/100 | EXTREME 88/100 | Do nothing |
-| 5 | AUD/USD | 0.64827 | 37.98 | +0.00% | 0.80x | WEAK 39/100 | HIGH 62/100 | Watch |
-| 6 | PIEVERSE/USD | 3.7842 | 19.15 | -1.75% | 1.61x | WEAK 20/100 | VERY_HIGH 82/100 | Do nothing |
+| 1 | ENSO/USD | 0.3404 | 67.40 | +1.47% | 0.59x | MODERATE 54/100 | EXTREME 94/100 | Do nothing |
+| 2 | SKY/USD | 0.04576 | 44.12 | -0.50% | 1.07x | WEAK 32/100 | VERY_HIGH 73/100 | Do nothing |
+| 3 | DRIFT/USD | 0.006091 | 34.11 | -1.20% | 0.39x | WEAK 17/100 | EXTREME 98/100 | Do nothing |
+| 4 | AUD/USD | 0.64822 | 33.62 | -0.01% | 0.35x | WEAK 22/100 | VERY_HIGH 76/100 | Do nothing |
+| 5 | PROS/USD | 0.676 | 32.73 | -1.73% | 6.66x | WEAK 36/100 | VERY_HIGH 82/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | TRUST/USD ⭐ | 0.08907 | 82.70 | +0.66% | 5.20x | 3277 | STRONG 100/100 | HIGH 66/100 | Consider small entry |
+| 1 | TRUST/USD | 0.09135 | 85.26 | +1.46% | 4.30x | 3383 | STRONG 88/100 | VERY_HIGH 72/100 | Watch |
+| 2 | PIEVERSE/USD | 3.7724 | 36.04 | +0.86% | 6.04x | 2809 | MODERATE 63/100 | VERY_HIGH 72/100 | Watch |
 
-**Same-run overlap:** TRUST/USD
+**Same-run overlap:** None
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
