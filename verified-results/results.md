@@ -2,45 +2,47 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-22T05:32:42.218340+00:00
+**UTC as-of:** 2026-12-22T05:43:17.208113+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/50980662680
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/50982936148
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 32124f65f240d59bf35e13462a8b8be25b9797f3 (atomic ledger/results publication)
-**Ledger generation:** 4975 (remote push/readback verified)
+**Previous ledger commit:** 1698dbc565bd916102a3f5f299b4f546e2d09871 (atomic ledger/results publication)
+**Ledger generation:** 4976 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 9s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 623; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 605; valid market observations: 603; OHLC screened: 23.
+**Freshness:** Kraken public ticker client-observed, max quote age 7s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 623; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 605; valid market observations: 604; OHLC screened: 24.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | GRASS/USD | 0.3145 | 60.332 | 68.655 | +7.16% | -2.00% | 1.17x | 15.9 | 2026-12-22T05:32:33.490647+00:00 | Not calibrated | WEAK 35/100 | EXTREME 90/100 | Do nothing | WATCH |
-| 2 | CC/USD | 0.08173 | 57.681 | 45.717 | +1.83% | -0.61% | 7.79x | 6.1 | 2026-12-22T05:32:33.490647+00:00 | Not calibrated | MODERATE 59/100 | HIGH 66/100 | Watch | WATCH |
-| 3 | ONDO/USD | 0.15101 | 56.809 | 66.148 | +2.25% | -0.36% | 0.24x | 9.3 | 2026-12-22T05:32:33.490647+00:00 | Not calibrated | WEAK 33/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 4 | BCH/USD | 179 | 54.381 | 43.942 | +1.45% | -0.91% | 8.43x | 7.3 | 2026-12-22T05:32:33.490647+00:00 | Not calibrated | MODERATE 57/100 | HIGH 61/100 | Watch | WATCH |
-| 5 | VVV/USD | 29.45 | 52.999 | 57.790 | +1.17% | -1.11% | 1.08x | 8.8 | 2026-12-22T05:32:33.490647+00:00 | Not calibrated | WEAK 36/100 | VERY_HIGH 72/100 | Watch | WATCH |
-| 6 | PEARL/USD | 1.4452 | 50.714 | 47.687 | +1.84% | -0.08% | 1.34x | 0.7 | 2026-12-22T05:32:33.490647+00:00 | Not calibrated | MODERATE 45/100 | HIGH 66/100 | Watch | WATCH |
-| 7 | DCR/USD | 7.423 | 46.551 | 38.780 | +1.68% | -0.07% | 1.81x | 9.4 | 2026-12-22T05:32:33.490647+00:00 | Not calibrated | WEAK 43/100 | HIGH 66/100 | Watch | WATCH |
-| 8 | AKE/USD | 0.00039484 | 42.309 | 29.829 | +1.01% | -0.50% | 5.81x | 16.2 | 2026-12-22T05:32:33.490647+00:00 | Not calibrated | MODERATE 46/100 | VERY_HIGH 79/100 | Watch | WATCH |
-| 9 | INJ/USD | 4.922 | 23.316 | 34.878 | +0.35% | -1.48% | 0.59x | 6.1 | 2026-12-22T05:32:33.490647+00:00 | Not calibrated | WEAK 17/100 | EXTREME 85/100 | Do nothing | WATCH |
-| 10 | CAP/USD | 0.095824 | 22.667 | 30.819 | +0.33% | -0.19% | 0.28x | 6.1 | 2026-12-22T05:32:33.490647+00:00 | Not calibrated | WEAK 16/100 | EXTREME 88/100 | Do nothing | WATCH |
+| 1 | GRASS/USD | 0.3142 | 87.668 | 70.271 | +7.05% | +0.48% | 2.92x | 12.7 | 2026-12-22T05:43:10.681993+00:00 | Not calibrated | STRONG 94/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 2 | CC/USD | 0.08206 | 59.651 | 48.054 | +2.24% | -0.68% | 5.88x | 7.3 | 2026-12-22T05:43:10.681993+00:00 | Not calibrated | MODERATE 60/100 | HIGH 66/100 | Watch | WATCH |
+| 3 | BCH/USD | 179.6 | 58.360 | 47.365 | +1.79% | -0.80% | 2.64x | 5.0 | 2026-12-22T05:43:10.681993+00:00 | Not calibrated | MODERATE 59/100 | HIGH 61/100 | Watch | WATCH |
+| 4 | ONDO/USD | 0.1518 | 54.509 | 68.602 | +2.79% | -1.33% | 0.26x | 11.9 | 2026-12-22T05:43:10.681993+00:00 | Not calibrated | WEAK 27/100 | EXTREME 86/100 | Do nothing | WATCH |
+| 5 | VVV/USD | 29.411 | 53.153 | 57.483 | +1.04% | -0.54% | 0.84x | 7.5 | 2026-12-22T05:43:10.681993+00:00 | Not calibrated | WEAK 32/100 | HIGH 68/100 | Do nothing | WATCH |
+| 6 | INJ/USD | 4.928 | 47.167 | 34.801 | +0.47% | -0.53% | 18.39x | 8.1 | 2026-12-22T05:43:10.681993+00:00 | Not calibrated | MODERATE 54/100 | HIGH 66/100 | Watch | WATCH |
+| 7 | MON/USD | 0.00747 | 46.823 | 30.480 | +0.54% | +0.27% | 5.00x | 13.4 | 2026-12-22T05:43:10.681993+00:00 | Not calibrated | STRONG 73/100 | HIGH 66/100 | Watch | WATCH |
+| 8 | DGAI/USD | 0.7293 | 43.619 | 50.865 | +3.52% | -1.70% | 1.13x | 34.6 | 2026-12-22T05:43:10.681993+00:00 | Not calibrated | WEAK 22/100 | VERY_HIGH 84/100 | Do nothing | WATCH |
+| 9 | PEARL/USD | 1.4406 | 41.037 | 45.415 | +1.51% | -0.36% | 0.74x | 0.7 | 2026-12-22T05:43:10.681993+00:00 | Not calibrated | WEAK 26/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
+| 10 | DCR/USD | 7.42 | 33.619 | 37.145 | +1.64% | -0.04% | 0.67x | 12.1 | 2026-12-22T05:43:10.681993+00:00 | Not calibrated | WEAK 17/100 | EXTREME 87/100 | Do nothing | WATCH |
+| 11 | WLD/USD | 0.2407 | 30.026 | 33.961 | +0.67% | -0.42% | 0.81x | 12.5 | 2026-12-22T05:43:10.681993+00:00 | Not calibrated | WEAK 15/100 | VERY_HIGH 79/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | GRASS/USD | 68.655 | 0.3145 | -2.00% | 1.17x |
-| 2 | ONDO/USD | 66.148 | 0.15101 | -0.36% | 0.24x |
-| 3 | VVV/USD | 57.790 | 29.45 | -1.11% | 1.08x |
-| 4 | PEARL/USD | 47.687 | 1.4452 | -0.08% | 1.34x |
-| 5 | CC/USD | 45.717 | 0.08173 | -0.61% | 7.79x |
-| 6 | BCH/USD | 43.942 | 179 | -0.91% | 8.43x |
-| 7 | DCR/USD | 38.780 | 7.423 | -0.07% | 1.81x |
-| 8 | INJ/USD | 34.878 | 4.922 | -1.48% | 0.59x |
-| 9 | CAP/USD | 30.819 | 0.095824 | -0.19% | 0.28x |
-| 10 | AKE/USD | 29.829 | 0.00039484 | -0.50% | 5.81x |
+| 1 | GRASS/USD | 70.271 | 0.3142 | +0.48% | 2.92x |
+| 2 | ONDO/USD | 68.602 | 0.1518 | -1.33% | 0.26x |
+| 3 | VVV/USD | 57.483 | 29.411 | -0.54% | 0.84x |
+| 4 | DGAI/USD | 50.865 | 0.7293 | -1.70% | 1.13x |
+| 5 | CC/USD | 48.054 | 0.08206 | -0.68% | 5.88x |
+| 6 | BCH/USD | 47.365 | 179.6 | -0.80% | 2.64x |
+| 7 | PEARL/USD | 45.415 | 1.4406 | -0.36% | 0.74x |
+| 8 | DCR/USD | 37.145 | 7.42 | -0.04% | 0.67x |
+| 9 | INJ/USD | 34.801 | 4.928 | -0.53% | 18.39x |
+| 10 | WLD/USD | 33.961 | 0.2407 | -0.42% | 0.81x |
+| 11 | MON/USD | 30.480 | 0.00747 | +0.27% | 5.00x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -56,8 +58,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 4975; predictions: 48405; observations: 3006014.
-- Matured sampled outcomes across 1/6/24/48h: 142085; gap abstentions: 48632. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 4976; predictions: 48416; observations: 3006618.
+- Matured sampled outcomes across 1/6/24/48h: 142108; gap abstentions: 48632. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 995 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -73,29 +75,30 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 50980662680 · **Generation:** 4975 · **Legacy run:** 50980662680
-**Main quote time:** 2026-12-22T05:32:42.218340+00:00 · **Legacy report time:** 2026-12-22T05:33:30.742602+00:00
+**Writer:** 50982936148 · **Generation:** 4976 · **Legacy run:** 50982936148
+**Main quote time:** 2026-12-22T05:43:17.208113+00:00 · **Legacy report time:** 2026-12-22T05:44:06.574961+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | GRASS/USD | 0.3145 | 60.33 | -2.00% | 1.17x | WEAK 35/100 | EXTREME 90/100 | Do nothing |
-| 2 | CC/USD | 0.08173 | 57.68 | -0.61% | 7.79x | MODERATE 59/100 | HIGH 66/100 | Watch |
-| 3 | ONDO/USD | 0.15101 | 56.81 | -0.36% | 0.24x | WEAK 33/100 | VERY_HIGH 76/100 | Do nothing |
-| 4 | BCH/USD | 179 | 54.38 | -0.91% | 8.43x | MODERATE 57/100 | HIGH 61/100 | Watch |
-| 5 | VVV/USD | 29.45 | 53.00 | -1.11% | 1.08x | WEAK 36/100 | VERY_HIGH 72/100 | Watch |
-| 6 | PEARL/USD | 1.4452 | 50.71 | -0.08% | 1.34x | MODERATE 45/100 | HIGH 66/100 | Watch |
-| 7 | DCR/USD | 7.423 | 46.55 | -0.07% | 1.81x | WEAK 43/100 | HIGH 66/100 | Watch |
-| 8 | AKE/USD | 0.00039484 | 42.31 | -0.50% | 5.81x | MODERATE 46/100 | VERY_HIGH 79/100 | Watch |
-| 9 | INJ/USD | 4.922 | 23.32 | -1.48% | 0.59x | WEAK 17/100 | EXTREME 85/100 | Do nothing |
-| 10 | CAP/USD | 0.095824 | 22.67 | -0.19% | 0.28x | WEAK 16/100 | EXTREME 88/100 | Do nothing |
+| 1 | GRASS/USD ⭐ | 0.3142 | 87.67 | +0.48% | 2.92x | STRONG 100/100 | VERY_HIGH 73/100 | Watch |
+| 2 | CC/USD | 0.08206 | 59.65 | -0.68% | 5.88x | MODERATE 60/100 | HIGH 66/100 | Watch |
+| 3 | BCH/USD | 179.6 | 58.36 | -0.80% | 2.64x | MODERATE 59/100 | HIGH 61/100 | Watch |
+| 4 | ONDO/USD | 0.1518 | 54.51 | -1.33% | 0.26x | WEAK 27/100 | EXTREME 86/100 | Do nothing |
+| 5 | VVV/USD | 29.411 | 53.15 | -0.54% | 0.84x | WEAK 32/100 | HIGH 68/100 | Do nothing |
+| 6 | INJ/USD | 4.928 | 47.17 | -0.53% | 18.39x | MODERATE 54/100 | HIGH 66/100 | Watch |
+| 7 | MON/USD | 0.00747 | 46.82 | +0.27% | 5.00x | STRONG 73/100 | HIGH 66/100 | Watch |
+| 8 | DGAI/USD | 0.7293 | 43.62 | -1.70% | 1.13x | WEAK 22/100 | VERY_HIGH 84/100 | Do nothing |
+| 9 | PEARL/USD | 1.4406 | 41.04 | -0.36% | 0.74x | WEAK 26/100 | VERY_HIGH 81/100 | Do nothing |
+| 10 | DCR/USD | 7.42 | 33.62 | -0.04% | 0.67x | WEAK 17/100 | EXTREME 87/100 | Do nothing |
+| 11 | WLD/USD | 0.2407 | 30.03 | -0.42% | 0.81x | WEAK 15/100 | VERY_HIGH 79/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
+| 1 | GRASS/USD ⭐ | 0.3142 | 65.80 | +0.48% | 2.92x | 923 | STRONG 93/100 | VERY_HIGH 73/100 | Watch |
 
-**Same-run overlap:** None
+**Same-run overlap:** GRASS/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
