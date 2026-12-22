@@ -2,27 +2,29 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-22T01:07:12.156108+00:00
+**UTC as-of:** 2026-12-22T01:17:55.216652+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/50941130175
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/50942714437
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** f5d7c7fbf2b22bd5da8fad458595e5e7883cef04 (atomic ledger/results publication)
-**Ledger generation:** 4949 (remote push/readback verified)
+**Previous ledger commit:** 3f32357688e03f18abe75ab0e57189c6b7b02c8c (atomic ledger/results publication)
+**Ledger generation:** 4950 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 623; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 605; valid market observations: 604; OHLC screened: 7.
+**Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 623; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 605; valid market observations: 604; OHLC screened: 9.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | ONDO/USD | 0.15633 | 92.010 | 89.915 | +5.86% | +0.43% | 0.99x | 12.2 | 2026-12-22T01:07:09.847474+00:00 | Not calibrated | STRONG 71/100 | HIGH 68/100 | Watch | WATCH |
+| 1 | ONDO/USD | 0.1555 | 86.616 | 87.245 | +5.30% | +0.45% | 0.71x | 9.6 | 2026-12-22T01:17:52.105016+00:00 | Not calibrated | STRONG 73/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 2 | QNT/USD | 116.51 | 30.140 | 36.601 | +0.73% | -0.03% | 0.37x | 7.7 | 2026-12-22T01:17:52.105016+00:00 | Not calibrated | WEAK 20/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | ONDO/USD | 89.915 | 0.15633 | +0.43% | 0.99x |
+| 1 | ONDO/USD | 87.245 | 0.1555 | +0.45% | 0.71x |
+| 2 | QNT/USD | 36.601 | 116.51 | -0.03% | 0.37x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -38,15 +40,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 4949; predictions: 48159; observations: 2990312.
-- Matured sampled outcomes across 1/6/24/48h: 141677; gap abstentions: 48519. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 4950; predictions: 48161; observations: 2990916.
+- Matured sampled outcomes across 1/6/24/48h: 141693; gap abstentions: 48527. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 994 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 6; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 7; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -55,18 +57,19 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 50941130175 · **Generation:** 4949 · **Legacy run:** 50941130175
-**Main quote time:** 2026-12-22T01:07:12.156108+00:00 · **Legacy report time:** 2026-12-22T01:07:47.175784+00:00
+**Writer:** 50942714437 · **Generation:** 4950 · **Legacy run:** 50942714437
+**Main quote time:** 2026-12-22T01:17:55.216652+00:00 · **Legacy report time:** 2026-12-22T01:18:37.258547+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | ONDO/USD | 0.15633 | 92.01 | +0.43% | 0.99x | STRONG 71/100 | HIGH 68/100 | Watch |
+| 1 | ONDO/USD | 0.1555 | 86.62 | +0.45% | 0.71x | STRONG 73/100 | VERY_HIGH 70/100 | Watch |
+| 2 | QNT/USD | 116.51 | 30.14 | -0.03% | 0.37x | WEAK 20/100 | VERY_HIGH 81/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | GEN/USD | 0.03428 | 83.97 | +4.81% | 1.67x | 5182 | STRONG 77/100 | VERY_HIGH 82/100 | Watch |
+| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
 
 **Same-run overlap:** None
 A ⭐ means both independently executed scanners identified the exact same /USD market.
