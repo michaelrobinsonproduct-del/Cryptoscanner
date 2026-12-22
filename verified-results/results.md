@@ -2,12 +2,12 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-22T08:57:57.771817+00:00
+**UTC as-of:** 2026-12-22T09:08:16.862984+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/51015763817
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/51017666582
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 5149753282a5104cf6dd67b79f1bc8cdae2ff921 (atomic ledger/results publication)
-**Ledger generation:** 4996 (remote push/readback verified)
+**Previous ledger commit:** e6a3bdee9756bb55e83cac3d656779d4fab48378 (atomic ledger/results publication)
+**Ledger generation:** 4997 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 6s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 623; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 605; valid market observations: 603; OHLC screened: 24.
@@ -16,27 +16,35 @@
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | ALGO/USD | 0.09895 | 88.401 | 61.033 | +2.66% | +2.47% | 13.24x | 25.1 | 2026-12-22T08:57:51.568172+00:00 | Not calibrated | STRONG 89/100 | HIGH 67/100 | Consider small entry | WATCH |
-| 2 | WLD/USD | 0.2493 | 87.599 | 62.173 | +4.27% | +2.08% | 4.93x | 8.0 | 2026-12-22T08:57:51.568172+00:00 | Not calibrated | STRONG 99/100 | HIGH 60/100 | Consider small entry | WATCH |
-| 3 | ONDO/USD | 0.15356 | 74.061 | 77.007 | +3.98% | +0.10% | 0.66x | 11.7 | 2026-12-22T08:57:51.568172+00:00 | Not calibrated | MODERATE 52/100 | VERY_HIGH 76/100 | Watch | WATCH |
-| 4 | XBT/USD | 45541 | 70.552 | 63.439 | +1.21% | -0.02% | 1.72x | 0.0 | 2026-12-22T08:57:51.568172+00:00 | Not calibrated | MODERATE 55/100 | HIGH 61/100 | Watch | WATCH |
-| 5 | CC/USD | 0.0846 | 69.564 | 70.128 | +5.41% | +0.20% | 0.84x | 9.5 | 2026-12-22T08:57:51.568172+00:00 | Not calibrated | MODERATE 65/100 | HIGH 62/100 | Watch | WATCH |
-| 6 | DGAI/USD | 0.73171 | 63.209 | 62.433 | +3.87% | -0.03% | 1.09x | 16.5 | 2026-12-22T08:57:51.568172+00:00 | Not calibrated | WEAK 37/100 | VERY_HIGH 74/100 | Watch | WATCH |
-| 7 | DCR/USD | 7.44 | 51.239 | 43.736 | +1.92% | +0.00% | 1.75x | 1.3 | 2026-12-22T08:57:51.568172+00:00 | Not calibrated | MODERATE 61/100 | HIGH 67/100 | Watch | WATCH |
-| 8 | BNB/USD | 443.88 | 44.991 | 38.521 | +0.66% | +0.14% | 1.58x | 3.6 | 2026-12-22T08:57:51.568172+00:00 | Not calibrated | MODERATE 57/100 | HIGH 60/100 | Watch | WATCH |
+| 1 | ALGO/USD | 0.10198 | 118.418 | 83.786 | +5.80% | +3.93% | 33.79x | 23.6 | 2026-12-22T09:08:10.583112+00:00 | Not calibrated | STRONG 95/100 | VERY_HIGH 77/100 | Watch | WATCH |
+| 2 | GEN/USD | 0.03365 | 100.820 | 78.769 | +10.04% | +1.41% | 5.69x | 5.9 | 2026-12-22T09:08:10.583112+00:00 | Not calibrated | STRONG 100/100 | HIGH 55/100 | Consider small entry | WATCH |
+| 3 | CC/USD | 0.08479 | 78.078 | 73.035 | +5.64% | +0.99% | 1.01x | 7.1 | 2026-12-22T09:08:10.583112+00:00 | Not calibrated | STRONG 74/100 | HIGH 62/100 | Watch | WATCH |
+| 4 | ONDO/USD | 0.15372 | 77.639 | 78.746 | +4.09% | -0.20% | 0.99x | 9.8 | 2026-12-22T09:08:10.583112+00:00 | Not calibrated | WEAK 44/100 | HIGH 68/100 | Watch | WATCH |
+| 5 | XBT/USD | 45512.1 | 71.753 | 62.990 | +1.14% | +0.18% | 1.79x | 0.0 | 2026-12-22T09:08:10.583112+00:00 | Not calibrated | STRONG 71/100 | HIGH 55/100 | Watch | WATCH |
+| 6 | WLD/USD | 0.2467 | 70.919 | 56.523 | +3.18% | -0.12% | 2.55x | 4.0 | 2026-12-22T09:08:10.583112+00:00 | Not calibrated | MODERATE 65/100 | HIGH 66/100 | Watch | WATCH |
+| 7 | FUN/USD | 0.00879 | 65.269 | 50.047 | +3.53% | +0.23% | 2.41x | 11.4 | 2026-12-22T09:08:10.583112+00:00 | Not calibrated | STRONG 83/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 8 | DGAI/USD | 0.7326 | 62.145 | 63.542 | +3.99% | -0.07% | 0.90x | 16.1 | 2026-12-22T09:08:10.583112+00:00 | Not calibrated | WEAK 31/100 | VERY_HIGH 74/100 | Do nothing | WATCH |
+| 9 | ZEC/USD | 611.47 | 57.384 | 53.555 | +0.37% | +0.50% | 1.13x | 8.0 | 2026-12-22T09:08:10.583112+00:00 | Not calibrated | MODERATE 64/100 | HIGH 62/100 | Watch | WATCH |
+| 10 | XLM/USD | 0.111686 | 57.369 | 46.392 | +0.26% | +0.34% | 1.93x | 2.9 | 2026-12-22T09:08:10.583112+00:00 | Not calibrated | STRONG 74/100 | HIGH 55/100 | Watch | WATCH |
+| 11 | PEARL/USD | 1.4374 | 40.796 | 41.544 | +1.29% | -0.34% | 1.10x | 6.3 | 2026-12-22T09:08:10.583112+00:00 | Not calibrated | WEAK 30/100 | VERY_HIGH 73/100 | Do nothing | WATCH |
+| 12 | BNB/USD | 443.61 | 33.378 | 38.228 | +0.59% | +0.17% | 0.43x | 3.2 | 2026-12-22T09:08:10.583112+00:00 | Not calibrated | WEAK 37/100 | VERY_HIGH 75/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | ONDO/USD | 77.007 | 0.15356 | +0.10% | 0.66x |
-| 2 | CC/USD | 70.128 | 0.0846 | +0.20% | 0.84x |
-| 3 | XBT/USD | 63.439 | 45541 | -0.02% | 1.72x |
-| 4 | DGAI/USD | 62.433 | 0.73171 | -0.03% | 1.09x |
-| 5 | WLD/USD | 62.173 | 0.2493 | +2.08% | 4.93x |
-| 6 | ALGO/USD | 61.033 | 0.09895 | +2.47% | 13.24x |
-| 7 | DCR/USD | 43.736 | 7.44 | +0.00% | 1.75x |
-| 8 | BNB/USD | 38.521 | 443.88 | +0.14% | 1.58x |
+| 1 | ALGO/USD | 83.786 | 0.10198 | +3.93% | 33.79x |
+| 2 | GEN/USD | 78.769 | 0.03365 | +1.41% | 5.69x |
+| 3 | ONDO/USD | 78.746 | 0.15372 | -0.20% | 0.99x |
+| 4 | CC/USD | 73.035 | 0.08479 | +0.99% | 1.01x |
+| 5 | DGAI/USD | 63.542 | 0.7326 | -0.07% | 0.90x |
+| 6 | XBT/USD | 62.990 | 45512.1 | +0.18% | 1.79x |
+| 7 | WLD/USD | 56.523 | 0.2467 | -0.12% | 2.55x |
+| 8 | ZEC/USD | 53.555 | 611.47 | +0.50% | 1.13x |
+| 9 | FUN/USD | 50.047 | 0.00879 | +0.23% | 2.41x |
+| 10 | XLM/USD | 46.392 | 0.111686 | +0.34% | 1.93x |
+| 11 | PEARL/USD | 41.544 | 1.4374 | -0.34% | 1.10x |
+| 12 | BNB/USD | 38.228 | 443.61 | +0.17% | 0.43x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -52,15 +60,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 4996; predictions: 48608; observations: 3018694.
-- Matured sampled outcomes across 1/6/24/48h: 142453; gap abstentions: 48729. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 4997; predictions: 48620; observations: 3019297.
+- Matured sampled outcomes across 1/6/24/48h: 142491; gap abstentions: 48739. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 997 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 16; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 12; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -69,30 +77,36 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 51015763817 · **Generation:** 4996 · **Legacy run:** 51015763817
-**Main quote time:** 2026-12-22T08:57:57.771817+00:00 · **Legacy report time:** 2026-12-22T08:58:33.949833+00:00
+**Writer:** 51017666582 · **Generation:** 4997 · **Legacy run:** 51017666582
+**Main quote time:** 2026-12-22T09:08:16.862984+00:00 · **Legacy report time:** 2026-12-22T09:09:07.918039+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | ALGO/USD ⭐ | 0.09895 | 88.40 | +2.47% | 13.24x | STRONG 99/100 | HIGH 67/100 | Consider small entry |
-| 2 | WLD/USD ⭐ | 0.2493 | 87.60 | +2.08% | 4.93x | STRONG 100/100 | HIGH 60/100 | Consider small entry |
-| 3 | ONDO/USD | 0.15356 | 74.06 | +0.10% | 0.66x | MODERATE 52/100 | VERY_HIGH 76/100 | Watch |
-| 4 | XBT/USD | 45541 | 70.55 | -0.02% | 1.72x | MODERATE 55/100 | HIGH 61/100 | Watch |
-| 5 | CC/USD | 0.0846 | 69.56 | +0.20% | 0.84x | MODERATE 65/100 | HIGH 62/100 | Watch |
-| 6 | DGAI/USD | 0.73171 | 63.21 | -0.03% | 1.09x | WEAK 37/100 | VERY_HIGH 74/100 | Watch |
-| 7 | DCR/USD | 7.44 | 51.24 | +0.00% | 1.75x | MODERATE 61/100 | HIGH 67/100 | Watch |
-| 8 | BNB/USD | 443.88 | 44.99 | +0.14% | 1.58x | MODERATE 57/100 | HIGH 60/100 | Watch |
+| 1 | ALGO/USD ⭐ | 0.10198 | 118.42 | +3.93% | 33.79x | STRONG 100/100 | VERY_HIGH 77/100 | Watch |
+| 2 | GEN/USD | 0.03365 | 100.82 | +1.41% | 5.69x | STRONG 100/100 | HIGH 55/100 | Consider small entry |
+| 3 | CC/USD ⭐ | 0.08479 | 78.08 | +0.99% | 1.01x | STRONG 84/100 | HIGH 62/100 | Watch |
+| 4 | ONDO/USD | 0.15372 | 77.64 | -0.20% | 0.99x | WEAK 44/100 | HIGH 68/100 | Watch |
+| 5 | XBT/USD ⭐ | 45512.1 | 71.75 | +0.18% | 1.79x | STRONG 81/100 | HIGH 55/100 | Watch |
+| 6 | WLD/USD | 0.2467 | 70.92 | -0.12% | 2.55x | MODERATE 65/100 | HIGH 66/100 | Watch |
+| 7 | FUN/USD ⭐ | 0.00879 | 65.27 | +0.23% | 2.41x | STRONG 93/100 | VERY_HIGH 73/100 | Watch |
+| 8 | DGAI/USD | 0.7326 | 62.14 | -0.07% | 0.90x | WEAK 31/100 | VERY_HIGH 74/100 | Do nothing |
+| 9 | ZEC/USD ⭐ | 611.47 | 57.38 | +0.50% | 1.13x | STRONG 74/100 | HIGH 62/100 | Watch |
+| 10 | XLM/USD ⭐ | 0.111686 | 57.37 | +0.34% | 1.93x | STRONG 84/100 | HIGH 55/100 | Consider small entry |
+| 11 | PEARL/USD | 1.4374 | 40.80 | -0.34% | 1.10x | WEAK 30/100 | VERY_HIGH 73/100 | Do nothing |
+| 12 | BNB/USD | 443.61 | 33.38 | +0.17% | 0.43x | WEAK 37/100 | VERY_HIGH 75/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | ALGO/USD ⭐ | 0.0997 | 93.63 | +2.47% | 13.24x | 10169 | STRONG 100/100 | HIGH 61/100 | Consider small entry |
-| 2 | WLD/USD ⭐ | 0.2501 | 88.07 | +2.08% | 4.93x | 4366 | STRONG 100/100 | HIGH 66/100 | Consider small entry |
-| 3 | FUN/USD | 0.00881 | 75.11 | +0.57% | 2.39x | 3909 | STRONG 83/100 | VERY_HIGH 79/100 | Watch |
-| 4 | AUD/USD | 0.64994 | 44.31 | +0.10% | 1.36x | 4600 | MODERATE 57/100 | HIGH 55/100 | Watch |
+| 1 | ALGO/USD ⭐ | 0.10118 | 100.00 | +3.93% | 33.79x | 10998 | STRONG 100/100 | VERY_HIGH 71/100 | Watch |
+| 2 | CC/USD ⭐ | 0.08474 | 77.25 | +0.99% | 1.01x | 5507 | STRONG 84/100 | HIGH 62/100 | Watch |
+| 3 | FUN/USD ⭐ | 0.00879 | 71.31 | +0.23% | 2.41x | 3922 | STRONG 96/100 | VERY_HIGH 73/100 | Watch |
+| 4 | XBT/USD ⭐ | 45521.1 | 69.59 | +0.18% | 1.79x | 160118 | STRONG 80/100 | HIGH 55/100 | Watch |
+| 5 | ZEC/USD ⭐ | 611.81 | 50.27 | +0.50% | 1.13x | 24667 | STRONG 70/100 | HIGH 62/100 | Watch |
+| 6 | XLM/USD ⭐ | 0.111682 | 49.76 | +0.34% | 1.93x | 7385 | STRONG 80/100 | HIGH 55/100 | Consider small entry |
 
-**Same-run overlap:** ALGO/USD, WLD/USD
+**Same-run overlap:** ALGO/USD, CC/USD, XBT/USD, FUN/USD, ZEC/USD, XLM/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
