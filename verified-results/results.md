@@ -2,47 +2,49 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-22T07:03:24.609622+00:00
+**UTC as-of:** 2026-12-22T07:15:26.996693+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/50995570652
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/50997271528
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 929acc04f70d3e7dbe77319565897e02ea4c6e8a (atomic ledger/results publication)
-**Ledger generation:** 4984 (remote push/readback verified)
+**Previous ledger commit:** 5863f8eba65c69678637e7151a3df6781de32950 (atomic ledger/results publication)
+**Ledger generation:** 4985 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 5s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 623; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 605; valid market observations: 603; OHLC screened: 17.
+**Freshness:** Kraken public ticker client-observed, max quote age 6s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 623; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 605; valid market observations: 604; OHLC screened: 18.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | CC/USD | 0.08248 | 67.711 | 52.772 | +2.77% | -0.01% | 3.07x | 6.1 | 2026-12-22T07:03:19.243793+00:00 | Not calibrated | MODERATE 64/100 | HIGH 66/100 | Watch | WATCH |
-| 2 | ONDO/USD | 0.15182 | 65.447 | 66.374 | +2.80% | +0.16% | 0.83x | 16.5 | 2026-12-22T07:03:19.243793+00:00 | Not calibrated | MODERATE 48/100 | HIGH 68/100 | Watch | WATCH |
-| 3 | FET/USD | 0.0814 | 64.883 | 44.279 | +3.04% | +1.12% | 8.86x | 24.6 | 2026-12-22T07:03:19.243793+00:00 | Not calibrated | STRONG 77/100 | VERY_HIGH 72/100 | Watch | WATCH |
-| 4 | VVV/USD | 29.484 | 62.076 | 61.517 | +1.29% | +0.32% | 0.90x | 3.4 | 2026-12-22T07:03:19.243793+00:00 | Not calibrated | MODERATE 61/100 | HIGH 62/100 | Watch | WATCH |
-| 5 | BCH/USD | 177.37 | 51.942 | 38.680 | +0.52% | -0.35% | 79.86x | 6.2 | 2026-12-22T07:03:19.243793+00:00 | Not calibrated | MODERATE 56/100 | HIGH 61/100 | Watch | WATCH |
-| 6 | WLD/USD | 0.2402 | 46.839 | 34.874 | +0.46% | -0.12% | 2.26x | 8.3 | 2026-12-22T07:03:19.243793+00:00 | Not calibrated | MODERATE 53/100 | HIGH 66/100 | Watch | WATCH |
-| 7 | ENSO/USD | 0.3428 | 45.724 | 56.146 | +6.53% | -0.44% | 0.18x | 41.0 | 2026-12-22T07:03:19.243793+00:00 | Not calibrated | WEAK 13/100 | EXTREME 100/100 | Do nothing | WATCH |
-| 8 | CAP/USD | 0.097013 | 39.779 | 40.575 | +1.58% | +0.05% | 0.90x | 4.3 | 2026-12-22T07:03:19.243793+00:00 | Not calibrated | WEAK 40/100 | HIGH 67/100 | Watch | WATCH |
-| 9 | PEARL/USD | 1.4398 | 38.204 | 43.479 | +1.46% | -0.32% | 0.63x | 4.2 | 2026-12-22T07:03:19.243793+00:00 | Not calibrated | WEAK 24/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
-| 10 | PROS/USD | 0.6791 | 37.944 | 34.875 | +1.98% | +1.16% | 0.72x | 20.6 | 2026-12-22T07:03:19.243793+00:00 | Not calibrated | WEAK 39/100 | EXTREME 94/100 | Do nothing | WATCH |
-| 11 | DCR/USD | 7.432 | 31.588 | 39.707 | +1.81% | -0.07% | 0.22x | 9.4 | 2026-12-22T07:03:19.243793+00:00 | Not calibrated | WEAK 21/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
+| 1 | ONDO/USD | 0.15413 | 85.170 | 78.748 | +4.37% | +2.18% | 0.55x | 13.6 | 2026-12-22T07:15:20.619057+00:00 | Not calibrated | MODERATE 68/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 2 | ALGO/USD | 0.09667 | 68.950 | 51.344 | +0.29% | +0.52% | 7.01x | 11.4 | 2026-12-22T07:15:20.619057+00:00 | Not calibrated | STRONG 84/100 | HIGH 61/100 | Watch | WATCH |
+| 3 | FET/USD | 0.0815 | 68.793 | 51.330 | +3.16% | +0.49% | 5.52x | 12.3 | 2026-12-22T07:15:20.619057+00:00 | Not calibrated | STRONG 84/100 | HIGH 66/100 | Watch | WATCH |
+| 4 | DGAI/USD | 0.73229 | 56.139 | 57.253 | +3.95% | -0.27% | 1.02x | 28.0 | 2026-12-22T07:15:20.619057+00:00 | Not calibrated | WEAK 28/100 | VERY_HIGH 80/100 | Do nothing | WATCH |
+| 5 | ENSO/USD | 0.343 | 52.498 | 57.616 | +6.59% | +0.15% | 0.42x | 38.0 | 2026-12-22T07:15:20.619057+00:00 | Not calibrated | WEAK 31/100 | EXTREME 94/100 | Do nothing | WATCH |
+| 6 | PROS/USD | 0.691 | 51.974 | 48.297 | +3.77% | +1.92% | 0.41x | 18.9 | 2026-12-22T07:15:20.619057+00:00 | Not calibrated | MODERATE 51/100 | EXTREME 88/100 | Do nothing | WATCH |
+| 7 | VVV/USD | 29.34 | 48.258 | 57.087 | +0.80% | -0.85% | 0.54x | 5.1 | 2026-12-22T07:15:20.619057+00:00 | Not calibrated | WEAK 29/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 8 | PEARL/USD | 1.4462 | 42.482 | 41.502 | +1.91% | +0.44% | 0.88x | 14.6 | 2026-12-22T07:15:20.619057+00:00 | Not calibrated | MODERATE 46/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 9 | CAP/USD | 0.097622 | 39.817 | 39.527 | +2.21% | +0.57% | 0.74x | 15.4 | 2026-12-22T07:15:20.619057+00:00 | Not calibrated | MODERATE 45/100 | VERY_HIGH 81/100 | Watch | WATCH |
+| 10 | CC/USD | 0.08186 | 39.518 | 49.756 | +1.99% | -0.62% | 0.29x | 1.2 | 2026-12-22T07:15:20.619057+00:00 | Not calibrated | WEAK 25/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
+| 11 | WLD/USD | 0.2418 | 36.028 | 35.498 | +1.13% | +0.75% | 0.68x | 16.6 | 2026-12-22T07:15:20.619057+00:00 | Not calibrated | WEAK 43/100 | VERY_HIGH 81/100 | Watch | WATCH |
+| 12 | DCR/USD | 7.43 | 33.816 | 40.189 | +1.78% | +0.18% | 0.28x | 8.1 | 2026-12-22T07:15:20.619057+00:00 | Not calibrated | WEAK 37/100 | VERY_HIGH 75/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | ONDO/USD | 66.374 | 0.15182 | +0.16% | 0.83x |
-| 2 | VVV/USD | 61.517 | 29.484 | +0.32% | 0.90x |
-| 3 | ENSO/USD | 56.146 | 0.3428 | -0.44% | 0.18x |
-| 4 | CC/USD | 52.772 | 0.08248 | -0.01% | 3.07x |
-| 5 | FET/USD | 44.279 | 0.0814 | +1.12% | 8.86x |
-| 6 | PEARL/USD | 43.479 | 1.4398 | -0.32% | 0.63x |
-| 7 | CAP/USD | 40.575 | 0.097013 | +0.05% | 0.90x |
-| 8 | DCR/USD | 39.707 | 7.432 | -0.07% | 0.22x |
-| 9 | BCH/USD | 38.680 | 177.37 | -0.35% | 79.86x |
-| 10 | PROS/USD | 34.875 | 0.6791 | +1.16% | 0.72x |
-| 11 | WLD/USD | 34.874 | 0.2402 | -0.12% | 2.26x |
+| 1 | ONDO/USD | 78.748 | 0.15413 | +2.18% | 0.55x |
+| 2 | ENSO/USD | 57.616 | 0.343 | +0.15% | 0.42x |
+| 3 | DGAI/USD | 57.253 | 0.73229 | -0.27% | 1.02x |
+| 4 | VVV/USD | 57.087 | 29.34 | -0.85% | 0.54x |
+| 5 | ALGO/USD | 51.344 | 0.09667 | +0.52% | 7.01x |
+| 6 | FET/USD | 51.330 | 0.0815 | +0.49% | 5.52x |
+| 7 | CC/USD | 49.756 | 0.08186 | -0.62% | 0.29x |
+| 8 | PROS/USD | 48.297 | 0.691 | +1.92% | 0.41x |
+| 9 | PEARL/USD | 41.502 | 1.4462 | +0.44% | 0.88x |
+| 10 | DCR/USD | 40.189 | 7.43 | +0.18% | 0.28x |
+| 11 | CAP/USD | 39.527 | 0.097622 | +0.57% | 0.74x |
+| 12 | WLD/USD | 35.498 | 0.2418 | +0.75% | 0.68x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -58,8 +60,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 4984; predictions: 48498; observations: 3011449.
-- Matured sampled outcomes across 1/6/24/48h: 142256; gap abstentions: 48669. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 4985; predictions: 48510; observations: 3012053.
+- Matured sampled outcomes across 1/6/24/48h: 142265; gap abstentions: 48669. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 995 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -75,28 +77,29 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 50995570652 · **Generation:** 4984 · **Legacy run:** 50995570652
-**Main quote time:** 2026-12-22T07:03:24.609622+00:00 · **Legacy report time:** 2026-12-22T07:04:14.520519+00:00
+**Writer:** 50997271528 · **Generation:** 4985 · **Legacy run:** 50997271528
+**Main quote time:** 2026-12-22T07:15:26.996693+00:00 · **Legacy report time:** 2026-12-22T07:16:16.504105+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | CC/USD | 0.08248 | 67.71 | -0.01% | 3.07x | MODERATE 64/100 | HIGH 66/100 | Watch |
-| 2 | ONDO/USD | 0.15182 | 65.45 | +0.16% | 0.83x | MODERATE 48/100 | HIGH 68/100 | Watch |
-| 3 | FET/USD ⭐ | 0.0814 | 64.88 | +1.12% | 8.86x | STRONG 87/100 | VERY_HIGH 72/100 | Watch |
-| 4 | VVV/USD | 29.484 | 62.08 | +0.32% | 0.90x | MODERATE 61/100 | HIGH 62/100 | Watch |
-| 5 | BCH/USD | 177.37 | 51.94 | -0.35% | 79.86x | MODERATE 56/100 | HIGH 61/100 | Watch |
-| 6 | WLD/USD | 0.2402 | 46.84 | -0.12% | 2.26x | MODERATE 53/100 | HIGH 66/100 | Watch |
-| 7 | ENSO/USD | 0.3428 | 45.72 | -0.44% | 0.18x | WEAK 13/100 | EXTREME 100/100 | Do nothing |
-| 8 | CAP/USD | 0.097013 | 39.78 | +0.05% | 0.90x | WEAK 40/100 | HIGH 67/100 | Watch |
-| 9 | PEARL/USD | 1.4398 | 38.20 | -0.32% | 0.63x | WEAK 24/100 | VERY_HIGH 81/100 | Do nothing |
-| 10 | PROS/USD | 0.6791 | 37.94 | +1.16% | 0.72x | WEAK 39/100 | EXTREME 94/100 | Do nothing |
-| 11 | DCR/USD | 7.432 | 31.59 | -0.07% | 0.22x | WEAK 21/100 | VERY_HIGH 81/100 | Do nothing |
+| 1 | ONDO/USD | 0.15413 | 85.17 | +2.18% | 0.55x | MODERATE 68/100 | VERY_HIGH 76/100 | Watch |
+| 2 | ALGO/USD | 0.09667 | 68.95 | +0.52% | 7.01x | STRONG 84/100 | HIGH 61/100 | Watch |
+| 3 | FET/USD ⭐ | 0.0815 | 68.79 | +0.49% | 5.52x | STRONG 94/100 | HIGH 66/100 | Consider small entry |
+| 4 | DGAI/USD | 0.73229 | 56.14 | -0.27% | 1.02x | WEAK 28/100 | VERY_HIGH 80/100 | Do nothing |
+| 5 | ENSO/USD | 0.343 | 52.50 | +0.15% | 0.42x | WEAK 31/100 | EXTREME 94/100 | Do nothing |
+| 6 | PROS/USD | 0.691 | 51.97 | +1.92% | 0.41x | MODERATE 51/100 | EXTREME 88/100 | Do nothing |
+| 7 | VVV/USD | 29.34 | 48.26 | -0.85% | 0.54x | WEAK 29/100 | VERY_HIGH 76/100 | Do nothing |
+| 8 | PEARL/USD | 1.4462 | 42.48 | +0.44% | 0.88x | MODERATE 46/100 | VERY_HIGH 73/100 | Watch |
+| 9 | CAP/USD | 0.097622 | 39.82 | +0.57% | 0.74x | MODERATE 45/100 | VERY_HIGH 81/100 | Watch |
+| 10 | CC/USD | 0.08186 | 39.52 | -0.62% | 0.29x | WEAK 25/100 | VERY_HIGH 81/100 | Do nothing |
+| 11 | WLD/USD | 0.2418 | 36.03 | +0.75% | 0.68x | WEAK 43/100 | VERY_HIGH 81/100 | Watch |
+| 12 | DCR/USD | 7.43 | 33.82 | +0.18% | 0.28x | WEAK 37/100 | VERY_HIGH 75/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | FET/USD ⭐ | 0.0814 | 73.01 | +1.12% | 8.86x | 4457 | STRONG 92/100 | VERY_HIGH 72/100 | Watch |
+| 1 | FET/USD ⭐ | 0.0814 | 71.13 | +0.49% | 5.52x | 4495 | STRONG 91/100 | VERY_HIGH 72/100 | Watch |
 
 **Same-run overlap:** FET/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
