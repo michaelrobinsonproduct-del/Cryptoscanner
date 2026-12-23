@@ -2,27 +2,27 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-23T03:35:36.109026+00:00
+**UTC as-of:** 2026-12-23T03:49:26.162838+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/51238087679
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/51240448828
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 7aa6cf52a4943b541559736c6e62b9191aacae04 (atomic ledger/results publication)
-**Ledger generation:** 5101 (remote push/readback verified)
+**Previous ledger commit:** 1392a82112c574822b609e9efcd817a6747b5036 (atomic ledger/results publication)
+**Ledger generation:** 5102 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 600; OHLC screened: 6.
+**Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 600; OHLC screened: 8.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | MON/USD | 0.00801 | 46.465 | 33.004 | +0.25% | +0.50% | 2.10x | 12.5 | 2026-12-23T03:35:34.114116+00:00 | Not calibrated | STRONG 73/100 | HIGH 61/100 | Watch | WATCH |
+| 1 | MON/USD | 0.00812 | 64.788 | 42.887 | +1.63% | +1.38% | 3.17x | 12.3 | 2026-12-23T03:49:23.525741+00:00 | Not calibrated | STRONG 82/100 | HIGH 61/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | MON/USD | 33.004 | 0.00801 | +0.50% | 2.10x |
+| 1 | MON/USD | 42.887 | 0.00812 | +1.38% | 3.17x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -38,15 +38,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 5101; predictions: 49669; observations: 3080960.
-- Matured sampled outcomes across 1/6/24/48h: 145442; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
-- Observed +30% hits: 1017 (sampled only; not a success-rate estimate).
+- Persisted scans: 5102; predictions: 49670; observations: 3081560.
+- Matured sampled outcomes across 1/6/24/48h: 145486; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Observed +30% hits: 1019 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 5; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 7; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -55,18 +55,18 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 51238087679 · **Generation:** 5101 · **Legacy run:** 51238087679
-**Main quote time:** 2026-12-23T03:35:36.109026+00:00 · **Legacy report time:** 2026-12-23T03:36:30.557078+00:00
+**Writer:** 51240448828 · **Generation:** 5102 · **Legacy run:** 51240448828
+**Main quote time:** 2026-12-23T03:49:26.162838+00:00 · **Legacy report time:** 2026-12-23T03:50:14.407151+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | MON/USD ⭐ | 0.00801 | 46.46 | +0.50% | 2.10x | STRONG 83/100 | HIGH 61/100 | Consider small entry |
+| 1 | MON/USD ⭐ | 0.00812 | 64.79 | +1.38% | 3.17x | STRONG 92/100 | HIGH 61/100 | Consider small entry |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | MON/USD ⭐ | 0.00801 | 35.39 | +0.50% | 2.10x | 4839 | STRONG 78/100 | HIGH 61/100 | Consider small entry |
+| 1 | MON/USD ⭐ | 0.00812 | 56.05 | +1.62% | 2.27x | 4885 | STRONG 88/100 | HIGH 61/100 | Consider small entry |
 
 **Same-run overlap:** MON/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
