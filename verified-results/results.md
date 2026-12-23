@@ -2,12 +2,12 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-23T01:38:58.298317+00:00
+**UTC as-of:** 2026-12-23T01:49:02.048426+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/51219667358
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/51221278177
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 53fc1119f0c273e7565e78ac0c956b7547e7b619 (atomic ledger/results publication)
-**Ledger generation:** 5093 (remote push/readback verified)
+**Previous ledger commit:** 32946225805023b1d2f229bc6dd0662e5d65a482 (atomic ledger/results publication)
+**Ledger generation:** 5094 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 599; OHLC screened: 7.
@@ -16,13 +16,13 @@
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | CHZ/USD | 0.006518 | -2.366 | 18.643 | +0.96% | -2.43% | 0.12x | 38.3 | 2026-12-23T01:38:55.938067+00:00 | Not calibrated | WEAK 0/100 | EXTREME 100/100 | Do nothing | WATCH |
+| 1 | CHZ/USD | 0.006554 | 20.077 | 27.800 | +1.52% | -0.58% | 0.52x | 27.8 | 2026-12-23T01:49:00.031156+00:00 | Not calibrated | WEAK 5/100 | EXTREME 100/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | CHZ/USD | 18.643 | 0.006518 | -2.43% | 0.12x |
+| 1 | CHZ/USD | 27.800 | 0.006554 | -0.58% | 0.52x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -38,9 +38,9 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 5093; predictions: 49659; observations: 3076161.
-- Matured sampled outcomes across 1/6/24/48h: 145160; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
-- Observed +30% hits: 1014 (sampled only; not a success-rate estimate).
+- Persisted scans: 5094; predictions: 49660; observations: 3076760.
+- Matured sampled outcomes across 1/6/24/48h: 145195; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Observed +30% hits: 1015 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
@@ -55,18 +55,18 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 51219667358 · **Generation:** 5093 · **Legacy run:** 51219667358
-**Main quote time:** 2026-12-23T01:38:58.298317+00:00 · **Legacy report time:** 2026-12-23T01:39:38.065174+00:00
+**Writer:** 51221278177 · **Generation:** 5094 · **Legacy run:** 51221278177
+**Main quote time:** 2026-12-23T01:49:02.048426+00:00 · **Legacy report time:** 2026-12-23T01:49:55.329729+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | CHZ/USD | 0.006518 | -2.37 | -2.43% | 0.12x | WEAK 0/100 | EXTREME 100/100 | Do nothing |
+| 1 | CHZ/USD | 0.006554 | 20.08 | -0.58% | 0.52x | WEAK 5/100 | EXTREME 100/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | TRX/USD | 0.283319 | 39.82 | +0.07% | 1.03x | 5060 | MODERATE 45/100 | HIGH 62/100 | Watch |
+| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
 
 **Same-run overlap:** None
 A ⭐ means both independently executed scanners identified the exact same /USD market.
