@@ -2,35 +2,37 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-23T13:04:57.103451+00:00
+**UTC as-of:** 2026-12-23T13:14:50.977581+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/51338203924
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/51340185498
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 2772de2b0560d8e8bdaacca50afa6e535cd4bd5d (atomic ledger/results publication)
-**Ledger generation:** 5154 (remote push/readback verified)
+**Previous ledger commit:** 488358f668b37727a71b1e3cb3861f87b84a621f (atomic ledger/results publication)
+**Ledger generation:** 5155 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 6s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 601; OHLC screened: 17.
+**Freshness:** Kraken public ticker client-observed, max quote age 7s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 601; OHLC screened: 19.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | MON/USD | 0.00857 | 68.551 | 73.757 | +7.26% | -0.12% | 0.54x | 23.4 | 2026-12-23T13:04:50.901970+00:00 | Not calibrated | WEAK 29/100 | EXTREME 88/100 | Do nothing | WATCH |
-| 2 | ONDO/USD | 0.15797 | 56.468 | 44.617 | +0.73% | -0.63% | 4.66x | 10.1 | 2026-12-23T13:04:50.901970+00:00 | Not calibrated | MODERATE 53/100 | HIGH 67/100 | Watch | WATCH |
-| 3 | ASTER/USD | 0.40791 | 33.066 | 35.525 | +1.10% | +0.70% | 0.41x | 9.1 | 2026-12-23T13:04:50.901970+00:00 | Not calibrated | MODERATE 47/100 | VERY_HIGH 75/100 | Watch | WATCH |
-| 4 | TRUMP/USD | 0.7643 | 16.851 | 28.571 | +0.53% | -0.61% | 0.13x | 14.4 | 2026-12-23T13:04:50.901970+00:00 | Not calibrated | WEAK 8/100 | EXTREME 87/100 | Do nothing | WATCH |
-| 5 | XTEN/USD | 0.1676 | 2.427 | 19.151 | +0.36% | -1.46% | 0.06x | 29.6 | 2026-12-23T13:04:50.901970+00:00 | Not calibrated | WEAK 0/100 | EXTREME 100/100 | Do nothing | WATCH |
+| 1 | MON/USD | 0.00851 | 69.811 | 73.787 | +6.51% | +0.23% | 0.49x | 23.5 | 2026-12-23T13:14:43.720816+00:00 | Not calibrated | MODERATE 55/100 | VERY_HIGH 82/100 | Watch | WATCH |
+| 2 | VVV/USD | 30.283 | 68.282 | 65.299 | +2.44% | +0.37% | 1.11x | 8.3 | 2026-12-23T13:14:43.720816+00:00 | Not calibrated | MODERATE 69/100 | HIGH 62/100 | Watch | WATCH |
+| 3 | ASTER/USD | 0.40706 | 35.326 | 34.177 | +0.88% | +0.19% | 1.02x | 8.8 | 2026-12-23T13:14:43.720816+00:00 | Not calibrated | WEAK 43/100 | HIGH 67/100 | Watch | WATCH |
+| 4 | WLFI/USD | 0.00672 | 33.319 | 49.674 | +4.51% | -1.90% | 0.31x | 29.8 | 2026-12-23T13:14:43.720816+00:00 | Not calibrated | WEAK 12/100 | EXTREME 97/100 | Do nothing | WATCH |
+| 5 | TRUMP/USD | 0.7672 | 18.599 | 29.296 | +0.91% | -0.53% | 0.20x | 18.3 | 2026-12-23T13:14:43.720816+00:00 | Not calibrated | WEAK 9/100 | EXTREME 87/100 | Do nothing | WATCH |
+| 6 | XTEN/USD | 0.1679 | 5.605 | 23.224 | +0.54% | -1.75% | 0.11x | 23.9 | 2026-12-23T13:14:43.720816+00:00 | Not calibrated | WEAK 0/100 | EXTREME 100/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | MON/USD | 73.757 | 0.00857 | -0.12% | 0.54x |
-| 2 | ONDO/USD | 44.617 | 0.15797 | -0.63% | 4.66x |
-| 3 | ASTER/USD | 35.525 | 0.40791 | +0.70% | 0.41x |
-| 4 | TRUMP/USD | 28.571 | 0.7643 | -0.61% | 0.13x |
-| 5 | XTEN/USD | 19.151 | 0.1676 | -1.46% | 0.06x |
+| 1 | MON/USD | 73.787 | 0.00851 | +0.23% | 0.49x |
+| 2 | VVV/USD | 65.299 | 30.283 | +0.37% | 1.11x |
+| 3 | WLFI/USD | 49.674 | 0.00672 | -1.90% | 0.31x |
+| 4 | ASTER/USD | 34.177 | 0.40706 | +0.19% | 1.02x |
+| 5 | TRUMP/USD | 29.296 | 0.7672 | -0.53% | 0.20x |
+| 6 | XTEN/USD | 23.224 | 0.1679 | -1.75% | 0.11x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -46,15 +48,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 5154; predictions: 49882; observations: 3112806.
-- Matured sampled outcomes across 1/6/24/48h: 146801; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
-- Observed +30% hits: 1054 (sampled only; not a success-rate estimate).
+- Persisted scans: 5155; predictions: 49888; observations: 3113407.
+- Matured sampled outcomes across 1/6/24/48h: 146818; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Observed +30% hits: 1055 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 12; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 13; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -63,24 +65,25 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 51338203924 · **Generation:** 5154 · **Legacy run:** 51338203924
-**Main quote time:** 2026-12-23T13:04:57.103451+00:00 · **Legacy report time:** 2026-12-23T13:05:56.549949+00:00
+**Writer:** 51340185498 · **Generation:** 5155 · **Legacy run:** 51340185498
+**Main quote time:** 2026-12-23T13:14:50.977581+00:00 · **Legacy report time:** 2026-12-23T13:15:42.140346+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | MON/USD | 0.00857 | 68.55 | -0.12% | 0.54x | WEAK 29/100 | EXTREME 88/100 | Do nothing |
-| 2 | ONDO/USD | 0.15797 | 56.47 | -0.63% | 4.66x | MODERATE 53/100 | HIGH 67/100 | Watch |
-| 3 | ASTER/USD | 0.40791 | 33.07 | +0.70% | 0.41x | MODERATE 47/100 | VERY_HIGH 75/100 | Watch |
-| 4 | TRUMP/USD | 0.7643 | 16.85 | -0.61% | 0.13x | WEAK 8/100 | EXTREME 87/100 | Do nothing |
-| 5 | XTEN/USD | 0.1676 | 2.43 | -1.46% | 0.06x | WEAK 0/100 | EXTREME 100/100 | Do nothing |
+| 1 | MON/USD | 0.00851 | 69.81 | +0.23% | 0.49x | MODERATE 55/100 | VERY_HIGH 82/100 | Watch |
+| 2 | VVV/USD ⭐ | 30.283 | 68.28 | +0.37% | 1.11x | STRONG 79/100 | HIGH 62/100 | Watch |
+| 3 | ASTER/USD | 0.40706 | 35.33 | +0.19% | 1.02x | WEAK 43/100 | HIGH 67/100 | Watch |
+| 4 | WLFI/USD | 0.00672 | 33.32 | -1.90% | 0.31x | WEAK 12/100 | EXTREME 97/100 | Do nothing |
+| 5 | TRUMP/USD | 0.7672 | 18.60 | -0.53% | 0.20x | WEAK 9/100 | EXTREME 87/100 | Do nothing |
+| 6 | XTEN/USD | 0.1679 | 5.61 | -1.75% | 0.11x | WEAK 0/100 | EXTREME 100/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | VVV/USD | 30.252 | 71.13 | +0.15% | 2.82x | 8673 | STRONG 81/100 | HIGH 55/100 | Watch |
+| 1 | VVV/USD ⭐ | 30.307 | 74.66 | +0.45% | 2.13x | 8684 | STRONG 100/100 | HIGH 55/100 | Consider small entry |
 
-**Same-run overlap:** None
+**Same-run overlap:** VVV/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
