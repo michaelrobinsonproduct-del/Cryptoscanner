@@ -2,33 +2,37 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-23T14:59:28.259876+00:00
-**GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/51361682536
+**UTC as-of:** 2026-12-23T15:07:27.400895+00:00
+**GitHub trigger:** scheduled (verified event=schedule; originating cron=2,7,12,17,22,27,32,37,42,47,52,57 * * * *, intended UTC minute=2,7,12,17,22,27,32,37,42,47,52,57; actual start punctuality NOT verified)
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/51361728736
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** fe0a3da30fd1620d3e2624a80802d50b2716cd71 (atomic ledger/results publication)
-**Ledger generation:** 5165 (remote push/readback verified)
+**Previous ledger commit:** 7739f9d047b61e499410f955a9318cf9f946edcd (atomic ledger/results publication)
+**Ledger generation:** 5166 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 5s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 601; OHLC screened: 13.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 601; OHLC screened: 15.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | MON/USD | 0.00846 | 69.329 | 76.597 | +5.88% | -0.71% | 0.63x | 11.8 | 2026-12-23T14:59:23.611192+00:00 | Not calibrated | WEAK 35/100 | VERY_HIGH 82/100 | Watch | WATCH |
-| 2 | RIVER/USD | 1.191 | 63.088 | 68.005 | +6.82% | +0.04% | 0.49x | 18.5 | 2026-12-23T14:59:23.611192+00:00 | Not calibrated | MODERATE 47/100 | VERY_HIGH 81/100 | Watch | WATCH |
-| 3 | WLFI/USD | 0.00659 | 53.317 | 42.849 | +2.49% | -0.91% | 3.76x | 15.2 | 2026-12-23T14:59:23.611192+00:00 | Not calibrated | MODERATE 52/100 | VERY_HIGH 72/100 | Watch | WATCH |
-| 4 | XTEN/USD | 0.1701 | 34.876 | 35.288 | +1.86% | -0.87% | 1.40x | 17.7 | 2026-12-23T14:59:23.611192+00:00 | Not calibrated | WEAK 32/100 | VERY_HIGH 79/100 | Do nothing | WATCH |
+| 1 | MON/USD | 0.00857 | 78.014 | 74.790 | +7.26% | +1.78% | 0.43x | 23.3 | 2026-12-23T15:07:21.930209+00:00 | Not calibrated | MODERATE 59/100 | VERY_HIGH 82/100 | Watch | WATCH |
+| 2 | VVV/USD | 29.868 | 70.432 | 56.099 | +1.04% | -0.13% | 4.08x | 7.0 | 2026-12-23T15:07:21.930209+00:00 | Not calibrated | MODERATE 65/100 | HIGH 61/100 | Watch | WATCH |
+| 3 | WLFI/USD | 0.00662 | 53.622 | 38.622 | +2.95% | +0.00% | 3.68x | 30.3 | 2026-12-23T15:07:21.930209+00:00 | Not calibrated | MODERATE 62/100 | VERY_HIGH 72/100 | Watch | WATCH |
+| 4 | JTO/USD | 0.15544 | 51.224 | 57.108 | +5.50% | +0.14% | 0.34x | 26.5 | 2026-12-23T15:07:21.930209+00:00 | Not calibrated | WEAK 36/100 | EXTREME 87/100 | Do nothing | WATCH |
+| 5 | KAS/USD | 0.02242 | 36.308 | 28.597 | +0.58% | -0.22% | 1.88x | 22.4 | 2026-12-23T15:07:21.930209+00:00 | Not calibrated | WEAK 28/100 | VERY_HIGH 78/100 | Do nothing | WATCH |
+| 6 | XTEN/USD | 0.1696 | 11.055 | 27.331 | +1.56% | -1.28% | 0.01x | 29.5 | 2026-12-23T15:07:21.930209+00:00 | Not calibrated | WEAK 1/100 | EXTREME 100/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | MON/USD | 76.597 | 0.00846 | -0.71% | 0.63x |
-| 2 | RIVER/USD | 68.005 | 1.191 | +0.04% | 0.49x |
-| 3 | WLFI/USD | 42.849 | 0.00659 | -0.91% | 3.76x |
-| 4 | XTEN/USD | 35.288 | 0.1701 | -0.87% | 1.40x |
+| 1 | MON/USD | 74.790 | 0.00857 | +1.78% | 0.43x |
+| 2 | JTO/USD | 57.108 | 0.15544 | +0.14% | 0.34x |
+| 3 | VVV/USD | 56.099 | 29.868 | -0.13% | 4.08x |
+| 4 | WLFI/USD | 38.622 | 0.00662 | +0.00% | 3.68x |
+| 5 | KAS/USD | 28.597 | 0.02242 | -0.22% | 1.88x |
+| 6 | XTEN/USD | 27.331 | 0.1696 | -1.28% | 0.01x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -44,8 +48,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 5165; predictions: 49929; observations: 3119417.
-- Matured sampled outcomes across 1/6/24/48h: 147077; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 5166; predictions: 49935; observations: 3120018.
+- Matured sampled outcomes across 1/6/24/48h: 147087; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1063 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -61,16 +65,18 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 51361682536 · **Generation:** 5165 · **Legacy run:** 51361682536
-**Main quote time:** 2026-12-23T14:59:28.259876+00:00 · **Legacy report time:** 2026-12-23T15:00:17.819522+00:00
+**Writer:** 51361728736 · **Generation:** 5166 · **Legacy run:** 51361728736
+**Main quote time:** 2026-12-23T15:07:27.400895+00:00 · **Legacy report time:** 2026-12-23T15:08:28.968743+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | MON/USD | 0.00846 | 69.33 | -0.71% | 0.63x | WEAK 35/100 | VERY_HIGH 82/100 | Watch |
-| 2 | RIVER/USD | 1.191 | 63.09 | +0.04% | 0.49x | MODERATE 47/100 | VERY_HIGH 81/100 | Watch |
-| 3 | WLFI/USD | 0.00659 | 53.32 | -0.91% | 3.76x | MODERATE 52/100 | VERY_HIGH 72/100 | Watch |
-| 4 | XTEN/USD | 0.1701 | 34.88 | -0.87% | 1.40x | WEAK 32/100 | VERY_HIGH 79/100 | Do nothing |
+| 1 | MON/USD | 0.00857 | 78.01 | +1.78% | 0.43x | MODERATE 59/100 | VERY_HIGH 82/100 | Watch |
+| 2 | VVV/USD | 29.868 | 70.43 | -0.13% | 4.08x | MODERATE 65/100 | HIGH 61/100 | Watch |
+| 3 | WLFI/USD | 0.00662 | 53.62 | +0.00% | 3.68x | MODERATE 62/100 | VERY_HIGH 72/100 | Watch |
+| 4 | JTO/USD | 0.15544 | 51.22 | +0.14% | 0.34x | WEAK 36/100 | EXTREME 87/100 | Do nothing |
+| 5 | KAS/USD | 0.02242 | 36.31 | -0.22% | 1.88x | WEAK 28/100 | VERY_HIGH 78/100 | Do nothing |
+| 6 | XTEN/USD | 0.1696 | 11.05 | -1.28% | 0.01x | WEAK 1/100 | EXTREME 100/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
