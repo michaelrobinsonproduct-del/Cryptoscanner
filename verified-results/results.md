@@ -2,31 +2,27 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-23T00:30:02.898643+00:00
+**UTC as-of:** 2026-12-23T00:37:59.955523+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/51207791677
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/51209553165
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** b01579cb29ac5b62f17b1ce397b2bc06d46deab2 (atomic ledger/results publication)
-**Ledger generation:** 5087 (remote push/readback verified)
+**Previous ledger commit:** 8e9885c095a217d15daa23a092c0734f537a0a61 (atomic ledger/results publication)
+**Ledger generation:** 5088 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 598; OHLC screened: 9.
+**Freshness:** Kraken public ticker client-observed, max quote age 1s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 599; OHLC screened: 4.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | USELESS/USD | 0.11354 | 60.153 | 38.865 | +0.27% | +1.26% | 18.06x | 20.4 | 2026-12-23T00:29:59.400348+00:00 | Not calibrated | STRONG 75/100 | HIGH 67/100 | Watch | WATCH |
-| 2 | PROS/USD | 0.6166 | 30.545 | 31.045 | +0.74% | -0.48% | 1.19x | 11.3 | 2026-12-23T00:29:59.400348+00:00 | Not calibrated | WEAK 20/100 | EXTREME 86/100 | Do nothing | WATCH |
-| 3 | MON/USD | 0.00803 | 30.494 | 34.581 | +0.50% | -0.12% | 0.65x | 12.5 | 2026-12-23T00:29:59.400348+00:00 | Not calibrated | WEAK 15/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
+| 1 | MON/USD | 0.00802 | 40.394 | 33.659 | +0.38% | +0.38% | 1.49x | 12.5 | 2026-12-23T00:37:58.665923+00:00 | Not calibrated | MODERATE 60/100 | HIGH 61/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | USELESS/USD | 38.865 | 0.11354 | +1.26% | 18.06x |
-| 2 | MON/USD | 34.581 | 0.00803 | -0.12% | 0.65x |
-| 3 | PROS/USD | 31.045 | 0.6166 | -0.48% | 1.19x |
+| 1 | MON/USD | 33.659 | 0.00802 | +0.38% | 1.49x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -42,15 +38,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 5087; predictions: 49649; observations: 3072567.
-- Matured sampled outcomes across 1/6/24/48h: 144991; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 5088; predictions: 49650; observations: 3073166.
+- Matured sampled outcomes across 1/6/24/48h: 144997; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1011 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 6; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 3; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -59,22 +55,20 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 51207791677 · **Generation:** 5087 · **Legacy run:** 51207791677
-**Main quote time:** 2026-12-23T00:30:02.898643+00:00 · **Legacy report time:** 2026-12-23T00:30:56.251928+00:00
+**Writer:** 51209553165 · **Generation:** 5088 · **Legacy run:** 51209553165
+**Main quote time:** 2026-12-23T00:37:59.955523+00:00 · **Legacy report time:** 2026-12-23T00:38:35.244797+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | USELESS/USD ⭐ | 0.11354 | 60.15 | +1.26% | 18.06x | STRONG 85/100 | HIGH 67/100 | Consider small entry |
-| 2 | PROS/USD | 0.6166 | 30.54 | -0.48% | 1.19x | WEAK 20/100 | EXTREME 86/100 | Do nothing |
-| 3 | MON/USD | 0.00803 | 30.49 | -0.12% | 0.65x | WEAK 15/100 | VERY_HIGH 82/100 | Do nothing |
+| 1 | MON/USD ⭐ | 0.00802 | 40.39 | +0.38% | 1.49x | STRONG 70/100 | HIGH 61/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | USELESS/USD ⭐ | 0.11354 | 43.91 | +0.11% | 10.21x | 7523 | MODERATE 67/100 | HIGH 67/100 | Watch |
+| 1 | MON/USD ⭐ | 0.008 | 30.94 | +0.38% | 1.49x | 4602 | MODERATE 60/100 | HIGH 67/100 | Watch |
 
-**Same-run overlap:** USELESS/USD
+**Same-run overlap:** MON/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
