@@ -2,35 +2,31 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-23T11:20:14.401920+00:00
+**UTC as-of:** 2026-12-23T11:32:55.686034+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/51318373487
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/51320266105
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 2b054641fa0dffaf78f5990ecd52daf21170fe7e (atomic ledger/results publication)
-**Ledger generation:** 5145 (remote push/readback verified)
+**Previous ledger commit:** 451a5a232bad579cf3bb2625021a77b945464c09 (atomic ledger/results publication)
+**Ledger generation:** 5146 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 6s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 601; OHLC screened: 17.
+**Freshness:** Kraken public ticker client-observed, max quote age 4s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 601; OHLC screened: 13.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | VVV/USD | 30.141 | 70.310 | 60.243 | +1.96% | -0.20% | 2.11x | 12.3 | 2026-12-23T11:20:08.732500+00:00 | Not calibrated | MODERATE 60/100 | HIGH 67/100 | Watch | WATCH |
-| 2 | DGAI/USD | 0.77634 | 52.463 | 66.263 | +3.95% | -2.00% | 0.62x | 12.5 | 2026-12-23T11:20:08.732500+00:00 | Not calibrated | WEAK 26/100 | EXTREME 86/100 | Do nothing | WATCH |
-| 3 | MON/USD | 0.00833 | 47.196 | 56.860 | +4.26% | -0.84% | 0.45x | 24.0 | 2026-12-23T11:20:08.732500+00:00 | Not calibrated | WEAK 19/100 | EXTREME 88/100 | Do nothing | WATCH |
-| 4 | TRX/USD | 0.283755 | 43.720 | 42.911 | +0.28% | +0.13% | 1.01x | 2.3 | 2026-12-23T11:20:08.732500+00:00 | Not calibrated | MODERATE 47/100 | HIGH 62/100 | Watch | WATCH |
-| 5 | RIVER/USD | 1.1194 | 14.746 | 26.712 | +0.39% | -1.32% | 0.46x | 15.9 | 2026-12-23T11:20:08.732500+00:00 | Not calibrated | WEAK 7/100 | EXTREME 91/100 | Do nothing | WATCH |
+| 1 | VVV/USD | 30.043 | 69.550 | 58.352 | +1.63% | -0.30% | 2.27x | 11.3 | 2026-12-23T11:32:51.359370+00:00 | Not calibrated | MODERATE 60/100 | HIGH 67/100 | Watch | WATCH |
+| 2 | MON/USD | 0.0084 | 65.767 | 69.147 | +5.13% | +0.36% | 0.48x | 11.9 | 2026-12-23T11:32:51.359370+00:00 | Not calibrated | MODERATE 58/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 3 | RIVER/USD | 1.1436 | 50.292 | 42.842 | +2.56% | +0.81% | 1.34x | 14.0 | 2026-12-23T11:32:51.359370+00:00 | Not calibrated | MODERATE 65/100 | HIGH 66/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | DGAI/USD | 66.263 | 0.77634 | -2.00% | 0.62x |
-| 2 | VVV/USD | 60.243 | 30.141 | -0.20% | 2.11x |
-| 3 | MON/USD | 56.860 | 0.00833 | -0.84% | 0.45x |
-| 4 | TRX/USD | 42.911 | 0.283755 | +0.13% | 1.01x |
-| 5 | RIVER/USD | 26.712 | 1.1194 | -1.32% | 0.46x |
+| 1 | MON/USD | 69.147 | 0.0084 | +0.36% | 0.48x |
+| 2 | VVV/USD | 58.352 | 30.043 | -0.30% | 2.27x |
+| 3 | RIVER/USD | 42.842 | 1.1436 | +0.81% | 1.34x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -46,15 +42,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 5145; predictions: 49840; observations: 3107397.
-- Matured sampled outcomes across 1/6/24/48h: 146558; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
-- Observed +30% hits: 1044 (sampled only; not a success-rate estimate).
+- Persisted scans: 5146; predictions: 49843; observations: 3107998.
+- Matured sampled outcomes across 1/6/24/48h: 146587; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Observed +30% hits: 1045 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 12; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 10; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -63,24 +59,22 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 51318373487 · **Generation:** 5145 · **Legacy run:** 51318373487
-**Main quote time:** 2026-12-23T11:20:14.401920+00:00 · **Legacy report time:** 2026-12-23T11:20:57.613420+00:00
+**Writer:** 51320266105 · **Generation:** 5146 · **Legacy run:** 51320266105
+**Main quote time:** 2026-12-23T11:32:55.686034+00:00 · **Legacy report time:** 2026-12-23T11:33:38.652694+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | VVV/USD | 30.141 | 70.31 | -0.20% | 2.11x | MODERATE 60/100 | HIGH 67/100 | Watch |
-| 2 | DGAI/USD | 0.77634 | 52.46 | -2.00% | 0.62x | WEAK 26/100 | EXTREME 86/100 | Do nothing |
-| 3 | MON/USD | 0.00833 | 47.20 | -0.84% | 0.45x | WEAK 19/100 | EXTREME 88/100 | Do nothing |
-| 4 | TRX/USD ⭐ | 0.283755 | 43.72 | +0.13% | 1.01x | MODERATE 57/100 | HIGH 62/100 | Watch |
-| 5 | RIVER/USD | 1.1194 | 14.75 | -1.32% | 0.46x | WEAK 7/100 | EXTREME 91/100 | Do nothing |
+| 1 | VVV/USD | 30.043 | 69.55 | -0.30% | 2.27x | MODERATE 60/100 | HIGH 67/100 | Watch |
+| 2 | MON/USD | 0.0084 | 65.77 | +0.36% | 0.48x | MODERATE 58/100 | VERY_HIGH 76/100 | Watch |
+| 3 | RIVER/USD ⭐ | 1.1436 | 50.29 | +0.81% | 1.34x | STRONG 75/100 | HIGH 66/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | TRX/USD ⭐ | 0.283755 | 45.05 | +0.13% | 1.01x | 4687 | MODERATE 58/100 | HIGH 62/100 | Watch |
+| 1 | RIVER/USD ⭐ | 1.1436 | 54.39 | +0.81% | 1.34x | 2242 | STRONG 77/100 | HIGH 66/100 | Watch |
 
-**Same-run overlap:** TRX/USD
+**Same-run overlap:** RIVER/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
