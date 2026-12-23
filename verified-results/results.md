@@ -2,29 +2,35 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-23T06:38:23.938769+00:00
+**UTC as-of:** 2026-12-23T06:48:51.673075+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/51267137800
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/51268805876
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 9b7a2784a7014917aa552a529c31afb37ae95161 (atomic ledger/results publication)
-**Ledger generation:** 5119 (remote push/readback verified)
+**Previous ledger commit:** a7d6a97b546fa7de01413375b3590cbec853b796 (atomic ledger/results publication)
+**Ledger generation:** 5120 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 601; OHLC screened: 7.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 601; OHLC screened: 10.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | MON/USD | 0.00811 | 39.479 | 42.627 | +1.50% | +0.12% | 0.62x | 12.3 | 2026-12-23T06:38:21.240142+00:00 | Not calibrated | WEAK 35/100 | VERY_HIGH 76/100 | Watch | WATCH |
-| 2 | PEARL/USD | 1.49 | 36.919 | 39.333 | +0.67% | +0.03% | 0.75x | 5.4 | 2026-12-23T06:38:21.240142+00:00 | Not calibrated | WEAK 38/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 1 | TRX/USD | 0.283876 | 59.714 | 44.460 | +0.32% | +0.05% | 3.33x | 0.0 | 2026-12-23T06:48:48.789554+00:00 | Not calibrated | STRONG 75/100 | HIGH 55/100 | Watch | WATCH |
+| 2 | VVV/USD | 29.641 | 55.495 | 53.449 | +0.27% | -0.30% | 1.35x | 6.1 | 2026-12-23T06:48:48.789554+00:00 | Not calibrated | MODERATE 48/100 | HIGH 61/100 | Watch | WATCH |
+| 3 | MON/USD | 0.00814 | 37.546 | 45.336 | +1.88% | -0.73% | 0.59x | 12.3 | 2026-12-23T06:48:48.789554+00:00 | Not calibrated | WEAK 19/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
+| 4 | PEARL/USD | 1.489 | 35.001 | 37.844 | +0.60% | -0.07% | 0.75x | 7.4 | 2026-12-23T06:48:48.789554+00:00 | Not calibrated | WEAK 23/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 5 | PIEVERSE/USD | 4.014 | 25.423 | 25.949 | +0.66% | +0.62% | 0.63x | 22.0 | 2026-12-23T06:48:48.789554+00:00 | Not calibrated | WEAK 33/100 | EXTREME 87/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | MON/USD | 42.627 | 0.00811 | +0.12% | 0.62x |
-| 2 | PEARL/USD | 39.333 | 1.49 | +0.03% | 0.75x |
+| 1 | VVV/USD | 53.449 | 29.641 | -0.30% | 1.35x |
+| 2 | MON/USD | 45.336 | 0.00814 | -0.73% | 0.59x |
+| 3 | TRX/USD | 44.460 | 0.283876 | +0.05% | 3.33x |
+| 4 | PEARL/USD | 37.844 | 1.489 | -0.07% | 0.75x |
+| 5 | PIEVERSE/USD | 25.949 | 4.014 | +0.62% | 0.63x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -40,8 +46,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 5119; predictions: 49713; observations: 3091771.
-- Matured sampled outcomes across 1/6/24/48h: 145946; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 5120; predictions: 49718; observations: 3092372.
+- Matured sampled outcomes across 1/6/24/48h: 145979; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1030 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -57,21 +63,24 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 51267137800 · **Generation:** 5119 · **Legacy run:** 51267137800
-**Main quote time:** 2026-12-23T06:38:23.938769+00:00 · **Legacy report time:** 2026-12-23T06:38:59.993185+00:00
+**Writer:** 51268805876 · **Generation:** 5120 · **Legacy run:** 51268805876
+**Main quote time:** 2026-12-23T06:48:51.673075+00:00 · **Legacy report time:** 2026-12-23T06:49:38.583577+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | MON/USD | 0.00811 | 39.48 | +0.12% | 0.62x | WEAK 35/100 | VERY_HIGH 76/100 | Watch |
-| 2 | PEARL/USD | 1.49 | 36.92 | +0.03% | 0.75x | WEAK 38/100 | VERY_HIGH 70/100 | Watch |
+| 1 | TRX/USD ⭐ | 0.283876 | 59.71 | +0.05% | 3.33x | STRONG 85/100 | HIGH 55/100 | Watch |
+| 2 | VVV/USD | 29.641 | 55.49 | -0.30% | 1.35x | MODERATE 48/100 | HIGH 61/100 | Watch |
+| 3 | MON/USD | 0.00814 | 37.55 | -0.73% | 0.59x | WEAK 19/100 | VERY_HIGH 82/100 | Do nothing |
+| 4 | PEARL/USD | 1.489 | 35.00 | -0.07% | 0.75x | WEAK 23/100 | VERY_HIGH 76/100 | Do nothing |
+| 5 | PIEVERSE/USD | 4.014 | 25.42 | +0.62% | 0.63x | WEAK 33/100 | EXTREME 87/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
+| 1 | TRX/USD ⭐ | 0.283845 | 54.60 | +0.05% | 3.33x | 4816 | STRONG 82/100 | HIGH 55/100 | Watch |
 
-**Same-run overlap:** None
+**Same-run overlap:** TRX/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
