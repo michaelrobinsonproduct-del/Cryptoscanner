@@ -2,29 +2,29 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-26T05:10:35.044433+00:00
+**UTC as-of:** 2026-12-26T05:26:43.361810+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/51899968558
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/51902097013
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** f72775a9f01ba1fc4b8443c085c4e17c7288e864 (atomic ledger/results publication)
-**Ledger generation:** 5443 (remote push/readback verified)
+**Previous ledger commit:** b96959681535a0dde0d72adc1c72fded51f132f0 (atomic ledger/results publication)
+**Ledger generation:** 5444 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 603; OHLC screened: 6.
+**Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 603; OHLC screened: 8.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | CAP/USD | 0.106946 | 52.771 | 52.613 | +2.07% | -0.19% | 1.11x | 1.6 | 2026-12-26T05:10:32.971283+00:00 | Not calibrated | WEAK 36/100 | HIGH 68/100 | Watch | WATCH |
-| 2 | CC/USD | 0.08925 | 35.813 | 43.927 | +0.61% | -0.58% | 0.48x | 2.2 | 2026-12-26T05:10:32.971283+00:00 | Not calibrated | WEAK 23/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 1 | CAP/USD | 0.10725 | 51.056 | 54.626 | +2.36% | +0.28% | 0.50x | 1.7 | 2026-12-26T05:26:40.427979+00:00 | Not calibrated | MODERATE 56/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 2 | CC/USD | 0.08928 | 37.060 | 43.514 | +0.64% | -0.18% | 0.44x | 3.4 | 2026-12-26T05:26:40.427979+00:00 | Not calibrated | WEAK 24/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | CAP/USD | 52.613 | 0.106946 | -0.19% | 1.11x |
-| 2 | CC/USD | 43.927 | 0.08925 | -0.58% | 0.48x |
+| 1 | CAP/USD | 54.626 | 0.10725 | +0.28% | 0.50x |
+| 2 | CC/USD | 43.514 | 0.08928 | -0.18% | 0.44x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -40,15 +40,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 5443; predictions: 52891; observations: 3286939.
-- Matured sampled outcomes across 1/6/24/48h: 158488; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 5444; predictions: 52893; observations: 3287542.
+- Matured sampled outcomes across 1/6/24/48h: 158541; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1133 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 4; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 6; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -57,14 +57,14 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 51899968558 · **Generation:** 5443 · **Legacy run:** 51899968558
-**Main quote time:** 2026-12-26T05:10:35.044433+00:00 · **Legacy report time:** 2026-12-26T05:11:04.132129+00:00
+**Writer:** 51902097013 · **Generation:** 5444 · **Legacy run:** 51902097013
+**Main quote time:** 2026-12-26T05:26:43.361810+00:00 · **Legacy report time:** 2026-12-26T05:27:13.643764+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | CAP/USD | 0.106946 | 52.77 | -0.19% | 1.11x | WEAK 36/100 | HIGH 68/100 | Watch |
-| 2 | CC/USD | 0.08925 | 35.81 | -0.58% | 0.48x | WEAK 23/100 | VERY_HIGH 76/100 | Do nothing |
+| 1 | CAP/USD | 0.10725 | 51.06 | +0.28% | 0.50x | MODERATE 56/100 | VERY_HIGH 70/100 | Watch |
+| 2 | CC/USD | 0.08928 | 37.06 | -0.18% | 0.44x | WEAK 24/100 | VERY_HIGH 76/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
