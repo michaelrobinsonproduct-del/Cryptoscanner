@@ -2,35 +2,35 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-26T09:11:22.503405+00:00
+**UTC as-of:** 2026-12-26T09:26:49.354214+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/51925665678
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/51927301786
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 67b761bba91d7e59e34069ba6e553c3dfed6cae3 (atomic ledger/results publication)
-**Ledger generation:** 5460 (remote push/readback verified)
+**Previous ledger commit:** 5df9378a2dea55dc4901237dea33a4c62677ea32 (atomic ledger/results publication)
+**Ledger generation:** 5461 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 4s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 603; OHLC screened: 11.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | CC/USD | 0.09116 | 58.460 | 56.646 | +2.76% | +0.29% | 1.04x | 4.4 | 2026-12-26T09:11:18.917423+00:00 | Not calibrated | MODERATE 64/100 | HIGH 62/100 | Watch | WATCH |
-| 2 | DGAI/USD | 0.71621 | 50.381 | 50.734 | +1.55% | +0.27% | 0.83x | 7.4 | 2026-12-26T09:11:18.917423+00:00 | Not calibrated | MODERATE 55/100 | HIGH 62/100 | Watch | WATCH |
-| 3 | CAP/USD | 0.106519 | 46.618 | 50.808 | +1.66% | -0.00% | 0.58x | 0.1 | 2026-12-26T09:11:18.917423+00:00 | Not calibrated | WEAK 28/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 4 | W/USD | 0.00651 | 46.161 | 40.853 | +2.44% | -0.21% | 1.64x | 13.8 | 2026-12-26T09:11:18.917423+00:00 | Not calibrated | WEAK 38/100 | VERY_HIGH 79/100 | Watch | WATCH |
-| 5 | DCR/USD | 7.659 | 44.678 | 30.458 | +0.71% | -0.16% | 2.71x | 10.5 | 2026-12-26T09:11:18.917423+00:00 | Not calibrated | MODERATE 47/100 | VERY_HIGH 79/100 | Watch | WATCH |
+| 1 | CC/USD | 0.09144 | 56.307 | 57.824 | +3.08% | +0.36% | 0.67x | 6.6 | 2026-12-26T09:26:46.085520+00:00 | Not calibrated | MODERATE 58/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 2 | W/USD | 0.006528 | 46.541 | 42.837 | +2.72% | +0.20% | 1.27x | 13.8 | 2026-12-26T09:26:46.085520+00:00 | Not calibrated | WEAK 43/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 3 | CAP/USD | 0.106644 | 46.492 | 50.693 | +1.78% | +0.06% | 0.55x | 1.9 | 2026-12-26T09:26:46.085520+00:00 | Not calibrated | WEAK 43/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 4 | DGAI/USD | 0.71793 | 42.713 | 44.418 | +1.80% | -0.09% | 0.87x | 23.6 | 2026-12-26T09:26:46.085520+00:00 | Not calibrated | WEAK 16/100 | VERY_HIGH 80/100 | Do nothing | WATCH |
+| 5 | DCR/USD | 7.672 | 21.288 | 31.656 | +0.88% | -0.49% | 0.21x | 10.5 | 2026-12-26T09:26:46.085520+00:00 | Not calibrated | WEAK 11/100 | EXTREME 94/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | CC/USD | 56.646 | 0.09116 | +0.29% | 1.04x |
-| 2 | CAP/USD | 50.808 | 0.106519 | -0.00% | 0.58x |
-| 3 | DGAI/USD | 50.734 | 0.71621 | +0.27% | 0.83x |
-| 4 | W/USD | 40.853 | 0.00651 | -0.21% | 1.64x |
-| 5 | DCR/USD | 30.458 | 7.659 | -0.16% | 2.71x |
+| 1 | CC/USD | 57.824 | 0.09144 | +0.36% | 0.67x |
+| 2 | CAP/USD | 50.693 | 0.106644 | +0.06% | 0.55x |
+| 3 | DGAI/USD | 44.418 | 0.71793 | -0.09% | 0.87x |
+| 4 | W/USD | 42.837 | 0.006528 | +0.20% | 1.27x |
+| 5 | DCR/USD | 31.656 | 7.672 | -0.49% | 0.21x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -46,8 +46,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 5460; predictions: 52957; observations: 3297190.
-- Matured sampled outcomes across 1/6/24/48h: 159142; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 5461; predictions: 52962; observations: 3297793.
+- Matured sampled outcomes across 1/6/24/48h: 159201; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1133 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -63,24 +63,24 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 51925665678 · **Generation:** 5460 · **Legacy run:** 51925665678
-**Main quote time:** 2026-12-26T09:11:22.503405+00:00 · **Legacy report time:** 2026-12-26T09:11:43.578174+00:00
+**Writer:** 51927301786 · **Generation:** 5461 · **Legacy run:** 51927301786
+**Main quote time:** 2026-12-26T09:26:49.354214+00:00 · **Legacy report time:** 2026-12-26T09:27:17.488362+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | CC/USD ⭐ | 0.09116 | 58.46 | +0.29% | 1.04x | STRONG 74/100 | HIGH 62/100 | Watch |
-| 2 | DGAI/USD | 0.71621 | 50.38 | +0.27% | 0.83x | MODERATE 55/100 | HIGH 62/100 | Watch |
-| 3 | CAP/USD | 0.106519 | 46.62 | -0.00% | 0.58x | WEAK 28/100 | VERY_HIGH 76/100 | Do nothing |
-| 4 | W/USD | 0.00651 | 46.16 | -0.21% | 1.64x | WEAK 38/100 | VERY_HIGH 79/100 | Watch |
-| 5 | DCR/USD | 7.659 | 44.68 | -0.16% | 2.71x | MODERATE 47/100 | VERY_HIGH 79/100 | Watch |
+| 1 | CC/USD | 0.09144 | 56.31 | +0.36% | 0.67x | MODERATE 58/100 | VERY_HIGH 70/100 | Watch |
+| 2 | W/USD ⭐ | 0.006528 | 46.54 | +0.20% | 1.27x | MODERATE 53/100 | VERY_HIGH 73/100 | Watch |
+| 3 | CAP/USD | 0.106644 | 46.49 | +0.06% | 0.55x | WEAK 43/100 | VERY_HIGH 70/100 | Watch |
+| 4 | DGAI/USD | 0.71793 | 42.71 | -0.09% | 0.87x | WEAK 16/100 | VERY_HIGH 80/100 | Do nothing |
+| 5 | DCR/USD | 7.672 | 21.29 | -0.49% | 0.21x | WEAK 11/100 | EXTREME 94/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | CC/USD ⭐ | 0.09122 | 62.67 | +0.29% | 1.04x | 10409 | STRONG 76/100 | HIGH 62/100 | Watch |
+| 1 | W/USD ⭐ | 0.006528 | 42.66 | +0.20% | 1.27x | 947 | MODERATE 51/100 | VERY_HIGH 73/100 | Watch |
 
-**Same-run overlap:** CC/USD
+**Same-run overlap:** W/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
