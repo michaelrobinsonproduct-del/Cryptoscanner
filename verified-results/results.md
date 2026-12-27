@@ -2,37 +2,33 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-27T23:11:19.742952+00:00
+**UTC as-of:** 2026-12-27T23:26:43.739669+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52185416209
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52187177609
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 7500052cb26ead10f739f4d24386ba08b5e03fb6 (atomic ledger/results publication)
-**Ledger generation:** 5615 (remote push/readback verified)
+**Previous ledger commit:** 1de2d74250e54c6d86c3aa734eaad09a7b4bdfd3 (atomic ledger/results publication)
+**Ledger generation:** 5616 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 4s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 604; OHLC screened: 13.
+**Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 604; OHLC screened: 11.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | PUMP/USD | 0.00339 | 76.806 | 78.806 | +8.34% | +0.00% | 0.80x | 8.8 | 2026-12-27T23:11:15.443591+00:00 | Not calibrated | MODERATE 58/100 | HIGH 62/100 | Watch | WATCH |
-| 2 | RIVER/USD | 1.3392 | 70.902 | 72.246 | +10.68% | -0.56% | 1.14x | 10.5 | 2026-12-27T23:11:15.443591+00:00 | Not calibrated | WEAK 40/100 | VERY_HIGH 79/100 | Watch | WATCH |
-| 3 | NIGHT/USD | 0.03962 | 65.216 | 67.224 | +3.34% | +0.10% | 0.75x | 2.5 | 2026-12-27T23:11:15.443591+00:00 | Not calibrated | MODERATE 53/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 4 | XMR/USD | 398.88 | 61.431 | 66.431 | +2.51% | -0.08% | 0.54x | 12.3 | 2026-12-27T23:11:15.443591+00:00 | Not calibrated | WEAK 31/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
-| 5 | DGAI/USD | 0.70984 | 54.162 | 55.586 | +3.01% | -0.60% | 1.16x | 16.8 | 2026-12-27T23:11:15.443591+00:00 | Not calibrated | WEAK 32/100 | VERY_HIGH 74/100 | Do nothing | WATCH |
-| 6 | EUL/USD | 0.707 | 25.784 | 34.091 | +1.36% | +0.14% | 0.10x | 14.2 | 2026-12-27T23:11:15.443591+00:00 | Not calibrated | WEAK 28/100 | EXTREME 88/100 | Do nothing | WATCH |
+| 1 | PUMP/USD | 0.00333 | 87.471 | 77.210 | +6.42% | -0.41% | 2.23x | 12.0 | 2026-12-27T23:26:40.852089+00:00 | Not calibrated | MODERATE 69/100 | HIGH 67/100 | Watch | WATCH |
+| 2 | XMR/USD | 398.31 | 69.777 | 62.753 | +2.36% | -0.09% | 1.75x | 17.6 | 2026-12-27T23:26:40.852089+00:00 | Not calibrated | MODERATE 50/100 | HIGH 67/100 | Watch | WATCH |
+| 3 | DGAI/USD | 0.71022 | 59.332 | 58.687 | +3.07% | -0.10% | 1.11x | 11.4 | 2026-12-27T23:26:40.852089+00:00 | Not calibrated | WEAK 35/100 | VERY_HIGH 74/100 | Watch | WATCH |
+| 4 | NIGHT/USD | 0.03909 | 54.245 | 56.144 | +1.96% | -0.88% | 1.25x | 5.1 | 2026-12-27T23:26:40.852089+00:00 | Not calibrated | WEAK 37/100 | HIGH 61/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | PUMP/USD | 78.806 | 0.00339 | +0.00% | 0.80x |
-| 2 | RIVER/USD | 72.246 | 1.3392 | -0.56% | 1.14x |
-| 3 | NIGHT/USD | 67.224 | 0.03962 | +0.10% | 0.75x |
-| 4 | XMR/USD | 66.431 | 398.88 | -0.08% | 0.54x |
-| 5 | DGAI/USD | 55.586 | 0.70984 | -0.60% | 1.16x |
-| 6 | EUL/USD | 34.091 | 0.707 | +0.14% | 0.10x |
+| 1 | PUMP/USD | 77.210 | 0.00333 | -0.41% | 2.23x |
+| 2 | XMR/USD | 62.753 | 398.31 | -0.09% | 1.75x |
+| 3 | DGAI/USD | 58.687 | 0.71022 | -0.10% | 1.11x |
+| 4 | NIGHT/USD | 56.144 | 0.03909 | -0.88% | 1.25x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -48,8 +44,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 5615; predictions: 54231; observations: 3390755.
-- Matured sampled outcomes across 1/6/24/48h: 164640; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 5616; predictions: 54235; observations: 3391359.
+- Matured sampled outcomes across 1/6/24/48h: 164682; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1134 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -65,18 +61,16 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 52185416209 · **Generation:** 5615 · **Legacy run:** 52185416209
-**Main quote time:** 2026-12-27T23:11:19.742952+00:00 · **Legacy report time:** 2026-12-27T23:11:49.458496+00:00
+**Writer:** 52187177609 · **Generation:** 5616 · **Legacy run:** 52187177609
+**Main quote time:** 2026-12-27T23:26:43.739669+00:00 · **Legacy report time:** 2026-12-27T23:27:08.240912+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | PUMP/USD | 0.00339 | 76.81 | +0.00% | 0.80x | MODERATE 58/100 | HIGH 62/100 | Watch |
-| 2 | RIVER/USD | 1.3392 | 70.90 | -0.56% | 1.14x | WEAK 40/100 | VERY_HIGH 79/100 | Watch |
-| 3 | NIGHT/USD | 0.03962 | 65.22 | +0.10% | 0.75x | MODERATE 53/100 | VERY_HIGH 70/100 | Watch |
-| 4 | XMR/USD | 398.88 | 61.43 | -0.08% | 0.54x | WEAK 31/100 | VERY_HIGH 82/100 | Do nothing |
-| 5 | DGAI/USD | 0.70984 | 54.16 | -0.60% | 1.16x | WEAK 32/100 | VERY_HIGH 74/100 | Do nothing |
-| 6 | EUL/USD | 0.707 | 25.78 | +0.14% | 0.10x | WEAK 28/100 | EXTREME 88/100 | Do nothing |
+| 1 | PUMP/USD | 0.00333 | 87.47 | -0.41% | 2.23x | MODERATE 69/100 | HIGH 67/100 | Watch |
+| 2 | XMR/USD | 398.31 | 69.78 | -0.09% | 1.75x | MODERATE 50/100 | HIGH 67/100 | Watch |
+| 3 | DGAI/USD | 0.71022 | 59.33 | -0.10% | 1.11x | WEAK 35/100 | VERY_HIGH 74/100 | Watch |
+| 4 | NIGHT/USD | 0.03909 | 54.24 | -0.88% | 1.25x | WEAK 37/100 | HIGH 61/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
