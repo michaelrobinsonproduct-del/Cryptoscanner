@@ -2,27 +2,29 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-27T02:16:31.159192+00:00
-**GitHub trigger:** scheduled (verified event=schedule; originating cron=2,7,12,17,22,27,32,37,42,47,52,57 * * * *, intended UTC minute=2,7,12,17,22,27,32,37,42,47,52,57; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52042426387
+**UTC as-of:** 2026-12-27T02:23:49.383991+00:00
+**GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52042440615
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 34845d6cae68ba460c5302c0bebd1b8e4caeea96 (atomic ledger/results publication)
-**Ledger generation:** 5529 (remote push/readback verified)
+**Previous ledger commit:** 1fb519addbe5946c1cd671c04b6d71e770d3b951 (atomic ledger/results publication)
+**Ledger generation:** 5530 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 1s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 604; OHLC screened: 5.
+**Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 604; OHLC screened: 6.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | NIGHT/USD | 0.03847 | 48.400 | 38.551 | +0.34% | -1.03% | 4.17x | 2.6 | 2026-12-27T02:16:30.116312+00:00 | Not calibrated | MODERATE 54/100 | HIGH 65/100 | Watch | WATCH |
+| 1 | ALGO/USD | 0.10654 | 53.566 | 40.304 | +0.36% | -0.35% | 7.34x | 7.5 | 2026-12-27T02:23:47.786314+00:00 | Not calibrated | MODERATE 57/100 | HIGH 61/100 | Watch | WATCH |
+| 2 | NIGHT/USD | 0.03849 | 23.669 | 38.958 | +0.39% | -1.69% | 0.32x | 2.6 | 2026-12-27T02:23:47.786314+00:00 | Not calibrated | WEAK 17/100 | VERY_HIGH 80/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | NIGHT/USD | 38.551 | 0.03847 | -1.03% | 4.17x |
+| 1 | ALGO/USD | 40.304 | 0.10654 | -0.35% | 7.34x |
+| 2 | NIGHT/USD | 38.958 | 0.03849 | -1.69% | 0.32x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -38,8 +40,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 5529; predictions: 53351; observations: 3338814.
-- Matured sampled outcomes across 1/6/24/48h: 161631; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 5530; predictions: 53353; observations: 3339418.
+- Matured sampled outcomes across 1/6/24/48h: 161650; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1134 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -55,13 +57,14 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 52042426387 · **Generation:** 5529 · **Legacy run:** 52042426387
-**Main quote time:** 2026-12-27T02:16:31.159192+00:00 · **Legacy report time:** 2026-12-27T02:16:59.971642+00:00
+**Writer:** 52042440615 · **Generation:** 5530 · **Legacy run:** 52042440615
+**Main quote time:** 2026-12-27T02:23:49.383991+00:00 · **Legacy report time:** 2026-12-27T02:24:10.791990+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | NIGHT/USD | 0.03847 | 48.40 | -1.03% | 4.17x | MODERATE 54/100 | HIGH 65/100 | Watch |
+| 1 | ALGO/USD | 0.10654 | 53.57 | -0.35% | 7.34x | MODERATE 57/100 | HIGH 61/100 | Watch |
+| 2 | NIGHT/USD | 0.03849 | 23.67 | -1.69% | 0.32x | WEAK 17/100 | VERY_HIGH 80/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
