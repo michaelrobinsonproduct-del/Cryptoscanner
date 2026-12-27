@@ -2,29 +2,27 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-27T00:41:50.641008+00:00
+**UTC as-of:** 2026-12-27T01:00:43.865388+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52032237101
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52033892011
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** e5b028df6e4f1f6cc925c5a208255e1d61804258 (atomic ledger/results publication)
-**Ledger generation:** 5523 (remote push/readback verified)
+**Previous ledger commit:** befc5e654318d58296e7ab11a85ca5ba2c889f41 (atomic ledger/results publication)
+**Ledger generation:** 5524 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 604; OHLC screened: 7.
+**Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 604; OHLC screened: 5.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | ANTS/USD | 0.5535 | 34.629 | 33.449 | +0.71% | +0.07% | 1.08x | 7.2 | 2026-12-27T00:41:48.015266+00:00 | Not calibrated | WEAK 42/100 | HIGH 67/100 | Watch | WATCH |
-| 2 | CC/USD | 0.09097 | 33.764 | 39.602 | +0.76% | -0.02% | 0.43x | 3.3 | 2026-12-27T00:41:48.015266+00:00 | Not calibrated | WEAK 22/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
+| 1 | CC/USD | 0.09054 | 29.450 | 34.705 | +0.29% | -0.08% | 0.51x | 5.5 | 2026-12-27T01:00:42.301863+00:00 | Not calibrated | WEAK 20/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | CC/USD | 39.602 | 0.09097 | -0.02% | 0.43x |
-| 2 | ANTS/USD | 33.449 | 0.5535 | +0.07% | 1.08x |
+| 1 | CC/USD | 34.705 | 0.09054 | -0.08% | 0.51x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -40,15 +38,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 5523; predictions: 53341; observations: 3335191.
-- Matured sampled outcomes across 1/6/24/48h: 161461; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 5524; predictions: 53342; observations: 3335795.
+- Matured sampled outcomes across 1/6/24/48h: 161497; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1133 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 5; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 4; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -57,22 +55,20 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 52032237101 · **Generation:** 5523 · **Legacy run:** 52032237101
-**Main quote time:** 2026-12-27T00:41:50.641008+00:00 · **Legacy report time:** 2026-12-27T00:42:23.541536+00:00
+**Writer:** 52033892011 · **Generation:** 5524 · **Legacy run:** 52033892011
+**Main quote time:** 2026-12-27T01:00:43.865388+00:00 · **Legacy report time:** 2026-12-27T01:01:14.052303+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | ANTS/USD ⭐ | 0.5535 | 34.63 | +0.07% | 1.08x | MODERATE 52/100 | HIGH 67/100 | Watch |
-| 2 | CC/USD | 0.09097 | 33.76 | -0.02% | 0.43x | WEAK 22/100 | VERY_HIGH 81/100 | Do nothing |
+| 1 | CC/USD | 0.09054 | 29.45 | -0.08% | 0.51x | WEAK 20/100 | VERY_HIGH 81/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | TRX/USD | 0.286282 | 46.14 | +0.08% | 2.16x | 3608 | MODERATE 68/100 | HIGH 60/100 | Watch |
-| 2 | ANTS/USD ⭐ | 0.5535 | 32.85 | +0.07% | 1.08x | 5334 | MODERATE 51/100 | HIGH 67/100 | Watch |
+| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
 
-**Same-run overlap:** ANTS/USD
+**Same-run overlap:** None
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
