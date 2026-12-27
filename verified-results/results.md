@@ -2,29 +2,29 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-27T02:23:49.383991+00:00
+**UTC as-of:** 2026-12-27T02:36:39.424761+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52042440615
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52044575083
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 1fb519addbe5946c1cd671c04b6d71e770d3b951 (atomic ledger/results publication)
-**Ledger generation:** 5530 (remote push/readback verified)
+**Previous ledger commit:** d1459698873bc3f39c106361e0b7fa6ea5f6d1e5 (atomic ledger/results publication)
+**Ledger generation:** 5531 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 604; OHLC screened: 6.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 604; OHLC screened: 7.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | ALGO/USD | 0.10654 | 53.566 | 40.304 | +0.36% | -0.35% | 7.34x | 7.5 | 2026-12-27T02:23:47.786314+00:00 | Not calibrated | MODERATE 57/100 | HIGH 61/100 | Watch | WATCH |
-| 2 | NIGHT/USD | 0.03849 | 23.669 | 38.958 | +0.39% | -1.69% | 0.32x | 2.6 | 2026-12-27T02:23:47.786314+00:00 | Not calibrated | WEAK 17/100 | VERY_HIGH 80/100 | Do nothing | WATCH |
+| 1 | ALGO/USD | 0.1068 | 57.482 | 41.115 | +0.60% | +0.27% | 12.25x | 9.4 | 2026-12-27T02:36:37.219964+00:00 | Not calibrated | STRONG 84/100 | HIGH 55/100 | Watch | WATCH |
+| 2 | NIGHT/USD | 0.03846 | 32.757 | 38.380 | +0.31% | +0.34% | 0.27x | 2.6 | 2026-12-27T02:36:37.219964+00:00 | Not calibrated | MODERATE 46/100 | VERY_HIGH 70/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | ALGO/USD | 40.304 | 0.10654 | -0.35% | 7.34x |
-| 2 | NIGHT/USD | 38.958 | 0.03849 | -1.69% | 0.32x |
+| 1 | ALGO/USD | 41.115 | 0.1068 | +0.27% | 12.25x |
+| 2 | NIGHT/USD | 38.380 | 0.03846 | +0.34% | 0.27x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -40,15 +40,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 5530; predictions: 53353; observations: 3339418.
-- Matured sampled outcomes across 1/6/24/48h: 161650; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 5531; predictions: 53355; observations: 3340022.
+- Matured sampled outcomes across 1/6/24/48h: 161682; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1134 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 4; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 5; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -57,21 +57,21 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 52042440615 · **Generation:** 5530 · **Legacy run:** 52042440615
-**Main quote time:** 2026-12-27T02:23:49.383991+00:00 · **Legacy report time:** 2026-12-27T02:24:10.791990+00:00
+**Writer:** 52044575083 · **Generation:** 5531 · **Legacy run:** 52044575083
+**Main quote time:** 2026-12-27T02:36:39.424761+00:00 · **Legacy report time:** 2026-12-27T02:37:09.808782+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | ALGO/USD | 0.10654 | 53.57 | -0.35% | 7.34x | MODERATE 57/100 | HIGH 61/100 | Watch |
-| 2 | NIGHT/USD | 0.03849 | 23.67 | -1.69% | 0.32x | WEAK 17/100 | VERY_HIGH 80/100 | Do nothing |
+| 1 | ALGO/USD ⭐ | 0.1068 | 57.48 | +0.27% | 12.25x | STRONG 94/100 | HIGH 55/100 | Consider small entry |
+| 2 | NIGHT/USD | 0.03846 | 32.76 | +0.34% | 0.27x | MODERATE 46/100 | VERY_HIGH 70/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
+| 1 | ALGO/USD ⭐ | 0.10668 | 51.14 | +0.27% | 12.25x | 5024 | STRONG 91/100 | HIGH 55/100 | Consider small entry |
 
-**Same-run overlap:** None
+**Same-run overlap:** ALGO/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
