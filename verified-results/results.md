@@ -2,31 +2,29 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-28T11:53:32.617158+00:00
+**UTC as-of:** 2026-12-28T12:09:11.373734+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52287995222
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52290294702
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 87347bb32f42330fc58464feedf20b4a183e1921 (atomic ledger/results publication)
-**Ledger generation:** 5666 (remote push/readback verified)
+**Previous ledger commit:** 35a111e9c25b4e9d4526cfd26c33be244d99f13c (atomic ledger/results publication)
+**Ledger generation:** 5667 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 605; OHLC screened: 8.
+**Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 605; OHLC screened: 7.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | ALGO/USD | 0.10545 | 81.894 | 67.272 | +3.17% | -0.08% | 2.56x | 8.5 | 2026-12-28T11:53:29.500636+00:00 | Not calibrated | STRONG 71/100 | HIGH 61/100 | Watch | WATCH |
-| 2 | RIVER/USD | 1.3944 | 63.158 | 57.897 | +4.76% | -0.97% | 2.01x | 15.7 | 2026-12-28T11:53:29.500636+00:00 | Not calibrated | MODERATE 57/100 | VERY_HIGH 72/100 | Watch | WATCH |
-| 3 | AKE/USD | 0.00035979 | 51.438 | 24.958 | +1.75% | +2.73% | 2.28x | 36.5 | 2026-12-28T11:53:29.500636+00:00 | Not calibrated | MODERATE 66/100 | VERY_HIGH 79/100 | Watch | WATCH |
+| 1 | ALGO/USD | 0.10563 | 79.908 | 66.088 | +3.35% | -0.24% | 7.70x | 3.8 | 2026-12-28T12:09:08.904933+00:00 | Not calibrated | STRONG 70/100 | HIGH 61/100 | Watch | WATCH |
+| 2 | RIVER/USD | 1.3967 | 52.612 | 55.216 | +4.94% | -0.38% | 0.93x | 23.5 | 2026-12-28T12:09:08.904933+00:00 | Not calibrated | WEAK 21/100 | EXTREME 85/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | ALGO/USD | 67.272 | 0.10545 | -0.08% | 2.56x |
-| 2 | RIVER/USD | 57.897 | 1.3944 | -0.97% | 2.01x |
-| 3 | AKE/USD | 24.958 | 0.00035979 | +2.73% | 2.28x |
+| 1 | ALGO/USD | 66.088 | 0.10563 | -0.24% | 7.70x |
+| 2 | RIVER/USD | 55.216 | 1.3967 | -0.38% | 0.93x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -42,8 +40,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 5666; predictions: 54430; observations: 3421565.
-- Matured sampled outcomes across 1/6/24/48h: 166009; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 5667; predictions: 54432; observations: 3422170.
+- Matured sampled outcomes across 1/6/24/48h: 166034; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1134 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -59,22 +57,21 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 52287995222 · **Generation:** 5666 · **Legacy run:** 52287995222
-**Main quote time:** 2026-12-28T11:53:32.617158+00:00 · **Legacy report time:** 2026-12-28T11:53:58.572011+00:00
+**Writer:** 52290294702 · **Generation:** 5667 · **Legacy run:** 52290294702
+**Main quote time:** 2026-12-28T12:09:11.373734+00:00 · **Legacy report time:** 2026-12-28T12:09:36.845838+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | ALGO/USD | 0.10545 | 81.89 | -0.08% | 2.56x | STRONG 71/100 | HIGH 61/100 | Watch |
-| 2 | RIVER/USD | 1.3944 | 63.16 | -0.97% | 2.01x | MODERATE 57/100 | VERY_HIGH 72/100 | Watch |
-| 3 | AKE/USD ⭐ | 0.00035979 | 51.44 | +2.73% | 2.28x | STRONG 76/100 | VERY_HIGH 79/100 | Watch |
+| 1 | ALGO/USD | 0.10563 | 79.91 | -0.24% | 7.70x | STRONG 70/100 | HIGH 61/100 | Watch |
+| 2 | RIVER/USD | 1.3967 | 52.61 | -0.38% | 0.93x | WEAK 21/100 | EXTREME 85/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | AKE/USD ⭐ | 0.00035979 | 53.32 | +2.73% | 2.28x | 2233 | STRONG 77/100 | VERY_HIGH 79/100 | Watch |
+| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
 
-**Same-run overlap:** AKE/USD
+**Same-run overlap:** None
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
