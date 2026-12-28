@@ -2,33 +2,29 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-28T07:59:50.449449+00:00
+**UTC as-of:** 2026-12-28T08:07:28.059785+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52251095767
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52253220915
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** b22be11943dd03f344a4208bcd8725ff60556930 (atomic ledger/results publication)
-**Ledger generation:** 5650 (remote push/readback verified)
+**Previous ledger commit:** 8ee4565f9a6684a4f1810f544fe09a18acd945c1 (atomic ledger/results publication)
+**Ledger generation:** 5651 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 604; OHLC screened: 8.
+**Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 604; OHLC screened: 6.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | ALGO/USD | 0.10274 | 64.239 | 49.337 | +0.52% | -0.02% | 5.70x | 7.8 | 2026-12-28T07:59:47.620908+00:00 | Not calibrated | MODERATE 62/100 | HIGH 61/100 | Watch | WATCH |
-| 2 | PEPE/USD | 3.766e-06 | 56.255 | 40.456 | +0.48% | +0.16% | 3.79x | 5.3 | 2026-12-28T07:59:47.620908+00:00 | Not calibrated | STRONG 73/100 | HIGH 55/100 | Watch | WATCH |
-| 3 | VVV/USD | 32.296 | 38.300 | 48.024 | +0.34% | -0.83% | 0.44x | 4.0 | 2026-12-28T07:59:47.620908+00:00 | Not calibrated | WEAK 24/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 4 | DGAI/USD | 0.71698 | 37.352 | 42.515 | +0.57% | -0.76% | 0.87x | 9.2 | 2026-12-28T07:59:47.620908+00:00 | Not calibrated | WEAK 24/100 | HIGH 68/100 | Do nothing | WATCH |
+| 1 | PEPE/USD | 3.761e-06 | 57.313 | 40.849 | +0.35% | +0.29% | 3.27x | 2.7 | 2026-12-28T08:07:26.468151+00:00 | Not calibrated | STRONG 84/100 | HIGH 55/100 | Watch | WATCH |
+| 2 | DGAI/USD | 0.71619 | 35.062 | 35.908 | +0.46% | -0.14% | 0.99x | 20.8 | 2026-12-28T08:07:26.468151+00:00 | Not calibrated | WEAK 13/100 | VERY_HIGH 80/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | ALGO/USD | 49.337 | 0.10274 | -0.02% | 5.70x |
-| 2 | VVV/USD | 48.024 | 32.296 | -0.83% | 0.44x |
-| 3 | DGAI/USD | 42.515 | 0.71698 | -0.76% | 0.87x |
-| 4 | PEPE/USD | 40.456 | 3.766e-06 | +0.16% | 3.79x |
+| 1 | PEPE/USD | 40.849 | 3.761e-06 | +0.29% | 3.27x |
+| 2 | DGAI/USD | 35.908 | 0.71619 | -0.14% | 0.99x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -44,8 +40,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 5650; predictions: 54385; observations: 3411895.
-- Matured sampled outcomes across 1/6/24/48h: 165621; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 5651; predictions: 54387; observations: 3412499.
+- Matured sampled outcomes across 1/6/24/48h: 165637; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1134 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -61,24 +57,21 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 52251095767 · **Generation:** 5650 · **Legacy run:** 52251095767
-**Main quote time:** 2026-12-28T07:59:50.449449+00:00 · **Legacy report time:** 2026-12-28T08:00:15.848347+00:00
+**Writer:** 52253220915 · **Generation:** 5651 · **Legacy run:** 52253220915
+**Main quote time:** 2026-12-28T08:07:28.059785+00:00 · **Legacy report time:** 2026-12-28T08:07:57.851830+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | ALGO/USD ⭐ | 0.10274 | 64.24 | -0.02% | 5.70x | STRONG 72/100 | HIGH 61/100 | Watch |
-| 2 | PEPE/USD ⭐ | 3.766e-06 | 56.25 | +0.16% | 3.79x | STRONG 83/100 | HIGH 55/100 | Watch |
-| 3 | VVV/USD | 32.296 | 38.30 | -0.83% | 0.44x | WEAK 24/100 | VERY_HIGH 76/100 | Do nothing |
-| 4 | DGAI/USD | 0.71698 | 37.35 | -0.76% | 0.87x | WEAK 24/100 | HIGH 68/100 | Do nothing |
+| 1 | PEPE/USD ⭐ | 3.761e-06 | 57.31 | +0.29% | 3.27x | STRONG 94/100 | HIGH 55/100 | Consider small entry |
+| 2 | DGAI/USD | 0.71619 | 35.06 | -0.14% | 0.99x | WEAK 13/100 | VERY_HIGH 80/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | PEPE/USD ⭐ | 3.764e-06 | 51.30 | +0.21% | 3.96x | 3150 | STRONG 91/100 | HIGH 55/100 | Consider small entry |
-| 2 | ALGO/USD ⭐ | 0.10262 | 43.22 | +0.23% | 1.16x | 6694 | MODERATE 67/100 | HIGH 62/100 | Watch |
+| 1 | PEPE/USD ⭐ | 3.761e-06 | 50.58 | +0.29% | 3.27x | 3156 | STRONG 90/100 | HIGH 55/100 | Consider small entry |
 
-**Same-run overlap:** ALGO/USD, PEPE/USD
+**Same-run overlap:** PEPE/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
