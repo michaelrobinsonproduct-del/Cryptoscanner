@@ -2,33 +2,35 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-28T07:10:49.545023+00:00
+**UTC as-of:** 2026-12-28T07:25:56.438901+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52244679423
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52246805901
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 515003e84427801c239e617269e0121ead2559f5 (atomic ledger/results publication)
-**Ledger generation:** 5647 (remote push/readback verified)
+**Previous ledger commit:** f41e2ddfb68d93421a2872ca61e16d02eef61d0d (atomic ledger/results publication)
+**Ledger generation:** 5648 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 604; OHLC screened: 7.
+**Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 604; OHLC screened: 8.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | ICNT/USD | 0.2352 | 73.829 | 41.336 | +4.07% | +4.61% | 1.94x | 38.2 | 2026-12-28T07:10:47.310445+00:00 | Not calibrated | MODERATE 67/100 | VERY_HIGH 82/100 | Watch | WATCH |
-| 2 | ALGO/USD | 0.10297 | 61.536 | 50.487 | +0.74% | -0.79% | 2.60x | 8.7 | 2026-12-28T07:10:47.310445+00:00 | Not calibrated | MODERATE 61/100 | HIGH 61/100 | Watch | WATCH |
-| 3 | VVV/USD | 32.503 | 46.843 | 48.313 | +0.98% | -1.28% | 1.49x | 12.4 | 2026-12-28T07:10:47.310445+00:00 | Not calibrated | WEAK 38/100 | VERY_HIGH 71/100 | Do nothing | WATCH |
-| 4 | DGAI/USD | 0.72058 | 40.155 | 40.500 | +1.08% | +0.09% | 0.92x | 20.7 | 2026-12-28T07:10:47.310445+00:00 | Not calibrated | WEAK 30/100 | VERY_HIGH 74/100 | Do nothing | WATCH |
+| 1 | ICNT/USD | 0.2447 | 97.910 | 66.802 | +8.27% | +3.22% | 9.61x | 20.5 | 2026-12-28T07:25:53.860848+00:00 | Not calibrated | STRONG 94/100 | VERY_HIGH 82/100 | Watch | WATCH |
+| 2 | ALGO/USD | 0.10314 | 67.679 | 51.708 | +0.91% | +0.19% | 5.21x | 8.7 | 2026-12-28T07:25:53.860848+00:00 | Not calibrated | STRONG 79/100 | HIGH 55/100 | Watch | WATCH |
+| 3 | VVV/USD | 32.314 | 59.545 | 45.734 | +0.39% | -0.24% | 6.88x | 9.0 | 2026-12-28T07:25:53.860848+00:00 | Not calibrated | MODERATE 60/100 | HIGH 61/100 | Watch | WATCH |
+| 4 | DGAI/USD | 0.71859 | 39.555 | 40.264 | +0.80% | -0.28% | 1.07x | 17.1 | 2026-12-28T07:25:53.860848+00:00 | Not calibrated | WEAK 25/100 | VERY_HIGH 74/100 | Do nothing | WATCH |
+| 5 | TRUST/USD | 0.08807 | 33.986 | 59.814 | +6.01% | -8.56% | 0.92x | 29.6 | 2026-12-28T07:25:53.860848+00:00 | Not calibrated | WEAK 12/100 | EXTREME 89/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | ALGO/USD | 50.487 | 0.10297 | -0.79% | 2.60x |
-| 2 | VVV/USD | 48.313 | 32.503 | -1.28% | 1.49x |
-| 3 | ICNT/USD | 41.336 | 0.2352 | +4.61% | 1.94x |
-| 4 | DGAI/USD | 40.500 | 0.72058 | +0.09% | 0.92x |
+| 1 | ICNT/USD | 66.802 | 0.2447 | +3.22% | 9.61x |
+| 2 | TRUST/USD | 59.814 | 0.08807 | -8.56% | 0.92x |
+| 3 | ALGO/USD | 51.708 | 0.10314 | +0.19% | 5.21x |
+| 4 | VVV/USD | 45.734 | 32.314 | -0.24% | 6.88x |
+| 5 | DGAI/USD | 40.264 | 0.71859 | -0.28% | 1.07x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -44,8 +46,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 5647; predictions: 54370; observations: 3410083.
-- Matured sampled outcomes across 1/6/24/48h: 165539; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 5648; predictions: 54375; observations: 3410687.
+- Matured sampled outcomes across 1/6/24/48h: 165569; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1134 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -61,24 +63,24 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 52244679423 · **Generation:** 5647 · **Legacy run:** 52244679423
-**Main quote time:** 2026-12-28T07:10:49.545023+00:00 · **Legacy report time:** 2026-12-28T07:11:12.245681+00:00
+**Writer:** 52246805901 · **Generation:** 5648 · **Legacy run:** 52246805901
+**Main quote time:** 2026-12-28T07:25:56.438901+00:00 · **Legacy report time:** 2026-12-28T07:26:19.768217+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | ICNT/USD ⭐ | 0.2352 | 73.83 | +4.61% | 1.94x | STRONG 77/100 | VERY_HIGH 82/100 | Watch |
-| 2 | ALGO/USD | 0.10297 | 61.54 | -0.79% | 2.60x | MODERATE 61/100 | HIGH 61/100 | Watch |
-| 3 | VVV/USD | 32.503 | 46.84 | -1.28% | 1.49x | WEAK 38/100 | VERY_HIGH 71/100 | Do nothing |
-| 4 | DGAI/USD | 0.72058 | 40.15 | +0.09% | 0.92x | WEAK 30/100 | VERY_HIGH 74/100 | Do nothing |
+| 1 | ICNT/USD | 0.2447 | 97.91 | +3.22% | 9.61x | STRONG 94/100 | VERY_HIGH 82/100 | Watch |
+| 2 | ALGO/USD ⭐ | 0.10314 | 67.68 | +0.19% | 5.21x | STRONG 89/100 | HIGH 55/100 | Watch |
+| 3 | VVV/USD | 32.314 | 59.55 | -0.24% | 6.88x | MODERATE 60/100 | HIGH 61/100 | Watch |
+| 4 | DGAI/USD | 0.71859 | 39.55 | -0.28% | 1.07x | WEAK 25/100 | VERY_HIGH 74/100 | Do nothing |
+| 5 | TRUST/USD | 0.08807 | 33.99 | -8.56% | 0.92x | WEAK 12/100 | EXTREME 89/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | ICNT/USD ⭐ | 0.2352 | 82.94 | +4.61% | 1.94x | 3643 | STRONG 86/100 | VERY_HIGH 82/100 | Watch |
-| 2 | TRUST/USD | 0.09544 | 76.36 | +0.36% | 2.37x | 2421 | STRONG 78/100 | VERY_HIGH 82/100 | Watch |
+| 1 | ALGO/USD ⭐ | 0.10295 | 51.07 | +0.19% | 5.21x | 6716 | STRONG 81/100 | HIGH 55/100 | Watch |
 
-**Same-run overlap:** ICNT/USD
+**Same-run overlap:** ALGO/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
