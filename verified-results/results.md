@@ -2,31 +2,33 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-28T03:17:00.989931+00:00
-**GitHub trigger:** scheduled (verified event=schedule; originating cron=2,7,12,17,22,27,32,37,42,47,52,57 * * * *, intended UTC minute=2,7,12,17,22,27,32,37,42,47,52,57; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52214718165
+**UTC as-of:** 2026-12-28T03:25:41.425352+00:00
+**GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52214725195
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** b53f9df5c64c5ec4d06020cbe1d11e408bb404a0 (atomic ledger/results publication)
-**Ledger generation:** 5631 (remote push/readback verified)
+**Previous ledger commit:** 9a23fe512ce3c61d8bb73c08929f8850958c97bb (atomic ledger/results publication)
+**Ledger generation:** 5632 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 604; OHLC screened: 9.
+**Freshness:** Kraken public ticker client-observed, max quote age 4s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 604; OHLC screened: 10.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | VVV/USD | 32.371 | 51.068 | 43.586 | +0.57% | -0.24% | 1.87x | 8.4 | 2026-12-28T03:16:58.593178+00:00 | Not calibrated | MODERATE 46/100 | HIGH 61/100 | Watch | WATCH |
-| 2 | ICNT/USD | 0.2291 | 40.904 | 23.958 | +1.37% | +3.11% | 1.14x | 34.8 | 2026-12-28T03:16:58.593178+00:00 | Not calibrated | MODERATE 45/100 | EXTREME 89/100 | Do nothing | WATCH |
-| 3 | RIVER/USD | 1.3515 | 37.295 | 37.084 | +1.54% | +0.30% | 0.87x | 12.6 | 2026-12-28T03:16:58.593178+00:00 | Not calibrated | WEAK 44/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 1 | VVV/USD | 32.369 | 51.637 | 43.390 | +0.57% | +0.16% | 1.74x | 8.6 | 2026-12-28T03:25:37.540882+00:00 | Not calibrated | MODERATE 61/100 | HIGH 55/100 | Watch | WATCH |
+| 2 | ICNT/USD | 0.2339 | 41.862 | 34.825 | +3.50% | +1.92% | 0.74x | 42.8 | 2026-12-28T03:25:37.540882+00:00 | Not calibrated | WEAK 36/100 | EXTREME 97/100 | Do nothing | WATCH |
+| 3 | DGAI/USD | 0.71488 | 32.271 | 32.108 | +0.28% | -0.00% | 1.02x | 25.8 | 2026-12-28T03:25:37.540882+00:00 | Not calibrated | WEAK 16/100 | VERY_HIGH 80/100 | Do nothing | WATCH |
+| 4 | RIVER/USD | 1.3379 | 26.085 | 30.983 | +0.52% | -0.35% | 0.69x | 10.5 | 2026-12-28T03:25:37.540882+00:00 | Not calibrated | WEAK 13/100 | EXTREME 87/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | VVV/USD | 43.586 | 32.371 | -0.24% | 1.87x |
-| 2 | RIVER/USD | 37.084 | 1.3515 | +0.30% | 0.87x |
-| 3 | ICNT/USD | 23.958 | 0.2291 | +3.11% | 1.14x |
+| 1 | VVV/USD | 43.390 | 32.369 | +0.16% | 1.74x |
+| 2 | ICNT/USD | 34.825 | 0.2339 | +1.92% | 0.74x |
+| 3 | DGAI/USD | 32.108 | 0.71488 | -0.00% | 1.02x |
+| 4 | RIVER/USD | 30.983 | 1.3379 | -0.35% | 0.69x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -42,8 +44,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 5631; predictions: 54311; observations: 3400419.
-- Matured sampled outcomes across 1/6/24/48h: 165201; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 5632; predictions: 54315; observations: 3401023.
+- Matured sampled outcomes across 1/6/24/48h: 165214; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1134 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -59,22 +61,24 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 52214718165 · **Generation:** 5631 · **Legacy run:** 52214718165
-**Main quote time:** 2026-12-28T03:17:00.989931+00:00 · **Legacy report time:** 2026-12-28T03:17:33.647374+00:00
+**Writer:** 52214725195 · **Generation:** 5632 · **Legacy run:** 52214725195
+**Main quote time:** 2026-12-28T03:25:41.425352+00:00 · **Legacy report time:** 2026-12-28T03:26:06.893934+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | VVV/USD | 32.371 | 51.07 | -0.24% | 1.87x | MODERATE 46/100 | HIGH 61/100 | Watch |
-| 2 | ICNT/USD ⭐ | 0.2291 | 40.90 | +3.11% | 1.14x | MODERATE 55/100 | EXTREME 89/100 | Do nothing |
-| 3 | RIVER/USD | 1.3515 | 37.30 | +0.30% | 0.87x | WEAK 44/100 | VERY_HIGH 73/100 | Watch |
+| 1 | VVV/USD ⭐ | 32.369 | 51.64 | +0.16% | 1.74x | STRONG 71/100 | HIGH 55/100 | Watch |
+| 2 | ICNT/USD | 0.2339 | 41.86 | +1.92% | 0.74x | WEAK 36/100 | EXTREME 97/100 | Do nothing |
+| 3 | DGAI/USD | 0.71488 | 32.27 | -0.00% | 1.02x | WEAK 16/100 | VERY_HIGH 80/100 | Do nothing |
+| 4 | RIVER/USD | 1.3379 | 26.09 | -0.35% | 0.69x | WEAK 13/100 | EXTREME 87/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | ICNT/USD ⭐ | 0.2291 | 48.07 | +3.11% | 1.14x | 3370 | MODERATE 59/100 | EXTREME 89/100 | Do nothing |
+| 1 | NIGHT/USD | 0.03924 | 44.38 | +0.13% | 1.31x | 28774 | MODERATE 57/100 | HIGH 55/100 | Watch |
+| 2 | VVV/USD ⭐ | 32.369 | 40.50 | +0.16% | 1.74x | 5746 | MODERATE 65/100 | HIGH 55/100 | Watch |
 
-**Same-run overlap:** ICNT/USD
+**Same-run overlap:** VVV/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
