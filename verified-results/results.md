@@ -2,49 +2,49 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-28T22:52:07.765390+00:00
+**UTC as-of:** 2026-12-28T23:02:24.791325+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52402521276
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52404039266
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 9386a72df898518ed4a94516c3801ba2067a612b (atomic ledger/results publication)
-**Ledger generation:** 5721 (remote push/readback verified)
+**Previous ledger commit:** 6d638786d6df2fabee0d78f4494a1577bdc91482 (atomic ledger/results publication)
+**Ledger generation:** 5722 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 6s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 604; OHLC screened: 18.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 604; OHLC screened: 17.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | ZEC/USD | 807.99 | 82.110 | 63.642 | +1.62% | +0.69% | 4.30x | 5.4 | 2026-12-28T22:52:01.341611+00:00 | Not calibrated | STRONG 96/100 | HIGH 55/100 | Consider small entry | WATCH |
-| 2 | PUMP/USD | 0.003478 | 80.457 | 72.015 | +3.94% | +2.30% | 0.69x | 8.6 | 2026-12-28T22:52:01.341611+00:00 | Not calibrated | STRONG 70/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 3 | ALGO/USD | 0.10656 | 62.182 | 66.497 | +4.26% | +0.55% | 0.29x | 9.4 | 2026-12-28T22:52:01.341611+00:00 | Not calibrated | MODERATE 61/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 4 | MON/USD | 0.00915 | 57.794 | 63.020 | +4.21% | +0.11% | 0.42x | 10.9 | 2026-12-28T22:52:01.341611+00:00 | Not calibrated | WEAK 44/100 | VERY_HIGH 76/100 | Watch | WATCH |
-| 5 | RIVER/USD | 1.3905 | 57.063 | 56.515 | +4.47% | +0.06% | 1.02x | 14.4 | 2026-12-28T22:52:01.341611+00:00 | Not calibrated | MODERATE 49/100 | VERY_HIGH 73/100 | Watch | WATCH |
-| 6 | TRUMP/USD | 0.7654 | 56.205 | 57.989 | +4.58% | +0.85% | 0.40x | 13.1 | 2026-12-28T22:52:01.341611+00:00 | Not calibrated | MODERATE 53/100 | VERY_HIGH 81/100 | Watch | WATCH |
-| 7 | NIGHT/USD | 0.0402 | 52.717 | 58.763 | +2.60% | +0.12% | 0.33x | 5.0 | 2026-12-28T22:52:01.341611+00:00 | Not calibrated | MODERATE 46/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 8 | XCN/USD | 0.002759 | 52.078 | 56.007 | +6.20% | +0.44% | 0.39x | 40.1 | 2026-12-28T22:52:01.341611+00:00 | Not calibrated | WEAK 41/100 | EXTREME 97/100 | Do nothing | WATCH |
-| 9 | JTO/USD | 0.16723 | 51.259 | 48.666 | +3.39% | +1.20% | 0.66x | 12.0 | 2026-12-28T22:52:01.341611+00:00 | Not calibrated | MODERATE 51/100 | EXTREME 88/100 | Do nothing | WATCH |
-| 10 | FARTCOIN/USD | 0.06732 | 51.046 | 47.252 | +2.61% | +0.56% | 1.10x | 13.4 | 2026-12-28T22:52:01.341611+00:00 | Not calibrated | MODERATE 56/100 | VERY_HIGH 73/100 | Watch | WATCH |
-| 11 | QNT/USD | 116.51 | 48.762 | 35.014 | +0.27% | +0.63% | 2.06x | 8.6 | 2026-12-28T22:52:01.341611+00:00 | Not calibrated | STRONG 79/100 | HIGH 55/100 | Watch | WATCH |
-| 12 | SKY/USD | 0.04464 | 38.206 | 39.344 | +1.34% | +0.29% | 0.74x | 6.7 | 2026-12-28T22:52:01.341611+00:00 | Not calibrated | MODERATE 49/100 | VERY_HIGH 75/100 | Watch | WATCH |
+| 1 | RIVER/USD | 1.397 | 76.559 | 62.119 | +4.96% | +0.14% | 2.38x | 10.0 | 2026-12-28T23:02:19.252394+00:00 | Not calibrated | STRONG 78/100 | HIGH 66/100 | Watch | WATCH |
+| 2 | ZEC/USD | 803.09 | 71.776 | 57.879 | +1.01% | -0.22% | 3.90x | 8.3 | 2026-12-28T23:02:19.252394+00:00 | Not calibrated | MODERATE 66/100 | HIGH 61/100 | Watch | WATCH |
+| 3 | XCN/USD | 0.002757 | 71.381 | 64.686 | +6.12% | +1.50% | 0.92x | 21.8 | 2026-12-28T23:02:19.252394+00:00 | Not calibrated | MODERATE 56/100 | VERY_HIGH 79/100 | Watch | WATCH |
+| 4 | JTO/USD | 0.16647 | 58.966 | 46.268 | +2.92% | -0.46% | 3.95x | 10.2 | 2026-12-28T23:02:19.252394+00:00 | Not calibrated | MODERATE 54/100 | VERY_HIGH 79/100 | Watch | WATCH |
+| 5 | ALGO/USD | 0.10624 | 58.279 | 64.264 | +3.94% | -0.08% | 0.44x | 9.4 | 2026-12-28T23:02:19.252394+00:00 | Not calibrated | WEAK 34/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 6 | FARTCOIN/USD | 0.06722 | 55.894 | 47.784 | +2.45% | +0.49% | 1.56x | 10.4 | 2026-12-28T23:02:19.252394+00:00 | Not calibrated | MODERATE 68/100 | HIGH 66/100 | Watch | WATCH |
+| 7 | NIGHT/USD | 0.04011 | 53.471 | 58.480 | +2.37% | -0.17% | 0.59x | 2.5 | 2026-12-28T23:02:19.252394+00:00 | Not calibrated | WEAK 32/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 8 | PUMP/USD | 0.003427 | 50.378 | 61.048 | +2.42% | -0.98% | 0.42x | 8.7 | 2026-12-28T23:02:19.252394+00:00 | Not calibrated | WEAK 30/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 9 | MON/USD | 0.00915 | 50.117 | 57.524 | +4.21% | +0.11% | 0.20x | 21.9 | 2026-12-28T23:02:19.252394+00:00 | Not calibrated | WEAK 35/100 | VERY_HIGH 82/100 | Watch | WATCH |
+| 10 | TRUMP/USD | 0.7631 | 47.547 | 59.020 | +4.26% | -0.97% | 0.34x | 6.6 | 2026-12-28T23:02:19.252394+00:00 | Not calibrated | WEAK 29/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
+| 11 | DGAI/USD | 0.71757 | 42.820 | 43.863 | +0.65% | -0.09% | 0.94x | 8.5 | 2026-12-28T23:02:19.252394+00:00 | Not calibrated | WEAK 26/100 | HIGH 68/100 | Do nothing | WATCH |
+| 12 | PEARL/USD | 1.3597 | 41.697 | 42.335 | +1.16% | +0.94% | 0.47x | 3.7 | 2026-12-28T23:02:19.252394+00:00 | Not calibrated | MODERATE 51/100 | VERY_HIGH 75/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | PUMP/USD | 72.015 | 0.003478 | +2.30% | 0.69x |
-| 2 | ALGO/USD | 66.497 | 0.10656 | +0.55% | 0.29x |
-| 3 | ZEC/USD | 63.642 | 807.99 | +0.69% | 4.30x |
-| 4 | MON/USD | 63.020 | 0.00915 | +0.11% | 0.42x |
-| 5 | NIGHT/USD | 58.763 | 0.0402 | +0.12% | 0.33x |
-| 6 | TRUMP/USD | 57.989 | 0.7654 | +0.85% | 0.40x |
-| 7 | RIVER/USD | 56.515 | 1.3905 | +0.06% | 1.02x |
-| 8 | XCN/USD | 56.007 | 0.002759 | +0.44% | 0.39x |
-| 9 | JTO/USD | 48.666 | 0.16723 | +1.20% | 0.66x |
-| 10 | FARTCOIN/USD | 47.252 | 0.06732 | +0.56% | 1.10x |
-| 11 | SKY/USD | 39.344 | 0.04464 | +0.29% | 0.74x |
-| 12 | QNT/USD | 35.014 | 116.51 | +0.63% | 2.06x |
+| 1 | XCN/USD | 64.686 | 0.002757 | +1.50% | 0.92x |
+| 2 | ALGO/USD | 64.264 | 0.10624 | -0.08% | 0.44x |
+| 3 | RIVER/USD | 62.119 | 1.397 | +0.14% | 2.38x |
+| 4 | PUMP/USD | 61.048 | 0.003427 | -0.98% | 0.42x |
+| 5 | TRUMP/USD | 59.020 | 0.7631 | -0.97% | 0.34x |
+| 6 | NIGHT/USD | 58.480 | 0.04011 | -0.17% | 0.59x |
+| 7 | ZEC/USD | 57.879 | 803.09 | -0.22% | 3.90x |
+| 8 | MON/USD | 57.524 | 0.00915 | +0.11% | 0.20x |
+| 9 | FARTCOIN/USD | 47.784 | 0.06722 | +0.49% | 1.56x |
+| 10 | JTO/USD | 46.268 | 0.16647 | -0.46% | 3.95x |
+| 11 | DGAI/USD | 43.863 | 0.71757 | -0.09% | 0.94x |
+| 12 | PEARL/USD | 42.335 | 1.3597 | +0.94% | 0.47x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -60,8 +60,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 5721; predictions: 54826; observations: 3454832.
-- Matured sampled outcomes across 1/6/24/48h: 167348; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 5722; predictions: 54838; observations: 3455436.
+- Matured sampled outcomes across 1/6/24/48h: 167374; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1135 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -77,33 +77,34 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 52402521276 · **Generation:** 5721 · **Legacy run:** 52402521276
-**Main quote time:** 2026-12-28T22:52:07.765390+00:00 · **Legacy report time:** 2026-12-28T22:52:41.053195+00:00
+**Writer:** 52404039266 · **Generation:** 5722 · **Legacy run:** 52404039266
+**Main quote time:** 2026-12-28T23:02:24.791325+00:00 · **Legacy report time:** 2026-12-28T23:02:55.948947+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | ZEC/USD ⭐ | 807.99 | 82.11 | +0.69% | 4.30x | STRONG 100/100 | HIGH 55/100 | Consider small entry |
-| 2 | PUMP/USD | 0.003478 | 80.46 | +2.30% | 0.69x | STRONG 70/100 | VERY_HIGH 70/100 | Watch |
-| 3 | ALGO/USD | 0.10656 | 62.18 | +0.55% | 0.29x | MODERATE 61/100 | VERY_HIGH 70/100 | Watch |
-| 4 | MON/USD | 0.00915 | 57.79 | +0.11% | 0.42x | WEAK 44/100 | VERY_HIGH 76/100 | Watch |
-| 5 | RIVER/USD ⭐ | 1.3905 | 57.06 | +0.06% | 1.02x | MODERATE 59/100 | VERY_HIGH 73/100 | Watch |
-| 6 | TRUMP/USD | 0.7654 | 56.20 | +0.85% | 0.40x | MODERATE 53/100 | VERY_HIGH 81/100 | Watch |
-| 7 | NIGHT/USD | 0.0402 | 52.72 | +0.12% | 0.33x | MODERATE 46/100 | VERY_HIGH 70/100 | Watch |
-| 8 | XCN/USD | 0.002759 | 52.08 | +0.44% | 0.39x | WEAK 41/100 | EXTREME 97/100 | Do nothing |
-| 9 | JTO/USD | 0.16723 | 51.26 | +1.20% | 0.66x | MODERATE 51/100 | EXTREME 88/100 | Do nothing |
-| 10 | FARTCOIN/USD ⭐ | 0.06732 | 51.05 | +0.56% | 1.10x | MODERATE 66/100 | VERY_HIGH 73/100 | Watch |
-| 11 | QNT/USD | 116.51 | 48.76 | +0.63% | 2.06x | STRONG 79/100 | HIGH 55/100 | Watch |
-| 12 | SKY/USD | 0.04464 | 38.21 | +0.29% | 0.74x | MODERATE 49/100 | VERY_HIGH 75/100 | Watch |
+| 1 | RIVER/USD ⭐ | 1.397 | 76.56 | +0.14% | 2.38x | STRONG 88/100 | HIGH 66/100 | Watch |
+| 2 | ZEC/USD | 803.09 | 71.78 | -0.22% | 3.90x | MODERATE 66/100 | HIGH 61/100 | Watch |
+| 3 | XCN/USD | 0.002757 | 71.38 | +1.50% | 0.92x | MODERATE 56/100 | VERY_HIGH 79/100 | Watch |
+| 4 | JTO/USD | 0.16647 | 58.97 | -0.46% | 3.95x | MODERATE 54/100 | VERY_HIGH 79/100 | Watch |
+| 5 | ALGO/USD | 0.10624 | 58.28 | -0.08% | 0.44x | WEAK 34/100 | VERY_HIGH 76/100 | Do nothing |
+| 6 | FARTCOIN/USD ⭐ | 0.06722 | 55.89 | +0.49% | 1.56x | STRONG 78/100 | HIGH 66/100 | Consider small entry |
+| 7 | NIGHT/USD | 0.04011 | 53.47 | -0.17% | 0.59x | WEAK 32/100 | VERY_HIGH 76/100 | Do nothing |
+| 8 | PUMP/USD | 0.003427 | 50.38 | -0.98% | 0.42x | WEAK 30/100 | VERY_HIGH 76/100 | Do nothing |
+| 9 | MON/USD | 0.00915 | 50.12 | +0.11% | 0.20x | WEAK 35/100 | VERY_HIGH 82/100 | Watch |
+| 10 | TRUMP/USD | 0.7631 | 47.55 | -0.97% | 0.34x | WEAK 29/100 | VERY_HIGH 81/100 | Do nothing |
+| 11 | DGAI/USD | 0.71757 | 42.82 | -0.09% | 0.94x | WEAK 26/100 | HIGH 68/100 | Do nothing |
+| 12 | PEARL/USD | 1.3597 | 41.70 | +0.94% | 0.47x | MODERATE 51/100 | VERY_HIGH 75/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | ZEC/USD ⭐ | 807.88 | 73.47 | +0.69% | 4.30x | 25598 | STRONG 100/100 | HIGH 55/100 | Consider small entry |
-| 2 | RIVER/USD ⭐ | 1.3905 | 71.73 | +0.06% | 1.02x | 3149 | STRONG 71/100 | HIGH 67/100 | Watch |
-| 3 | FARTCOIN/USD ⭐ | 0.06732 | 55.40 | +0.56% | 1.10x | 2236 | MODERATE 68/100 | VERY_HIGH 73/100 | Watch |
+| 1 | VVV/USD | 36.067 | 87.10 | +0.34% | 1.27x | 13337 | STRONG 74/100 | HIGH 61/100 | Watch |
+| 2 | RIVER/USD ⭐ | 1.397 | 77.36 | +0.14% | 2.38x | 3147 | STRONG 84/100 | VERY_HIGH 72/100 | Watch |
+| 3 | TRUST/USD | 0.09553 | 76.10 | +0.70% | 1.39x | 4644 | STRONG 73/100 | VERY_HIGH 72/100 | Watch |
+| 4 | FARTCOIN/USD ⭐ | 0.06722 | 55.43 | +0.49% | 1.56x | 2251 | STRONG 78/100 | HIGH 66/100 | Consider small entry |
 
-**Same-run overlap:** ZEC/USD, RIVER/USD, FARTCOIN/USD
+**Same-run overlap:** RIVER/USD, FARTCOIN/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
