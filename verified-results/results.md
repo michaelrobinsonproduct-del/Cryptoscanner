@@ -2,39 +2,39 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-28T19:22:23.215591+00:00
+**UTC as-of:** 2026-12-28T19:32:57.376881+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52366349656
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52368956297
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** c381bf77417e4b250c9c68d3f9f7a4b7a6bc1bc8 (atomic ledger/results publication)
-**Ledger generation:** 5701 (remote push/readback verified)
+**Previous ledger commit:** a5f2e459d496a894aacbada52cee467c8d731f6c (atomic ledger/results publication)
+**Ledger generation:** 5702 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 5s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 605; OHLC screened: 15.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 605; OHLC screened: 13.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | RIVER/USD | 1.4032 | 72.316 | 65.191 | +5.42% | -0.12% | 1.77x | 10.7 | 2026-12-28T19:22:18.123105+00:00 | Not calibrated | MODERATE 51/100 | VERY_HIGH 72/100 | Watch | WATCH |
-| 2 | PEARL/USD | 1.37 | 65.797 | 47.374 | +1.93% | +0.68% | 3.02x | 3.7 | 2026-12-28T19:22:18.123105+00:00 | Not calibrated | STRONG 88/100 | HIGH 60/100 | Watch | WATCH |
-| 3 | MON/USD | 0.00912 | 64.513 | 53.453 | +3.87% | +1.11% | 1.55x | 22.0 | 2026-12-28T19:22:18.123105+00:00 | Not calibrated | MODERATE 67/100 | HIGH 67/100 | Watch | WATCH |
-| 4 | ALGO/USD | 0.1041 | 44.234 | 50.467 | +1.85% | +0.09% | 0.33x | 9.6 | 2026-12-28T19:22:18.123105+00:00 | Not calibrated | WEAK 42/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 5 | FIGHT/USD | 0.02016 | 36.324 | 45.892 | +4.51% | -0.15% | 0.12x | 34.9 | 2026-12-28T19:22:18.123105+00:00 | Not calibrated | WEAK 13/100 | EXTREME 93/100 | Do nothing | WATCH |
-| 6 | DGAI/USD | 0.71663 | 32.951 | 34.151 | +0.52% | -0.32% | 1.04x | 25.7 | 2026-12-28T19:22:18.123105+00:00 | Not calibrated | WEAK 16/100 | VERY_HIGH 80/100 | Do nothing | WATCH |
-| 7 | JTO/USD | 0.16412 | 31.992 | 34.349 | +1.47% | -0.06% | 0.79x | 13.4 | 2026-12-28T19:22:18.123105+00:00 | Not calibrated | WEAK 16/100 | EXTREME 86/100 | Do nothing | WATCH |
+| 1 | RIVER/USD | 1.3838 | 70.327 | 57.049 | +3.97% | -0.26% | 2.46x | 6.5 | 2026-12-28T19:32:51.899939+00:00 | Not calibrated | MODERATE 65/100 | HIGH 66/100 | Watch | WATCH |
+| 2 | PEARL/USD | 1.365 | 68.834 | 45.574 | +1.55% | +1.65% | 3.56x | 2.2 | 2026-12-28T19:32:51.899939+00:00 | Not calibrated | STRONG 89/100 | HIGH 60/100 | Watch | WATCH |
+| 3 | MON/USD | 0.0091 | 54.363 | 57.357 | +3.64% | -1.20% | 1.30x | 11.0 | 2026-12-28T19:32:51.899939+00:00 | Not calibrated | WEAK 32/100 | VERY_HIGH 71/100 | Do nothing | WATCH |
+| 4 | ALGO/USD | 0.10411 | 46.885 | 49.119 | +1.86% | +0.15% | 0.70x | 12.5 | 2026-12-28T19:32:51.899939+00:00 | Not calibrated | WEAK 38/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 5 | DGAI/USD | 0.71774 | 42.878 | 41.980 | +0.68% | -0.08% | 1.13x | 12.3 | 2026-12-28T19:32:51.899939+00:00 | Not calibrated | WEAK 26/100 | VERY_HIGH 74/100 | Do nothing | WATCH |
+| 6 | JTO/USD | 0.16337 | 35.124 | 33.846 | +1.00% | -0.50% | 1.38x | 7.9 | 2026-12-28T19:32:51.899939+00:00 | Not calibrated | WEAK 38/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 7 | FIGHT/USD | 0.02006 | 34.359 | 44.737 | +3.99% | -0.64% | 0.28x | 29.9 | 2026-12-28T19:32:51.899939+00:00 | Not calibrated | WEAK 12/100 | EXTREME 93/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | RIVER/USD | 65.191 | 1.4032 | -0.12% | 1.77x |
-| 2 | MON/USD | 53.453 | 0.00912 | +1.11% | 1.55x |
-| 3 | ALGO/USD | 50.467 | 0.1041 | +0.09% | 0.33x |
-| 4 | PEARL/USD | 47.374 | 1.37 | +0.68% | 3.02x |
-| 5 | FIGHT/USD | 45.892 | 0.02016 | -0.15% | 0.12x |
-| 6 | JTO/USD | 34.349 | 0.16412 | -0.06% | 0.79x |
-| 7 | DGAI/USD | 34.151 | 0.71663 | -0.32% | 1.04x |
+| 1 | MON/USD | 57.357 | 0.0091 | -1.20% | 1.30x |
+| 2 | RIVER/USD | 57.049 | 1.3838 | -0.26% | 2.46x |
+| 3 | ALGO/USD | 49.119 | 0.10411 | +0.15% | 0.70x |
+| 4 | PEARL/USD | 45.574 | 1.365 | +1.65% | 3.56x |
+| 5 | FIGHT/USD | 44.737 | 0.02006 | -0.64% | 0.28x |
+| 6 | DGAI/USD | 41.980 | 0.71774 | -0.08% | 1.13x |
+| 7 | JTO/USD | 33.846 | 0.16337 | -0.50% | 1.38x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -50,15 +50,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 5701; predictions: 54652; observations: 3442734.
-- Matured sampled outcomes across 1/6/24/48h: 166882; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 5702; predictions: 54659; observations: 3443339.
+- Matured sampled outcomes across 1/6/24/48h: 166910; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1135 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 8; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 6; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -67,28 +67,26 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 52366349656 · **Generation:** 5701 · **Legacy run:** 52366349656
-**Main quote time:** 2026-12-28T19:22:23.215591+00:00 · **Legacy report time:** 2026-12-28T19:22:55.937195+00:00
+**Writer:** 52368956297 · **Generation:** 5702 · **Legacy run:** 52368956297
+**Main quote time:** 2026-12-28T19:32:57.376881+00:00 · **Legacy report time:** 2026-12-28T19:33:25.066781+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | RIVER/USD | 1.4032 | 72.32 | -0.12% | 1.77x | MODERATE 51/100 | VERY_HIGH 72/100 | Watch |
-| 2 | PEARL/USD ⭐ | 1.37 | 65.80 | +0.68% | 3.02x | STRONG 98/100 | HIGH 60/100 | Consider small entry |
-| 3 | MON/USD ⭐ | 0.00912 | 64.51 | +1.11% | 1.55x | STRONG 77/100 | HIGH 67/100 | Consider small entry |
-| 4 | ALGO/USD | 0.1041 | 44.23 | +0.09% | 0.33x | WEAK 42/100 | VERY_HIGH 70/100 | Watch |
-| 5 | FIGHT/USD | 0.02016 | 36.32 | -0.15% | 0.12x | WEAK 13/100 | EXTREME 93/100 | Do nothing |
-| 6 | DGAI/USD | 0.71663 | 32.95 | -0.32% | 1.04x | WEAK 16/100 | VERY_HIGH 80/100 | Do nothing |
-| 7 | JTO/USD | 0.16412 | 31.99 | -0.06% | 0.79x | WEAK 16/100 | EXTREME 86/100 | Do nothing |
+| 1 | RIVER/USD | 1.3838 | 70.33 | -0.26% | 2.46x | MODERATE 65/100 | HIGH 66/100 | Watch |
+| 2 | PEARL/USD | 1.365 | 68.83 | +1.65% | 3.56x | STRONG 89/100 | HIGH 60/100 | Watch |
+| 3 | MON/USD | 0.0091 | 54.36 | -1.20% | 1.30x | WEAK 32/100 | VERY_HIGH 71/100 | Do nothing |
+| 4 | ALGO/USD | 0.10411 | 46.88 | +0.15% | 0.70x | WEAK 38/100 | VERY_HIGH 76/100 | Watch |
+| 5 | DGAI/USD | 0.71774 | 42.88 | -0.08% | 1.13x | WEAK 26/100 | VERY_HIGH 74/100 | Do nothing |
+| 6 | JTO/USD | 0.16337 | 35.12 | -0.50% | 1.38x | WEAK 38/100 | VERY_HIGH 73/100 | Watch |
+| 7 | FIGHT/USD | 0.02006 | 34.36 | -0.64% | 0.28x | WEAK 12/100 | EXTREME 93/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | VVV/USD | 36.054 | 89.09 | +1.02% | 1.26x | 9686 | STRONG 70/100 | HIGH 67/100 | Watch |
-| 2 | MON/USD ⭐ | 0.00914 | 79.94 | +1.11% | 1.55x | 4823 | STRONG 90/100 | HIGH 61/100 | Consider small entry |
-| 3 | PEARL/USD ⭐ | 1.3691 | 61.11 | +0.68% | 3.02x | 12261 | STRONG 96/100 | HIGH 60/100 | Consider small entry |
+| 1 | VVV/USD | 36.285 | 92.53 | +1.75% | 1.57x | 9908 | STRONG 86/100 | HIGH 61/100 | Consider small entry |
 
-**Same-run overlap:** PEARL/USD, MON/USD
+**Same-run overlap:** None
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
