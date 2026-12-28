@@ -2,37 +2,39 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-28T18:57:20.872017+00:00
+**UTC as-of:** 2026-12-28T19:22:23.215591+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52362810362
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52366349656
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 94fcdbfc5e10357d5233ee03eac3beda20f50bcd (atomic ledger/results publication)
-**Ledger generation:** 5700 (remote push/readback verified)
+**Previous ledger commit:** c381bf77417e4b250c9c68d3f9f7a4b7a6bc1bc8 (atomic ledger/results publication)
+**Ledger generation:** 5701 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 604; OHLC screened: 12.
+**Freshness:** Kraken public ticker client-observed, max quote age 5s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 605; OHLC screened: 15.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | VVV/USD | 35.154 | 87.888 | 95.874 | +9.22% | -0.45% | 0.43x | 8.3 | 2026-12-28T18:57:17.740058+00:00 | Not calibrated | MODERATE 49/100 | VERY_HIGH 76/100 | Watch | WATCH |
-| 2 | RIVER/USD | 1.422 | 60.646 | 72.651 | +6.84% | -0.70% | 0.15x | 9.9 | 2026-12-28T18:57:17.740058+00:00 | Not calibrated | WEAK 35/100 | VERY_HIGH 81/100 | Watch | WATCH |
-| 3 | MON/USD | 0.00889 | 55.041 | 39.602 | +1.25% | +0.45% | 2.32x | 11.2 | 2026-12-28T18:57:17.740058+00:00 | Not calibrated | STRONG 78/100 | HIGH 66/100 | Watch | WATCH |
-| 4 | ALGO/USD | 0.10418 | 46.420 | 53.439 | +1.93% | +0.19% | 0.20x | 4.8 | 2026-12-28T18:57:17.740058+00:00 | Not calibrated | WEAK 43/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 5 | DGAI/USD | 0.72062 | 44.633 | 43.934 | +1.08% | +0.51% | 0.81x | 14.2 | 2026-12-28T18:57:17.740058+00:00 | Not calibrated | MODERATE 47/100 | HIGH 68/100 | Watch | WATCH |
-| 6 | FIGHT/USD | 0.02012 | 30.705 | 46.930 | +4.30% | -2.51% | 0.63x | 30.0 | 2026-12-28T18:57:17.740058+00:00 | Not calibrated | WEAK 10/100 | EXTREME 97/100 | Do nothing | WATCH |
+| 1 | RIVER/USD | 1.4032 | 72.316 | 65.191 | +5.42% | -0.12% | 1.77x | 10.7 | 2026-12-28T19:22:18.123105+00:00 | Not calibrated | MODERATE 51/100 | VERY_HIGH 72/100 | Watch | WATCH |
+| 2 | PEARL/USD | 1.37 | 65.797 | 47.374 | +1.93% | +0.68% | 3.02x | 3.7 | 2026-12-28T19:22:18.123105+00:00 | Not calibrated | STRONG 88/100 | HIGH 60/100 | Watch | WATCH |
+| 3 | MON/USD | 0.00912 | 64.513 | 53.453 | +3.87% | +1.11% | 1.55x | 22.0 | 2026-12-28T19:22:18.123105+00:00 | Not calibrated | MODERATE 67/100 | HIGH 67/100 | Watch | WATCH |
+| 4 | ALGO/USD | 0.1041 | 44.234 | 50.467 | +1.85% | +0.09% | 0.33x | 9.6 | 2026-12-28T19:22:18.123105+00:00 | Not calibrated | WEAK 42/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 5 | FIGHT/USD | 0.02016 | 36.324 | 45.892 | +4.51% | -0.15% | 0.12x | 34.9 | 2026-12-28T19:22:18.123105+00:00 | Not calibrated | WEAK 13/100 | EXTREME 93/100 | Do nothing | WATCH |
+| 6 | DGAI/USD | 0.71663 | 32.951 | 34.151 | +0.52% | -0.32% | 1.04x | 25.7 | 2026-12-28T19:22:18.123105+00:00 | Not calibrated | WEAK 16/100 | VERY_HIGH 80/100 | Do nothing | WATCH |
+| 7 | JTO/USD | 0.16412 | 31.992 | 34.349 | +1.47% | -0.06% | 0.79x | 13.4 | 2026-12-28T19:22:18.123105+00:00 | Not calibrated | WEAK 16/100 | EXTREME 86/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | VVV/USD | 95.874 | 35.154 | -0.45% | 0.43x |
-| 2 | RIVER/USD | 72.651 | 1.422 | -0.70% | 0.15x |
-| 3 | ALGO/USD | 53.439 | 0.10418 | +0.19% | 0.20x |
-| 4 | FIGHT/USD | 46.930 | 0.02012 | -2.51% | 0.63x |
-| 5 | DGAI/USD | 43.934 | 0.72062 | +0.51% | 0.81x |
-| 6 | MON/USD | 39.602 | 0.00889 | +0.45% | 2.32x |
+| 1 | RIVER/USD | 65.191 | 1.4032 | -0.12% | 1.77x |
+| 2 | MON/USD | 53.453 | 0.00912 | +1.11% | 1.55x |
+| 3 | ALGO/USD | 50.467 | 0.1041 | +0.09% | 0.33x |
+| 4 | PEARL/USD | 47.374 | 1.37 | +0.68% | 3.02x |
+| 5 | FIGHT/USD | 45.892 | 0.02016 | -0.15% | 0.12x |
+| 6 | JTO/USD | 34.349 | 0.16412 | -0.06% | 0.79x |
+| 7 | DGAI/USD | 34.151 | 0.71663 | -0.32% | 1.04x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -48,15 +50,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 5700; predictions: 54645; observations: 3442129.
-- Matured sampled outcomes across 1/6/24/48h: 166844; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 5701; predictions: 54652; observations: 3442734.
+- Matured sampled outcomes across 1/6/24/48h: 166882; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1135 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 6; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 8; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -65,25 +67,28 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 52362810362 · **Generation:** 5700 · **Legacy run:** 52362810362
-**Main quote time:** 2026-12-28T18:57:20.872017+00:00 · **Legacy report time:** 2026-12-28T18:57:47.829856+00:00
+**Writer:** 52366349656 · **Generation:** 5701 · **Legacy run:** 52366349656
+**Main quote time:** 2026-12-28T19:22:23.215591+00:00 · **Legacy report time:** 2026-12-28T19:22:55.937195+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | VVV/USD | 35.154 | 87.89 | -0.45% | 0.43x | MODERATE 49/100 | VERY_HIGH 76/100 | Watch |
-| 2 | RIVER/USD | 1.422 | 60.65 | -0.70% | 0.15x | WEAK 35/100 | VERY_HIGH 81/100 | Watch |
-| 3 | MON/USD ⭐ | 0.00889 | 55.04 | +0.45% | 2.32x | STRONG 88/100 | HIGH 66/100 | Consider small entry |
-| 4 | ALGO/USD | 0.10418 | 46.42 | +0.19% | 0.20x | WEAK 43/100 | VERY_HIGH 70/100 | Watch |
-| 5 | DGAI/USD | 0.72062 | 44.63 | +0.51% | 0.81x | MODERATE 47/100 | HIGH 68/100 | Watch |
-| 6 | FIGHT/USD | 0.02012 | 30.71 | -2.51% | 0.63x | WEAK 10/100 | EXTREME 97/100 | Do nothing |
+| 1 | RIVER/USD | 1.4032 | 72.32 | -0.12% | 1.77x | MODERATE 51/100 | VERY_HIGH 72/100 | Watch |
+| 2 | PEARL/USD ⭐ | 1.37 | 65.80 | +0.68% | 3.02x | STRONG 98/100 | HIGH 60/100 | Consider small entry |
+| 3 | MON/USD ⭐ | 0.00912 | 64.51 | +1.11% | 1.55x | STRONG 77/100 | HIGH 67/100 | Consider small entry |
+| 4 | ALGO/USD | 0.1041 | 44.23 | +0.09% | 0.33x | WEAK 42/100 | VERY_HIGH 70/100 | Watch |
+| 5 | FIGHT/USD | 0.02016 | 36.32 | -0.15% | 0.12x | WEAK 13/100 | EXTREME 93/100 | Do nothing |
+| 6 | DGAI/USD | 0.71663 | 32.95 | -0.32% | 1.04x | WEAK 16/100 | VERY_HIGH 80/100 | Do nothing |
+| 7 | JTO/USD | 0.16412 | 31.99 | -0.06% | 0.79x | WEAK 16/100 | EXTREME 86/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | MON/USD ⭐ | 0.00891 | 50.27 | +0.45% | 2.32x | 4501 | STRONG 80/100 | VERY_HIGH 72/100 | Watch |
+| 1 | VVV/USD | 36.054 | 89.09 | +1.02% | 1.26x | 9686 | STRONG 70/100 | HIGH 67/100 | Watch |
+| 2 | MON/USD ⭐ | 0.00914 | 79.94 | +1.11% | 1.55x | 4823 | STRONG 90/100 | HIGH 61/100 | Consider small entry |
+| 3 | PEARL/USD ⭐ | 1.3691 | 61.11 | +0.68% | 3.02x | 12261 | STRONG 96/100 | HIGH 60/100 | Consider small entry |
 
-**Same-run overlap:** MON/USD
+**Same-run overlap:** PEARL/USD, MON/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
