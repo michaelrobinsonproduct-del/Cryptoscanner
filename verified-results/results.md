@@ -2,12 +2,12 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-29T03:53:20.062110+00:00
-**GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52443933693
+**UTC as-of:** 2026-12-29T04:00:48.834331+00:00
+**GitHub trigger:** scheduled (verified event=schedule; originating cron=2,7,12,17,22,27,32,37,42,47,52,57 * * * *, intended UTC minute=2,7,12,17,22,27,32,37,42,47,52,57; actual start punctuality NOT verified)
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52444610244
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 366c764faeb2e2d22059d2ae47d55a5d0bb24ca6 (atomic ledger/results publication)
-**Ledger generation:** 5750 (remote push/readback verified)
+**Previous ledger commit:** ba4f5118c60efdb2a699dac89c5cd57454365a8e (atomic ledger/results publication)
+**Ledger generation:** 5751 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 9s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 605; OHLC screened: 24.
@@ -16,35 +16,35 @@
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | NEAR/USD | 2.2482 | 85.063 | 65.880 | +1.90% | +0.84% | 2.54x | 4.9 | 2026-12-29T03:53:11.200674+00:00 | Not calibrated | STRONG 98/100 | HIGH 55/100 | Consider small entry | WATCH |
-| 2 | VVV/USD | 37.416 | 80.228 | 62.722 | +1.91% | +0.50% | 3.23x | 11.2 | 2026-12-29T03:53:11.200674+00:00 | Not calibrated | STRONG 90/100 | HIGH 61/100 | Consider small entry | WATCH |
-| 3 | ANTS/USD | 0.496 | 75.868 | 72.738 | +9.35% | +0.61% | 1.01x | 8.1 | 2026-12-29T03:53:11.200674+00:00 | Not calibrated | STRONG 73/100 | HIGH 67/100 | Watch | WATCH |
-| 4 | ETH/USD | 1581.88 | 74.450 | 58.880 | +0.56% | +0.11% | 4.32x | 0.1 | 2026-12-29T03:53:11.200674+00:00 | Not calibrated | STRONG 82/100 | HIGH 55/100 | Watch | WATCH |
-| 5 | ZEC/USD | 825.55 | 73.865 | 60.724 | +1.04% | -0.05% | 2.34x | 3.2 | 2026-12-29T03:53:11.200674+00:00 | Not calibrated | MODERATE 67/100 | HIGH 61/100 | Watch | WATCH |
-| 6 | ALGO/USD | 0.11185 | 73.725 | 73.513 | +4.92% | -0.13% | 1.09x | 8.9 | 2026-12-29T03:53:11.200674+00:00 | Not calibrated | MODERATE 47/100 | HIGH 68/100 | Watch | WATCH |
-| 7 | LTC/USD | 40.02 | 73.142 | 57.266 | +0.50% | +0.18% | 4.04x | 2.5 | 2026-12-29T03:53:11.200674+00:00 | Not calibrated | STRONG 82/100 | HIGH 55/100 | Watch | WATCH |
-| 8 | TRAC/USD | 0.2334 | 72.785 | 66.794 | +6.38% | +0.43% | 1.38x | 17.1 | 2026-12-29T03:53:11.200674+00:00 | Not calibrated | STRONG 76/100 | VERY_HIGH 73/100 | Watch | WATCH |
-| 9 | AKE/USD | 0.00039991 | 70.353 | 61.981 | +7.56% | +0.77% | 1.45x | 29.2 | 2026-12-29T03:53:11.200674+00:00 | Not calibrated | STRONG 70/100 | VERY_HIGH 79/100 | Watch | WATCH |
-| 10 | XBT/USD | 49101 | 70.346 | 56.885 | +0.27% | +0.17% | 2.26x | 0.0 | 2026-12-29T03:53:11.200674+00:00 | Not calibrated | STRONG 80/100 | HIGH 55/100 | Watch | WATCH |
-| 11 | TAO/USD | 178.0262 | 69.746 | 55.054 | +0.46% | -0.06% | 27.24x | 6.3 | 2026-12-29T03:53:11.200674+00:00 | Not calibrated | MODERATE 65/100 | HIGH 61/100 | Watch | WATCH |
-| 12 | UNI/USD | 4.8107 | 66.927 | 65.178 | +3.75% | +1.10% | 0.62x | 5.8 | 2026-12-29T03:53:11.200674+00:00 | Not calibrated | MODERATE 63/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 1 | NEAR/USD | 2.2605 | 76.932 | 66.026 | +2.46% | -0.28% | 2.23x | 12.4 | 2026-12-29T04:00:40.049165+00:00 | Not calibrated | MODERATE 63/100 | HIGH 67/100 | Watch | WATCH |
+| 2 | AKE/USD | 0.00040007 | 74.720 | 68.328 | +7.61% | +0.84% | 1.22x | 16.6 | 2026-12-29T04:00:40.049165+00:00 | Not calibrated | MODERATE 67/100 | VERY_HIGH 80/100 | Watch | WATCH |
+| 3 | ETH/USD | 1579.84 | 72.451 | 57.972 | +0.43% | -0.10% | 3.19x | 0.1 | 2026-12-29T04:00:40.049165+00:00 | Not calibrated | MODERATE 66/100 | HIGH 61/100 | Watch | WATCH |
+| 4 | CC/USD | 0.08994 | 68.253 | 52.919 | +1.63% | +0.07% | 6.45x | 2.2 | 2026-12-29T04:00:40.049165+00:00 | Not calibrated | STRONG 79/100 | HIGH 55/100 | Watch | WATCH |
+| 5 | VVV/USD | 37.382 | 66.585 | 61.546 | +1.81% | +0.78% | 1.11x | 12.3 | 2026-12-29T04:00:40.049165+00:00 | Not calibrated | MODERATE 63/100 | HIGH 68/100 | Watch | WATCH |
+| 6 | LTC/USD | 39.96 | 66.410 | 56.210 | +0.35% | -0.22% | 2.13x | 2.5 | 2026-12-29T04:00:40.049165+00:00 | Not calibrated | MODERATE 63/100 | HIGH 61/100 | Watch | WATCH |
+| 7 | UNI/USD | 4.8243 | 66.205 | 66.733 | +4.04% | -0.27% | 1.08x | 7.3 | 2026-12-29T04:00:40.049165+00:00 | Not calibrated | WEAK 43/100 | HIGH 68/100 | Watch | WATCH |
+| 8 | KMNO/USD | 0.01921 | 60.830 | 67.897 | +9.33% | -0.62% | 0.60x | 15.6 | 2026-12-29T04:00:40.049165+00:00 | Not calibrated | WEAK 30/100 | EXTREME 94/100 | Do nothing | WATCH |
+| 9 | TRAC/USD | 0.2326 | 59.745 | 64.214 | +6.02% | +0.48% | 0.32x | 17.2 | 2026-12-29T04:00:40.049165+00:00 | Not calibrated | MODERATE 55/100 | EXTREME 88/100 | Do nothing | WATCH |
+| 10 | TRUST/USD | 0.10301 | 57.926 | 64.614 | +8.80% | -2.05% | 1.35x | 30.1 | 2026-12-29T04:00:40.049165+00:00 | Not calibrated | WEAK 39/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
+| 11 | ALGO/USD | 0.11098 | 56.174 | 66.404 | +4.10% | -0.94% | 0.45x | 10.8 | 2026-12-29T04:00:40.049165+00:00 | Not calibrated | WEAK 28/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
+| 12 | TAO/USD | 178.0189 | 54.568 | 55.062 | +0.45% | -0.18% | 1.04x | 6.2 | 2026-12-29T04:00:40.049165+00:00 | Not calibrated | WEAK 37/100 | HIGH 68/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | ALGO/USD | 73.513 | 0.11185 | -0.13% | 1.09x |
-| 2 | ANTS/USD | 72.738 | 0.496 | +0.61% | 1.01x |
-| 3 | TRAC/USD | 66.794 | 0.2334 | +0.43% | 1.38x |
-| 4 | NEAR/USD | 65.880 | 2.2482 | +0.84% | 2.54x |
-| 5 | UNI/USD | 65.178 | 4.8107 | +1.10% | 0.62x |
-| 6 | VVV/USD | 62.722 | 37.416 | +0.50% | 3.23x |
-| 7 | AKE/USD | 61.981 | 0.00039991 | +0.77% | 1.45x |
-| 8 | ZEC/USD | 60.724 | 825.55 | -0.05% | 2.34x |
-| 9 | ETH/USD | 58.880 | 1581.88 | +0.11% | 4.32x |
-| 10 | LTC/USD | 57.266 | 40.02 | +0.18% | 4.04x |
-| 11 | XBT/USD | 56.885 | 49101 | +0.17% | 2.26x |
-| 12 | TAO/USD | 55.054 | 178.0262 | -0.06% | 27.24x |
+| 1 | AKE/USD | 68.328 | 0.00040007 | +0.84% | 1.22x |
+| 2 | KMNO/USD | 67.897 | 0.01921 | -0.62% | 0.60x |
+| 3 | UNI/USD | 66.733 | 4.8243 | -0.27% | 1.08x |
+| 4 | ALGO/USD | 66.404 | 0.11098 | -0.94% | 0.45x |
+| 5 | NEAR/USD | 66.026 | 2.2605 | -0.28% | 2.23x |
+| 6 | TRUST/USD | 64.614 | 0.10301 | -2.05% | 1.35x |
+| 7 | TRAC/USD | 64.214 | 0.2326 | +0.48% | 0.32x |
+| 8 | VVV/USD | 61.546 | 37.382 | +0.78% | 1.11x |
+| 9 | ETH/USD | 57.972 | 1579.84 | -0.10% | 3.19x |
+| 10 | LTC/USD | 56.210 | 39.96 | -0.22% | 2.13x |
+| 11 | TAO/USD | 55.062 | 178.0189 | -0.18% | 1.04x |
+| 12 | CC/USD | 52.919 | 0.08994 | +0.07% | 6.45x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -60,15 +60,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 5750; predictions: 55109; observations: 3472370.
-- Matured sampled outcomes across 1/6/24/48h: 167987; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 5751; predictions: 55121; observations: 3472975.
+- Matured sampled outcomes across 1/6/24/48h: 167992; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1137 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 5; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 7; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -77,37 +77,32 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 52443933693 · **Generation:** 5750 · **Legacy run:** 52443933693
-**Main quote time:** 2026-12-29T03:53:20.062110+00:00 · **Legacy report time:** 2026-12-29T03:53:58.855773+00:00
+**Writer:** 52444610244 · **Generation:** 5751 · **Legacy run:** 52444610244
+**Main quote time:** 2026-12-29T04:00:48.834331+00:00 · **Legacy report time:** 2026-12-29T04:01:22.043046+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | NEAR/USD ⭐ | 2.2482 | 85.06 | +0.84% | 2.54x | STRONG 100/100 | HIGH 55/100 | Consider small entry |
-| 2 | VVV/USD ⭐ | 37.416 | 80.23 | +0.50% | 3.23x | STRONG 100/100 | HIGH 61/100 | Consider small entry |
-| 3 | ANTS/USD | 0.496 | 75.87 | +0.61% | 1.01x | STRONG 73/100 | HIGH 67/100 | Watch |
-| 4 | ETH/USD ⭐ | 1581.88 | 74.45 | +0.11% | 4.32x | STRONG 92/100 | HIGH 55/100 | Watch |
-| 5 | ZEC/USD | 825.55 | 73.87 | -0.05% | 2.34x | MODERATE 67/100 | HIGH 61/100 | Watch |
-| 6 | ALGO/USD | 0.11185 | 73.72 | -0.13% | 1.09x | MODERATE 47/100 | HIGH 68/100 | Watch |
-| 7 | LTC/USD | 40.02 | 73.14 | +0.18% | 4.04x | STRONG 82/100 | HIGH 55/100 | Watch |
-| 8 | TRAC/USD ⭐ | 0.2334 | 72.78 | +0.43% | 1.38x | STRONG 86/100 | VERY_HIGH 73/100 | Watch |
-| 9 | AKE/USD ⭐ | 0.00039991 | 70.35 | +0.77% | 1.45x | STRONG 80/100 | VERY_HIGH 79/100 | Watch |
-| 10 | XBT/USD ⭐ | 49101 | 70.35 | +0.17% | 2.26x | STRONG 90/100 | HIGH 55/100 | Watch |
-| 11 | TAO/USD | 178.0262 | 69.75 | -0.06% | 27.24x | MODERATE 65/100 | HIGH 61/100 | Watch |
-| 12 | UNI/USD | 4.8107 | 66.93 | +1.10% | 0.62x | MODERATE 63/100 | VERY_HIGH 70/100 | Watch |
+| 1 | NEAR/USD | 2.2605 | 76.93 | -0.28% | 2.23x | MODERATE 63/100 | HIGH 67/100 | Watch |
+| 2 | AKE/USD | 0.00040007 | 74.72 | +0.84% | 1.22x | MODERATE 67/100 | VERY_HIGH 80/100 | Watch |
+| 3 | ETH/USD | 1579.84 | 72.45 | -0.10% | 3.19x | MODERATE 66/100 | HIGH 61/100 | Watch |
+| 4 | CC/USD | 0.08994 | 68.25 | +0.07% | 6.45x | STRONG 79/100 | HIGH 55/100 | Watch |
+| 5 | VVV/USD ⭐ | 37.382 | 66.59 | +0.78% | 1.11x | STRONG 73/100 | HIGH 68/100 | Watch |
+| 6 | LTC/USD | 39.96 | 66.41 | -0.22% | 2.13x | MODERATE 63/100 | HIGH 61/100 | Watch |
+| 7 | UNI/USD | 4.8243 | 66.20 | -0.27% | 1.08x | WEAK 43/100 | HIGH 68/100 | Watch |
+| 8 | KMNO/USD | 0.01921 | 60.83 | -0.62% | 0.60x | WEAK 30/100 | EXTREME 94/100 | Do nothing |
+| 9 | TRAC/USD | 0.2326 | 59.75 | +0.48% | 0.32x | MODERATE 55/100 | EXTREME 88/100 | Do nothing |
+| 10 | TRUST/USD | 0.10301 | 57.93 | -2.05% | 1.35x | WEAK 39/100 | VERY_HIGH 82/100 | Do nothing |
+| 11 | ALGO/USD | 0.11098 | 56.17 | -0.94% | 0.45x | WEAK 28/100 | VERY_HIGH 82/100 | Do nothing |
+| 12 | TAO/USD | 178.0189 | 54.57 | -0.18% | 1.04x | WEAK 37/100 | HIGH 68/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | NEAR/USD ⭐ | 2.2494 | 75.30 | +0.84% | 2.54x | 12643 | STRONG 100/100 | HIGH 55/100 | Consider small entry |
-| 2 | CRV/USD | 0.13568 | 75.11 | +0.20% | 8.27x | 3080 | STRONG 78/100 | HIGH 66/100 | Watch |
-| 3 | AKE/USD ⭐ | 0.00039991 | 75.08 | +0.77% | 1.45x | 4573 | STRONG 83/100 | VERY_HIGH 79/100 | Watch |
-| 4 | VVV/USD ⭐ | 37.4 | 68.86 | +0.50% | 3.23x | 14425 | STRONG 94/100 | HIGH 61/100 | Consider small entry |
-| 5 | ETH/USD ⭐ | 1581.62 | 66.72 | +0.11% | 4.32x | 43818 | STRONG 88/100 | HIGH 55/100 | Watch |
-| 6 | TRAC/USD ⭐ | 0.2335 | 64.79 | +0.43% | 1.38x | 1625 | STRONG 82/100 | VERY_HIGH 73/100 | Watch |
-| 7 | XBT/USD ⭐ | 49082.4 | 60.30 | +0.17% | 2.26x | 134751 | STRONG 85/100 | HIGH 55/100 | Watch |
+| 1 | VVV/USD ⭐ | 37.45 | 63.79 | +0.78% | 1.11x | 14391 | MODERATE 62/100 | VERY_HIGH 74/100 | Watch |
+| 2 | LINK/USD | 7.71487 | 60.74 | +0.10% | 2.00x | 4944 | MODERATE 65/100 | HIGH 55/100 | Watch |
 
-**Same-run overlap:** NEAR/USD, VVV/USD, ETH/USD, TRAC/USD, AKE/USD, XBT/USD
+**Same-run overlap:** VVV/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
