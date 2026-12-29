@@ -2,45 +2,49 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-29T19:17:16.975820+00:00
-**GitHub trigger:** scheduled (verified event=schedule; originating cron=2,7,12,17,22,27,32,37,42,47,52,57 * * * *, intended UTC minute=2,7,12,17,22,27,32,37,42,47,52,57; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52594014453
+**UTC as-of:** 2026-12-29T19:26:06.297891+00:00
+**GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/52595047869
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** f6eac94786e79834e6ea35c01bb3c6de0eeafad1 (atomic ledger/results publication)
-**Ledger generation:** 5841 (remote push/readback verified)
+**Previous ledger commit:** 05e848842b72cbfa6870dedb90cd1ef26577fbaf (atomic ledger/results publication)
+**Ledger generation:** 5842 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 7s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Freshness:** Kraken public ticker client-observed, max quote age 8s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 604; OHLC screened: 24.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | ALGO/USD | 0.1138 | 95.204 | 94.725 | +6.74% | +0.73% | 0.68x | 10.5 | 2026-12-29T19:17:09.628264+00:00 | Not calibrated | STRONG 73/100 | VERY_HIGH 76/100 | Watch | WATCH |
-| 2 | ZRX/USD | 0.06599 | 78.366 | 66.335 | +8.80% | +0.21% | 2.10x | 22.7 | 2026-12-29T19:17:09.628264+00:00 | Not calibrated | STRONG 84/100 | VERY_HIGH 72/100 | Watch | WATCH |
-| 3 | ZEC/USD | 846.62 | 73.096 | 77.572 | +3.62% | -0.19% | 0.65x | 5.6 | 2026-12-29T19:17:09.628264+00:00 | Not calibrated | WEAK 42/100 | VERY_HIGH 76/100 | Watch | WATCH |
-| 4 | STRK/USD | 0.05979 | 70.948 | 80.434 | +9.71% | -0.73% | 0.42x | 20.1 | 2026-12-29T19:17:09.628264+00:00 | Not calibrated | WEAK 30/100 | EXTREME 88/100 | Do nothing | WATCH |
-| 5 | NEAR/USD | 2.2661 | 65.006 | 70.471 | +2.72% | -0.11% | 0.51x | 7.1 | 2026-12-29T19:17:09.628264+00:00 | Not calibrated | WEAK 38/100 | VERY_HIGH 76/100 | Watch | WATCH |
-| 6 | GENIUS/USD | 0.2067 | 64.039 | 66.216 | +9.19% | +0.49% | 0.54x | 19.4 | 2026-12-29T19:17:09.628264+00:00 | Not calibrated | MODERATE 57/100 | EXTREME 88/100 | Do nothing | WATCH |
-| 7 | CC/USD | 0.09007 | 63.069 | 57.622 | +1.77% | +0.12% | 1.48x | 1.1 | 2026-12-29T19:17:09.628264+00:00 | Not calibrated | MODERATE 67/100 | HIGH 55/100 | Watch | WATCH |
-| 8 | PEARL/USD | 1.3951 | 49.761 | 52.261 | +2.73% | -0.04% | 0.77x | 6.5 | 2026-12-29T19:17:09.628264+00:00 | Not calibrated | WEAK 30/100 | VERY_HIGH 73/100 | Do nothing | WATCH |
-| 9 | PENGU/USD | 0.003203 | 42.604 | 42.412 | +1.01% | -2.10% | 2.07x | 9.4 | 2026-12-29T19:17:09.628264+00:00 | Not calibrated | MODERATE 51/100 | HIGH 65/100 | Do nothing | WATCH |
-| 10 | TRX/USD | 0.286396 | 39.348 | 41.769 | +0.74% | +0.02% | 0.75x | 1.4 | 2026-12-29T19:17:09.628264+00:00 | Not calibrated | WEAK 40/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 1 | ALGO/USD | 0.11375 | 96.147 | 95.600 | +6.70% | +0.61% | 0.75x | 8.8 | 2026-12-29T19:25:58.062057+00:00 | Not calibrated | STRONG 78/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 2 | STRK/USD | 0.05956 | 77.213 | 83.809 | +9.28% | -1.41% | 1.04x | 13.4 | 2026-12-29T19:25:58.062057+00:00 | Not calibrated | WEAK 44/100 | VERY_HIGH 78/100 | Do nothing | WATCH |
+| 3 | GENIUS/USD | 0.2079 | 70.026 | 68.677 | +9.83% | +1.07% | 0.60x | 14.5 | 2026-12-29T19:25:58.062057+00:00 | Not calibrated | MODERATE 60/100 | EXTREME 88/100 | Do nothing | WATCH |
+| 4 | ZEC/USD | 843.79 | 68.292 | 75.854 | +3.28% | -1.21% | 0.85x | 4.1 | 2026-12-29T19:25:58.062057+00:00 | Not calibrated | WEAK 39/100 | VERY_HIGH 72/100 | Do nothing | WATCH |
+| 5 | ZRX/USD | 0.06622 | 66.208 | 61.824 | +9.18% | -0.71% | 1.79x | 31.8 | 2026-12-29T19:25:58.062057+00:00 | Not calibrated | WEAK 43/100 | VERY_HIGH 78/100 | Watch | WATCH |
+| 6 | NEAR/USD | 2.2537 | 65.044 | 66.519 | +2.15% | -0.78% | 1.24x | 7.1 | 2026-12-29T19:25:58.062057+00:00 | Not calibrated | WEAK 43/100 | HIGH 68/100 | Watch | WATCH |
+| 7 | CC/USD | 0.08999 | 54.529 | 56.904 | +1.68% | -0.51% | 1.02x | 1.1 | 2026-12-29T19:25:58.062057+00:00 | Not calibrated | WEAK 37/100 | HIGH 68/100 | Watch | WATCH |
+| 8 | PEARL/USD | 1.3951 | 51.294 | 53.573 | +2.73% | +0.17% | 0.69x | 3.6 | 2026-12-29T19:25:58.062057+00:00 | Not calibrated | MODERATE 46/100 | VERY_HIGH 75/100 | Watch | WATCH |
+| 9 | FIGHT/USD | 0.02087 | 51.158 | 60.043 | +8.58% | -0.62% | 0.42x | 38.4 | 2026-12-29T19:25:58.062057+00:00 | Not calibrated | WEAK 16/100 | EXTREME 93/100 | Do nothing | WATCH |
+| 10 | PENGU/USD | 0.00319 | 41.256 | 39.501 | +0.60% | -0.81% | 1.58x | 9.4 | 2026-12-29T19:25:58.062057+00:00 | Not calibrated | WEAK 41/100 | HIGH 61/100 | Watch | WATCH |
+| 11 | TRX/USD | 0.286259 | 36.188 | 41.707 | +0.69% | -0.09% | 0.49x | 0.7 | 2026-12-29T19:25:58.062057+00:00 | Not calibrated | WEAK 23/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
+| 12 | DEEP/USD | 0.009679 | 34.206 | 40.946 | +1.53% | -0.11% | 0.38x | 1.0 | 2026-12-29T19:25:58.062057+00:00 | Not calibrated | WEAK 22/100 | EXTREME 88/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | ALGO/USD | 94.725 | 0.1138 | +0.73% | 0.68x |
-| 2 | STRK/USD | 80.434 | 0.05979 | -0.73% | 0.42x |
-| 3 | ZEC/USD | 77.572 | 846.62 | -0.19% | 0.65x |
-| 4 | NEAR/USD | 70.471 | 2.2661 | -0.11% | 0.51x |
-| 5 | ZRX/USD | 66.335 | 0.06599 | +0.21% | 2.10x |
-| 6 | GENIUS/USD | 66.216 | 0.2067 | +0.49% | 0.54x |
-| 7 | CC/USD | 57.622 | 0.09007 | +0.12% | 1.48x |
-| 8 | PEARL/USD | 52.261 | 1.3951 | -0.04% | 0.77x |
-| 9 | PENGU/USD | 42.412 | 0.003203 | -2.10% | 2.07x |
-| 10 | TRX/USD | 41.769 | 0.286396 | +0.02% | 0.75x |
+| 1 | ALGO/USD | 95.600 | 0.11375 | +0.61% | 0.75x |
+| 2 | STRK/USD | 83.809 | 0.05956 | -1.41% | 1.04x |
+| 3 | ZEC/USD | 75.854 | 843.79 | -1.21% | 0.85x |
+| 4 | GENIUS/USD | 68.677 | 0.2079 | +1.07% | 0.60x |
+| 5 | NEAR/USD | 66.519 | 2.2537 | -0.78% | 1.24x |
+| 6 | ZRX/USD | 61.824 | 0.06622 | -0.71% | 1.79x |
+| 7 | FIGHT/USD | 60.043 | 0.02087 | -0.62% | 0.42x |
+| 8 | CC/USD | 56.904 | 0.08999 | -0.51% | 1.02x |
+| 9 | PEARL/USD | 53.573 | 1.3951 | +0.17% | 0.69x |
+| 10 | TRX/USD | 41.707 | 0.286259 | -0.09% | 0.49x |
+| 11 | DEEP/USD | 40.946 | 0.009679 | -0.11% | 0.38x |
+| 12 | PENGU/USD | 39.501 | 0.00319 | -0.81% | 1.58x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -56,15 +60,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 5841; predictions: 56159; observations: 3527413.
-- Matured sampled outcomes across 1/6/24/48h: 170993; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
-- Observed +30% hits: 1147 (sampled only; not a success-rate estimate).
+- Persisted scans: 5842; predictions: 56171; observations: 3528017.
+- Matured sampled outcomes across 1/6/24/48h: 171022; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Observed +30% hits: 1148 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 14; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 12; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -73,31 +77,31 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 52594014453 · **Generation:** 5841 · **Legacy run:** 52594014453
-**Main quote time:** 2026-12-29T19:17:16.975820+00:00 · **Legacy report time:** 2026-12-29T19:17:47.667583+00:00
+**Writer:** 52595047869 · **Generation:** 5842 · **Legacy run:** 52595047869
+**Main quote time:** 2026-12-29T19:26:06.297891+00:00 · **Legacy report time:** 2026-12-29T19:26:48.296327+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | ALGO/USD | 0.1138 | 95.20 | +0.73% | 0.68x | STRONG 73/100 | VERY_HIGH 76/100 | Watch |
-| 2 | ZRX/USD ⭐ | 0.06599 | 78.37 | +0.21% | 2.10x | STRONG 94/100 | VERY_HIGH 72/100 | Watch |
-| 3 | ZEC/USD | 846.62 | 73.10 | -0.19% | 0.65x | WEAK 42/100 | VERY_HIGH 76/100 | Watch |
-| 4 | STRK/USD | 0.05979 | 70.95 | -0.73% | 0.42x | WEAK 30/100 | EXTREME 88/100 | Do nothing |
-| 5 | NEAR/USD | 2.2661 | 65.01 | -0.11% | 0.51x | WEAK 38/100 | VERY_HIGH 76/100 | Watch |
-| 6 | GENIUS/USD | 0.2067 | 64.04 | +0.49% | 0.54x | MODERATE 57/100 | EXTREME 88/100 | Do nothing |
-| 7 | CC/USD ⭐ | 0.09007 | 63.07 | +0.12% | 1.48x | STRONG 77/100 | HIGH 55/100 | Watch |
-| 8 | PEARL/USD | 1.3951 | 49.76 | -0.04% | 0.77x | WEAK 30/100 | VERY_HIGH 73/100 | Do nothing |
-| 9 | PENGU/USD | 0.003203 | 42.60 | -2.10% | 2.07x | MODERATE 51/100 | HIGH 65/100 | Do nothing |
-| 10 | TRX/USD | 0.286396 | 39.35 | +0.02% | 0.75x | WEAK 40/100 | VERY_HIGH 70/100 | Watch |
+| 1 | ALGO/USD | 0.11375 | 96.15 | +0.61% | 0.75x | STRONG 78/100 | VERY_HIGH 70/100 | Watch |
+| 2 | STRK/USD | 0.05956 | 77.21 | -1.41% | 1.04x | WEAK 44/100 | VERY_HIGH 78/100 | Do nothing |
+| 3 | GENIUS/USD | 0.2079 | 70.03 | +1.07% | 0.60x | MODERATE 60/100 | EXTREME 88/100 | Do nothing |
+| 4 | ZEC/USD | 843.79 | 68.29 | -1.21% | 0.85x | WEAK 39/100 | VERY_HIGH 72/100 | Do nothing |
+| 5 | ZRX/USD | 0.06622 | 66.21 | -0.71% | 1.79x | WEAK 43/100 | VERY_HIGH 78/100 | Watch |
+| 6 | NEAR/USD | 2.2537 | 65.04 | -0.78% | 1.24x | WEAK 43/100 | HIGH 68/100 | Watch |
+| 7 | CC/USD | 0.08999 | 54.53 | -0.51% | 1.02x | WEAK 37/100 | HIGH 68/100 | Watch |
+| 8 | PEARL/USD | 1.3951 | 51.29 | +0.17% | 0.69x | MODERATE 46/100 | VERY_HIGH 75/100 | Watch |
+| 9 | FIGHT/USD | 0.02087 | 51.16 | -0.62% | 0.42x | WEAK 16/100 | EXTREME 93/100 | Do nothing |
+| 10 | PENGU/USD | 0.00319 | 41.26 | -0.81% | 1.58x | WEAK 41/100 | HIGH 61/100 | Watch |
+| 11 | TRX/USD | 0.286259 | 36.19 | -0.09% | 0.49x | WEAK 23/100 | VERY_HIGH 76/100 | Do nothing |
+| 12 | DEEP/USD | 0.009679 | 34.21 | -0.11% | 0.38x | WEAK 22/100 | EXTREME 88/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | GRASS/USD | 0.3363 | 81.32 | +0.39% | 2.83x | 2644 | STRONG 91/100 | HIGH 66/100 | Consider small entry |
-| 2 | ZRX/USD ⭐ | 0.06599 | 76.64 | +0.21% | 2.10x | 4111 | STRONG 93/100 | VERY_HIGH 72/100 | Watch |
-| 3 | CC/USD ⭐ | 0.09007 | 63.38 | +0.12% | 1.48x | 13439 | STRONG 77/100 | HIGH 55/100 | Watch |
+| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
 
-**Same-run overlap:** ZRX/USD, CC/USD
+**Same-run overlap:** None
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
