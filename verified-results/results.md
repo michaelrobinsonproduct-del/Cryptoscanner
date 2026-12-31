@@ -2,49 +2,39 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2026-12-31T17:37:43.702054+00:00
+**UTC as-of:** 2026-12-31T17:51:32.227150+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/53008648569
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/53010801976
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 4f14e73252508785fbc6cebc218b17f3e5f7bc91 (atomic ledger/results publication)
-**Ledger generation:** 6072 (remote push/readback verified)
+**Previous ledger commit:** b81dd282ba58f62c565fd903f685e622c085b3ba (atomic ledger/results publication)
+**Ledger generation:** 6073 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 7s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 606; OHLC screened: 21.
+**Freshness:** Kraken public ticker client-observed, max quote age 8s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 606; OHLC screened: 22.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | HYPE/USD | 69.55 | 83.474 | 90.038 | +5.11% | -0.26% | 0.47x | 1.4 | 2026-12-31T17:37:36.450633+00:00 | Not calibrated | MODERATE 47/100 | VERY_HIGH 76/100 | Watch | WATCH |
-| 2 | ZEC/USD | 1016.84 | 79.960 | 84.336 | +4.46% | -0.02% | 0.57x | 3.8 | 2026-12-31T17:37:36.450633+00:00 | Not calibrated | MODERATE 45/100 | VERY_HIGH 76/100 | Watch | WATCH |
-| 3 | STRK/USD | 0.07614 | 73.513 | 74.649 | +3.47% | +0.31% | 0.73x | 9.2 | 2026-12-31T17:37:36.450633+00:00 | Not calibrated | MODERATE 67/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 4 | PUMP/USD | 0.003602 | 71.845 | 69.901 | +3.45% | +0.28% | 1.06x | 11.1 | 2026-12-31T17:37:36.450633+00:00 | Not calibrated | MODERATE 66/100 | HIGH 68/100 | Watch | WATCH |
-| 5 | SOMI/USD | 0.1919 | 70.409 | 65.743 | +9.91% | +0.42% | 1.26x | 20.9 | 2026-12-31T17:37:36.450633+00:00 | Not calibrated | MODERATE 60/100 | VERY_HIGH 79/100 | Watch | WATCH |
-| 6 | ACU/USD | 0.1108 | 66.645 | 67.459 | +5.42% | +0.81% | 0.51x | 9.0 | 2026-12-31T17:37:36.450633+00:00 | Not calibrated | MODERATE 63/100 | VERY_HIGH 75/100 | Watch | WATCH |
-| 7 | ZAMA/USD | 0.0401 | 62.504 | 65.998 | +10.87% | +0.86% | 0.22x | 27.5 | 2026-12-31T17:37:36.450633+00:00 | Not calibrated | MODERATE 51/100 | EXTREME 87/100 | Do nothing | WATCH |
-| 8 | CC/USD | 0.09887 | 61.469 | 61.528 | +1.58% | +0.26% | 0.86x | 9.1 | 2026-12-31T17:37:36.450633+00:00 | Not calibrated | MODERATE 61/100 | HIGH 62/100 | Watch | WATCH |
-| 9 | PAXG/USD | 3550.01 | 61.075 | 50.520 | +1.23% | +0.02% | 2.04x | 0.8 | 2026-12-31T17:37:36.450633+00:00 | Not calibrated | STRONG 76/100 | HIGH 55/100 | Watch | WATCH |
-| 10 | ATOM/USD | 0.9465 | 50.340 | 48.122 | +3.35% | -0.48% | 1.46x | 15.9 | 2026-12-31T17:37:36.450633+00:00 | Not calibrated | WEAK 40/100 | VERY_HIGH 72/100 | Watch | WATCH |
-| 11 | POPCAT/USD | 0.02595 | 40.430 | 40.780 | +2.81% | -0.57% | 1.25x | 23.1 | 2026-12-31T17:37:36.450633+00:00 | Not calibrated | WEAK 20/100 | VERY_HIGH 78/100 | Do nothing | WATCH |
-| 12 | GRASS/USD | 0.3374 | 31.735 | 39.905 | +2.24% | -0.79% | 0.58x | 20.8 | 2026-12-31T17:37:36.450633+00:00 | Not calibrated | WEAK 11/100 | EXTREME 93/100 | Do nothing | WATCH |
+| 1 | HYPE/USD | 69.7 | 92.254 | 90.908 | +5.33% | +0.72% | 0.77x | 2.9 | 2026-12-31T17:51:24.648921+00:00 | Not calibrated | STRONG 76/100 | HIGH 62/100 | Watch | WATCH |
+| 2 | ZEC/USD | 1015.88 | 84.804 | 83.495 | +4.37% | +0.24% | 1.01x | 4.1 | 2026-12-31T17:51:24.648921+00:00 | Not calibrated | STRONG 77/100 | HIGH 62/100 | Watch | WATCH |
+| 3 | ACU/USD | 0.1111 | 67.556 | 69.402 | +5.71% | -0.45% | 1.04x | 9.1 | 2026-12-31T17:51:24.648921+00:00 | Not calibrated | WEAK 44/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 4 | STRK/USD | 0.07546 | 67.307 | 66.156 | +2.54% | -0.12% | 1.17x | 13.3 | 2026-12-31T17:51:24.648921+00:00 | Not calibrated | WEAK 39/100 | VERY_HIGH 74/100 | Watch | WATCH |
+| 5 | PUMP/USD | 0.003608 | 63.722 | 69.753 | +3.62% | -0.14% | 0.47x | 13.9 | 2026-12-31T17:51:24.648921+00:00 | Not calibrated | WEAK 32/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
+| 6 | ATOM/USD | 0.9452 | 51.555 | 47.630 | +3.21% | +0.05% | 1.37x | 14.8 | 2026-12-31T17:51:24.648921+00:00 | Not calibrated | MODERATE 56/100 | HIGH 66/100 | Watch | WATCH |
+| 7 | PAXG/USD | 3548.48 | 47.561 | 50.165 | +1.18% | -0.04% | 0.76x | 1.0 | 2026-12-31T17:51:24.648921+00:00 | Not calibrated | WEAK 29/100 | HIGH 68/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | HYPE/USD | 90.038 | 69.55 | -0.26% | 0.47x |
-| 2 | ZEC/USD | 84.336 | 1016.84 | -0.02% | 0.57x |
-| 3 | STRK/USD | 74.649 | 0.07614 | +0.31% | 0.73x |
-| 4 | PUMP/USD | 69.901 | 0.003602 | +0.28% | 1.06x |
-| 5 | ACU/USD | 67.459 | 0.1108 | +0.81% | 0.51x |
-| 6 | ZAMA/USD | 65.998 | 0.0401 | +0.86% | 0.22x |
-| 7 | SOMI/USD | 65.743 | 0.1919 | +0.42% | 1.26x |
-| 8 | CC/USD | 61.528 | 0.09887 | +0.26% | 0.86x |
-| 9 | PAXG/USD | 50.520 | 3550.01 | +0.02% | 2.04x |
-| 10 | ATOM/USD | 48.122 | 0.9465 | -0.48% | 1.46x |
-| 11 | POPCAT/USD | 40.780 | 0.02595 | -0.57% | 1.25x |
-| 12 | GRASS/USD | 39.905 | 0.3374 | -0.79% | 0.58x |
+| 1 | HYPE/USD | 90.908 | 69.7 | +0.72% | 0.77x |
+| 2 | ZEC/USD | 83.495 | 1015.88 | +0.24% | 1.01x |
+| 3 | PUMP/USD | 69.753 | 0.003608 | -0.14% | 0.47x |
+| 4 | ACU/USD | 69.402 | 0.1111 | -0.45% | 1.04x |
+| 5 | STRK/USD | 66.156 | 0.07546 | -0.12% | 1.17x |
+| 6 | PAXG/USD | 50.165 | 3548.48 | -0.04% | 0.76x |
+| 7 | ATOM/USD | 47.630 | 0.9452 | +0.05% | 1.37x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -60,15 +50,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 6072; predictions: 58883; observations: 3667105.
-- Matured sampled outcomes across 1/6/24/48h: 181507; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
-- Observed +30% hits: 1283 (sampled only; not a success-rate estimate).
+- Persisted scans: 6073; predictions: 58890; observations: 3667711.
+- Matured sampled outcomes across 1/6/24/48h: 181567; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Observed +30% hits: 1286 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 9; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 15; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -77,32 +67,27 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 53008648569 · **Generation:** 6072 · **Legacy run:** 53008648569
-**Main quote time:** 2026-12-31T17:37:43.702054+00:00 · **Legacy report time:** 2026-12-31T17:38:32.828293+00:00
+**Writer:** 53010801976 · **Generation:** 6073 · **Legacy run:** 53010801976
+**Main quote time:** 2026-12-31T17:51:32.227150+00:00 · **Legacy report time:** 2026-12-31T17:52:17.963216+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | HYPE/USD | 69.55 | 83.47 | -0.26% | 0.47x | MODERATE 47/100 | VERY_HIGH 76/100 | Watch |
-| 2 | ZEC/USD | 1016.84 | 79.96 | -0.02% | 0.57x | MODERATE 45/100 | VERY_HIGH 76/100 | Watch |
-| 3 | STRK/USD | 0.07614 | 73.51 | +0.31% | 0.73x | MODERATE 67/100 | VERY_HIGH 70/100 | Watch |
-| 4 | PUMP/USD ⭐ | 0.003602 | 71.84 | +0.28% | 1.06x | STRONG 76/100 | HIGH 68/100 | Watch |
-| 5 | SOMI/USD ⭐ | 0.1919 | 70.41 | +0.42% | 1.26x | STRONG 70/100 | VERY_HIGH 79/100 | Watch |
-| 6 | ACU/USD | 0.1108 | 66.65 | +0.81% | 0.51x | MODERATE 63/100 | VERY_HIGH 75/100 | Watch |
-| 7 | ZAMA/USD | 0.0401 | 62.50 | +0.86% | 0.22x | MODERATE 51/100 | EXTREME 87/100 | Do nothing |
-| 8 | CC/USD | 0.09887 | 61.47 | +0.26% | 0.86x | MODERATE 61/100 | HIGH 62/100 | Watch |
-| 9 | PAXG/USD | 3550.01 | 61.08 | +0.02% | 2.04x | STRONG 76/100 | HIGH 55/100 | Watch |
-| 10 | ATOM/USD | 0.9465 | 50.34 | -0.48% | 1.46x | WEAK 40/100 | VERY_HIGH 72/100 | Watch |
-| 11 | POPCAT/USD | 0.02595 | 40.43 | -0.57% | 1.25x | WEAK 20/100 | VERY_HIGH 78/100 | Do nothing |
-| 12 | GRASS/USD | 0.3374 | 31.74 | -0.79% | 0.58x | WEAK 11/100 | EXTREME 93/100 | Do nothing |
+| 1 | HYPE/USD | 69.7 | 92.25 | +0.72% | 0.77x | STRONG 76/100 | HIGH 62/100 | Watch |
+| 2 | ZEC/USD ⭐ | 1015.88 | 84.80 | +0.24% | 1.01x | STRONG 87/100 | HIGH 62/100 | Watch |
+| 3 | ACU/USD | 0.1111 | 67.56 | -0.45% | 1.04x | WEAK 44/100 | VERY_HIGH 73/100 | Watch |
+| 4 | STRK/USD | 0.07546 | 67.31 | -0.12% | 1.17x | WEAK 39/100 | VERY_HIGH 74/100 | Watch |
+| 5 | PUMP/USD | 0.003608 | 63.72 | -0.14% | 0.47x | WEAK 32/100 | VERY_HIGH 82/100 | Do nothing |
+| 6 | ATOM/USD ⭐ | 0.9452 | 51.55 | +0.05% | 1.37x | MODERATE 66/100 | HIGH 66/100 | Watch |
+| 7 | PAXG/USD | 3548.48 | 47.56 | -0.04% | 0.76x | WEAK 29/100 | HIGH 68/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | PUMP/USD ⭐ | 0.003602 | 77.21 | +0.28% | 1.06x | 7872 | STRONG 79/100 | HIGH 68/100 | Watch |
-| 2 | SOMI/USD ⭐ | 0.1914 | 59.62 | +0.42% | 1.26x | 1034 | MODERATE 65/100 | VERY_HIGH 79/100 | Watch |
+| 1 | ZEC/USD ⭐ | 1017.16 | 90.53 | +0.24% | 1.01x | 52314 | STRONG 90/100 | HIGH 62/100 | Watch |
+| 2 | ATOM/USD ⭐ | 0.9448 | 63.14 | +0.05% | 1.37x | 2892 | STRONG 72/100 | HIGH 66/100 | Watch |
 
-**Same-run overlap:** PUMP/USD, SOMI/USD
+**Same-run overlap:** ZEC/USD, ATOM/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
