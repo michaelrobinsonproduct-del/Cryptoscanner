@@ -2,37 +2,33 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2027-01-01T01:27:05.279388+00:00
+**UTC as-of:** 2027-01-01T01:41:11.265831+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/53068250684
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/53069960828
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 7bc02e302d6ba199f69f05467f27fa8138d607cb (atomic ledger/results publication)
-**Ledger generation:** 6104 (remote push/readback verified)
+**Previous ledger commit:** 9affb8197ae35235150bb59eaa0d70a3b3047bcb (atomic ledger/results publication)
+**Ledger generation:** 6105 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 7s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Freshness:** Kraken public ticker client-observed, max quote age 9s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 605; OHLC screened: 24.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | TRIA/USD | 0.003433 | 70.415 | 41.647 | +4.63% | +2.75% | 2.58x | 44.1 | 2027-01-01T01:26:58.226695+00:00 | Not calibrated | STRONG 75/100 | EXTREME 89/100 | Do nothing | WATCH |
-| 2 | PEARL/USD | 1.4064 | 54.465 | 38.609 | +0.46% | +0.17% | 2.63x | 0.7 | 2027-01-01T01:26:58.226695+00:00 | Not calibrated | STRONG 72/100 | HIGH 60/100 | Watch | WATCH |
-| 3 | SHIB/USD | 2.981e-06 | 41.998 | 36.782 | +0.78% | -0.03% | 1.54x | 6.7 | 2027-01-01T01:26:58.226695+00:00 | Not calibrated | WEAK 41/100 | HIGH 66/100 | Watch | WATCH |
-| 4 | AVNT/USD | 0.04329 | 34.981 | 39.619 | +2.39% | +0.07% | 0.50x | 16.2 | 2027-01-01T01:26:58.226695+00:00 | Not calibrated | WEAK 32/100 | EXTREME 88/100 | Do nothing | WATCH |
-| 5 | SEI/USD | 0.02993 | 32.472 | 35.687 | +1.29% | +0.13% | 0.61x | 10.0 | 2027-01-01T01:26:58.226695+00:00 | Not calibrated | WEAK 31/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
-| 6 | SKY/USD | 0.0425 | 27.953 | 33.122 | +0.59% | -0.23% | 0.60x | 4.7 | 2027-01-01T01:26:58.226695+00:00 | Not calibrated | WEAK 19/100 | EXTREME 88/100 | Do nothing | WATCH |
+| 1 | SHIB/USD | 2.973e-06 | 48.556 | 34.897 | +0.51% | -0.27% | 3.42x | 6.7 | 2027-01-01T01:41:02.316291+00:00 | Not calibrated | MODERATE 54/100 | HIGH 66/100 | Watch | WATCH |
+| 2 | PEARL/USD | 1.4105 | 35.406 | 38.111 | +0.75% | +0.36% | 0.55x | 5.7 | 2027-01-01T01:41:02.316291+00:00 | Not calibrated | MODERATE 48/100 | VERY_HIGH 75/100 | Watch | WATCH |
+| 3 | SKY/USD | 0.04264 | 34.957 | 35.436 | +0.92% | +0.24% | 0.83x | 4.7 | 2027-01-01T01:41:02.316291+00:00 | Not calibrated | MODERATE 47/100 | VERY_HIGH 74/100 | Watch | WATCH |
+| 4 | SEI/USD | 0.02989 | 34.017 | 36.413 | +1.15% | -0.17% | 0.84x | 6.7 | 2027-01-01T01:41:02.316291+00:00 | Not calibrated | WEAK 22/100 | VERY_HIGH 73/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | TRIA/USD | 41.647 | 0.003433 | +2.75% | 2.58x |
-| 2 | AVNT/USD | 39.619 | 0.04329 | +0.07% | 0.50x |
-| 3 | PEARL/USD | 38.609 | 1.4064 | +0.17% | 2.63x |
-| 4 | SHIB/USD | 36.782 | 2.981e-06 | -0.03% | 1.54x |
-| 5 | SEI/USD | 35.687 | 0.02993 | +0.13% | 0.61x |
-| 6 | SKY/USD | 33.122 | 0.0425 | -0.23% | 0.60x |
+| 1 | PEARL/USD | 38.111 | 1.4105 | +0.36% | 0.55x |
+| 2 | SEI/USD | 36.413 | 0.02989 | -0.17% | 0.84x |
+| 3 | SKY/USD | 35.436 | 0.04264 | +0.24% | 0.83x |
+| 4 | SHIB/USD | 34.897 | 2.973e-06 | -0.27% | 3.42x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -48,15 +44,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 6104; predictions: 59173; observations: 3686469.
-- Matured sampled outcomes across 1/6/24/48h: 183144; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
-- Observed +30% hits: 1345 (sampled only; not a success-rate estimate).
+- Persisted scans: 6105; predictions: 59177; observations: 3687074.
+- Matured sampled outcomes across 1/6/24/48h: 183190; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Observed +30% hits: 1346 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 18; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 20; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -65,26 +61,23 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 53068250684 · **Generation:** 6104 · **Legacy run:** 53068250684
-**Main quote time:** 2027-01-01T01:27:05.279388+00:00 · **Legacy report time:** 2027-01-01T01:27:51.944229+00:00
+**Writer:** 53069960828 · **Generation:** 6105 · **Legacy run:** 53069960828
+**Main quote time:** 2027-01-01T01:41:11.265831+00:00 · **Legacy report time:** 2027-01-01T01:41:54.198624+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | TRIA/USD ⭐ | 0.003433 | 70.42 | +2.75% | 2.58x | STRONG 85/100 | EXTREME 89/100 | Do nothing |
-| 2 | PEARL/USD ⭐ | 1.4064 | 54.46 | +0.17% | 2.63x | STRONG 82/100 | HIGH 60/100 | Watch |
-| 3 | SHIB/USD | 2.981e-06 | 42.00 | -0.03% | 1.54x | WEAK 41/100 | HIGH 66/100 | Watch |
-| 4 | AVNT/USD | 0.04329 | 34.98 | +0.07% | 0.50x | WEAK 32/100 | EXTREME 88/100 | Do nothing |
-| 5 | SEI/USD | 0.02993 | 32.47 | +0.13% | 0.61x | WEAK 31/100 | VERY_HIGH 81/100 | Do nothing |
-| 6 | SKY/USD | 0.0425 | 27.95 | -0.23% | 0.60x | WEAK 19/100 | EXTREME 88/100 | Do nothing |
+| 1 | SHIB/USD | 2.973e-06 | 48.56 | -0.27% | 3.42x | MODERATE 54/100 | HIGH 66/100 | Watch |
+| 2 | PEARL/USD | 1.4105 | 35.41 | +0.36% | 0.55x | MODERATE 48/100 | VERY_HIGH 75/100 | Watch |
+| 3 | SKY/USD | 0.04264 | 34.96 | +0.24% | 0.83x | MODERATE 47/100 | VERY_HIGH 74/100 | Watch |
+| 4 | SEI/USD | 0.02989 | 34.02 | -0.17% | 0.84x | WEAK 22/100 | VERY_HIGH 73/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | TRIA/USD ⭐ | 0.003433 | 77.61 | +2.75% | 2.58x | 1740 | STRONG 89/100 | EXTREME 89/100 | Do nothing |
-| 2 | PEARL/USD ⭐ | 1.4052 | 40.52 | +0.17% | 2.63x | 8785 | STRONG 75/100 | HIGH 60/100 | Watch |
+| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
 
-**Same-run overlap:** TRIA/USD, PEARL/USD
+**Same-run overlap:** None
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
