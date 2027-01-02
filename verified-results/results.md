@@ -2,12 +2,12 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2027-01-02T07:51:46.315245+00:00
+**UTC as-of:** 2027-01-02T08:07:48.851446+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/53267865497
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/53269317824
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** f50ee27562b5b63e1d1b08c350c3c8eaa6cab539 (atomic ledger/results publication)
-**Ledger generation:** 6229 (remote push/readback verified)
+**Previous ledger commit:** d5dcfa3e3d994b3297c3104f7cfb13a6aeb0d065 (atomic ledger/results publication)
+**Ledger generation:** 6230 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
 **Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 606; OHLC screened: 10.
@@ -16,21 +16,19 @@
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | STRK/USD | 0.07558 | 80.826 | 73.786 | +3.53% | -1.59% | 3.51x | 11.9 | 2027-01-02T07:51:42.998760+00:00 | Not calibrated | MODERATE 65/100 | VERY_HIGH 71/100 | Do nothing | WATCH |
-| 2 | MON/USD | 0.00921 | 49.170 | 55.961 | +4.54% | -1.18% | 0.91x | 21.8 | 2027-01-02T07:51:42.998760+00:00 | Not calibrated | WEAK 20/100 | EXTREME 89/100 | Do nothing | WATCH |
-| 3 | DGAI/USD | 0.75828 | 38.383 | 40.693 | +1.05% | -0.45% | 0.99x | 23.2 | 2027-01-02T07:51:42.998760+00:00 | Not calibrated | WEAK 14/100 | VERY_HIGH 80/100 | Do nothing | WATCH |
-| 4 | NIGHT/USD | 0.04087 | 28.693 | 37.347 | +0.27% | -0.46% | 0.37x | 2.4 | 2027-01-02T07:51:42.998760+00:00 | Not calibrated | WEAK 19/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 5 | CAP/USD | 0.089101 | 28.134 | 36.334 | +0.69% | +0.15% | 0.11x | 6.2 | 2027-01-02T07:51:42.998760+00:00 | Not calibrated | WEAK 34/100 | VERY_HIGH 75/100 | Do nothing | WATCH |
+| 1 | STRK/USD | 0.07622 | 95.592 | 83.909 | +4.41% | +1.55% | 1.39x | 3.9 | 2027-01-02T08:07:45.850133+00:00 | Not calibrated | STRONG 93/100 | HIGH 55/100 | Watch | WATCH |
+| 2 | MON/USD | 0.00915 | 53.291 | 56.605 | +3.86% | -0.65% | 0.99x | 10.9 | 2027-01-02T08:07:45.850133+00:00 | Not calibrated | WEAK 27/100 | VERY_HIGH 79/100 | Do nothing | WATCH |
+| 3 | DGAI/USD | 0.75684 | 43.877 | 45.318 | +0.86% | -0.42% | 1.07x | 11.2 | 2027-01-02T08:07:45.850133+00:00 | Not calibrated | WEAK 27/100 | VERY_HIGH 74/100 | Do nothing | WATCH |
+| 4 | CAP/USD | 0.089681 | 37.999 | 42.292 | +1.34% | +0.82% | 0.16x | 3.5 | 2027-01-02T08:07:45.850133+00:00 | Not calibrated | MODERATE 49/100 | VERY_HIGH 75/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | STRK/USD | 73.786 | 0.07558 | -1.59% | 3.51x |
-| 2 | MON/USD | 55.961 | 0.00921 | -1.18% | 0.91x |
-| 3 | DGAI/USD | 40.693 | 0.75828 | -0.45% | 0.99x |
-| 4 | NIGHT/USD | 37.347 | 0.04087 | -0.46% | 0.37x |
-| 5 | CAP/USD | 36.334 | 0.089101 | +0.15% | 0.11x |
+| 1 | STRK/USD | 83.909 | 0.07622 | +1.55% | 1.39x |
+| 2 | MON/USD | 56.605 | 0.00915 | -0.65% | 0.99x |
+| 3 | DGAI/USD | 45.318 | 0.75684 | -0.42% | 1.07x |
+| 4 | CAP/USD | 42.292 | 0.089681 | +0.82% | 0.16x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -46,15 +44,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 6229; predictions: 60364; observations: 3762213.
-- Matured sampled outcomes across 1/6/24/48h: 188944; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 6230; predictions: 60368; observations: 3762819.
+- Matured sampled outcomes across 1/6/24/48h: 188984; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1409 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 5; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 6; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -63,24 +61,24 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 53267865497 · **Generation:** 6229 · **Legacy run:** 53267865497
-**Main quote time:** 2027-01-02T07:51:46.315245+00:00 · **Legacy report time:** 2027-01-02T07:52:18.913772+00:00
+**Writer:** 53269317824 · **Generation:** 6230 · **Legacy run:** 53269317824
+**Main quote time:** 2027-01-02T08:07:48.851446+00:00 · **Legacy report time:** 2027-01-02T08:08:37.048019+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | STRK/USD | 0.07558 | 80.83 | -1.59% | 3.51x | MODERATE 65/100 | VERY_HIGH 71/100 | Do nothing |
-| 2 | MON/USD | 0.00921 | 49.17 | -1.18% | 0.91x | WEAK 20/100 | EXTREME 89/100 | Do nothing |
-| 3 | DGAI/USD | 0.75828 | 38.38 | -0.45% | 0.99x | WEAK 14/100 | VERY_HIGH 80/100 | Do nothing |
-| 4 | NIGHT/USD | 0.04087 | 28.69 | -0.46% | 0.37x | WEAK 19/100 | VERY_HIGH 76/100 | Do nothing |
-| 5 | CAP/USD | 0.089101 | 28.13 | +0.15% | 0.11x | WEAK 34/100 | VERY_HIGH 75/100 | Do nothing |
+| 1 | STRK/USD ⭐ | 0.07622 | 95.59 | +1.55% | 1.39x | STRONG 100/100 | HIGH 55/100 | Watch |
+| 2 | MON/USD | 0.00915 | 53.29 | -0.65% | 0.99x | WEAK 27/100 | VERY_HIGH 79/100 | Do nothing |
+| 3 | DGAI/USD | 0.75684 | 43.88 | -0.42% | 1.07x | WEAK 27/100 | VERY_HIGH 74/100 | Do nothing |
+| 4 | CAP/USD | 0.089681 | 38.00 | +0.82% | 0.16x | MODERATE 49/100 | VERY_HIGH 75/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
+| 1 | STRK/USD ⭐ | 0.07622 | 91.22 | +1.55% | 1.39x | 10085 | STRONG 100/100 | HIGH 55/100 | Watch |
+| 2 | NIGHT/USD | 0.04086 | 41.96 | +0.10% | 1.64x | 6168 | MODERATE 56/100 | HIGH 55/100 | Watch |
 
-**Same-run overlap:** None
+**Same-run overlap:** STRK/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
