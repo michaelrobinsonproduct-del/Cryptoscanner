@@ -2,29 +2,31 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2027-01-02T14:37:27.916274+00:00
+**UTC as-of:** 2027-01-02T14:52:33.095760+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/53310744684
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/53312480238
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 04037c28a63d8806ea9dd637afc138da3611bc20 (atomic ledger/results publication)
-**Ledger generation:** 6256 (remote push/readback verified)
+**Previous ledger commit:** a89d023edfc00e6bccccc1a0e6f5c522da4db7d3 (atomic ledger/results publication)
+**Ledger generation:** 6257 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 4s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 606; OHLC screened: 12.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 606; OHLC screened: 11.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | GRASS/USD | 0.3621 | 90.784 | 71.324 | +6.31% | +0.89% | 3.14x | 11.1 | 2027-01-02T14:37:23.991139+00:00 | Not calibrated | STRONG 95/100 | HIGH 66/100 | Consider small entry | WATCH |
-| 2 | STRK/USD | 0.07385 | 73.918 | 58.336 | +1.16% | +0.72% | 2.20x | 9.5 | 2027-01-02T14:37:23.991139+00:00 | Not calibrated | STRONG 92/100 | HIGH 55/100 | Consider small entry | WATCH |
+| 1 | GRASS/USD | 0.36 | 55.703 | 65.618 | +5.70% | -0.55% | 0.28x | 13.8 | 2027-01-02T14:52:29.486122+00:00 | Not calibrated | WEAK 28/100 | EXTREME 87/100 | Do nothing | WATCH |
+| 2 | LIGHTER/USD | 2.392 | 52.670 | 47.804 | +1.83% | +0.99% | 0.99x | 12.6 | 2027-01-02T14:52:29.486122+00:00 | Not calibrated | MODERATE 51/100 | HIGH 68/100 | Watch | WATCH |
+| 3 | CC/USD | 0.0998 | 40.068 | 41.639 | +0.49% | +0.21% | 0.74x | 1.0 | 2027-01-02T14:52:29.486122+00:00 | Not calibrated | MODERATE 50/100 | VERY_HIGH 70/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | GRASS/USD | 71.324 | 0.3621 | +0.89% | 3.14x |
-| 2 | STRK/USD | 58.336 | 0.07385 | +0.72% | 2.20x |
+| 1 | GRASS/USD | 65.618 | 0.36 | -0.55% | 0.28x |
+| 2 | LIGHTER/USD | 47.804 | 2.392 | +0.99% | 0.99x |
+| 3 | CC/USD | 41.639 | 0.0998 | +0.21% | 0.74x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -40,15 +42,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 6256; predictions: 60517; observations: 3778575.
-- Matured sampled outcomes across 1/6/24/48h: 189901; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 6257; predictions: 60520; observations: 3779181.
+- Matured sampled outcomes across 1/6/24/48h: 189932; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1409 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 10; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 8; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -57,23 +59,22 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 53310744684 · **Generation:** 6256 · **Legacy run:** 53310744684
-**Main quote time:** 2027-01-02T14:37:27.916274+00:00 · **Legacy report time:** 2027-01-02T14:38:12.311451+00:00
+**Writer:** 53312480238 · **Generation:** 6257 · **Legacy run:** 53312480238
+**Main quote time:** 2027-01-02T14:52:33.095760+00:00 · **Legacy report time:** 2027-01-02T14:53:25.066425+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | GRASS/USD ⭐ | 0.3621 | 90.78 | +0.89% | 3.14x | STRONG 100/100 | HIGH 66/100 | Consider small entry |
-| 2 | STRK/USD ⭐ | 0.07385 | 73.92 | +0.72% | 2.20x | STRONG 100/100 | HIGH 55/100 | Consider small entry |
+| 1 | GRASS/USD | 0.36 | 55.70 | -0.55% | 0.28x | WEAK 28/100 | EXTREME 87/100 | Do nothing |
+| 2 | LIGHTER/USD | 2.392 | 52.67 | +0.99% | 0.99x | MODERATE 51/100 | HIGH 68/100 | Watch |
+| 3 | CC/USD | 0.0998 | 40.07 | +0.21% | 0.74x | MODERATE 50/100 | VERY_HIGH 70/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | GRASS/USD ⭐ | 0.3621 | 75.35 | +0.89% | 3.14x | 1808 | STRONG 100/100 | HIGH 60/100 | Consider small entry |
-| 2 | STRK/USD ⭐ | 0.07385 | 57.89 | +0.72% | 2.20x | 9922 | STRONG 94/100 | HIGH 55/100 | Consider small entry |
-| 3 | CC/USD | 0.09948 | 42.91 | +0.22% | 1.50x | 6133 | MODERATE 66/100 | HIGH 55/100 | Watch |
+| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
 
-**Same-run overlap:** GRASS/USD, STRK/USD
+**Same-run overlap:** None
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
