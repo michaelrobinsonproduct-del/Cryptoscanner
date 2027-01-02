@@ -2,31 +2,31 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2027-01-02T05:32:11.021240+00:00
+**UTC as-of:** 2027-01-02T05:47:47.376759+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/53253864420
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/53255339219
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 2732b0cc343147f5743efd769f4d53f383ae6e4a (atomic ledger/results publication)
-**Ledger generation:** 6220 (remote push/readback verified)
+**Previous ledger commit:** 57dc2e81801cf35148a0c8e5ca40bda8e78cf32b (atomic ledger/results publication)
+**Ledger generation:** 6221 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 606; OHLC screened: 5.
+**Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 606; OHLC screened: 7.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | STRK/USD | 0.07461 | 57.060 | 51.566 | +2.21% | -0.39% | 1.74x | 34.8 | 2027-01-02T05:32:09.132176+00:00 | Not calibrated | WEAK 39/100 | VERY_HIGH 73/100 | Watch | WATCH |
-| 2 | TAO/USD | 145.7926 | 49.968 | 57.593 | +0.88% | -0.47% | 0.47x | 7.1 | 2027-01-02T05:32:09.132176+00:00 | Not calibrated | WEAK 30/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 3 | MON/USD | 0.0089 | 46.613 | 30.486 | +1.02% | +0.23% | 4.07x | 22.6 | 2027-01-02T05:32:09.132176+00:00 | Not calibrated | MODERATE 68/100 | VERY_HIGH 72/100 | Watch | WATCH |
+| 1 | STRK/USD | 0.07507 | 88.127 | 65.116 | +2.84% | +1.60% | 2.67x | 17.4 | 2027-01-02T05:47:44.705275+00:00 | Not calibrated | STRONG 94/100 | HIGH 61/100 | Consider small entry | WATCH |
+| 2 | MON/USD | 0.00897 | 56.800 | 36.176 | +1.82% | +1.12% | 5.20x | 22.4 | 2027-01-02T05:47:44.705275+00:00 | Not calibrated | STRONG 73/100 | VERY_HIGH 72/100 | Watch | WATCH |
+| 3 | TAO/USD | 145.7224 | 52.719 | 54.929 | +0.83% | -0.21% | 0.88x | 11.7 | 2027-01-02T05:47:44.705275+00:00 | Not calibrated | WEAK 26/100 | VERY_HIGH 74/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | TAO/USD | 57.593 | 145.7926 | -0.47% | 0.47x |
-| 2 | STRK/USD | 51.566 | 0.07461 | -0.39% | 1.74x |
-| 3 | MON/USD | 30.486 | 0.0089 | +0.23% | 4.07x |
+| 1 | STRK/USD | 65.116 | 0.07507 | +1.60% | 2.67x |
+| 2 | TAO/USD | 54.929 | 145.7224 | -0.21% | 0.88x |
+| 3 | MON/USD | 36.176 | 0.00897 | +1.12% | 5.20x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -42,15 +42,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 6220; predictions: 60318; observations: 3756759.
-- Matured sampled outcomes across 1/6/24/48h: 188627; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 6221; predictions: 60321; observations: 3757365.
+- Matured sampled outcomes across 1/6/24/48h: 188676; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1409 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 2; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 4; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -59,24 +59,23 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 53253864420 · **Generation:** 6220 · **Legacy run:** 53253864420
-**Main quote time:** 2027-01-02T05:32:11.021240+00:00 · **Legacy report time:** 2027-01-02T05:32:45.461548+00:00
+**Writer:** 53255339219 · **Generation:** 6221 · **Legacy run:** 53255339219
+**Main quote time:** 2027-01-02T05:47:47.376759+00:00 · **Legacy report time:** 2027-01-02T05:48:35.882264+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | STRK/USD | 0.07461 | 57.06 | -0.39% | 1.74x | WEAK 39/100 | VERY_HIGH 73/100 | Watch |
-| 2 | TAO/USD | 145.7926 | 49.97 | -0.47% | 0.47x | WEAK 30/100 | VERY_HIGH 76/100 | Do nothing |
-| 3 | MON/USD ⭐ | 0.0089 | 46.61 | +0.23% | 4.07x | STRONG 78/100 | VERY_HIGH 72/100 | Watch |
+| 1 | STRK/USD ⭐ | 0.07507 | 88.13 | +1.60% | 2.67x | STRONG 100/100 | HIGH 61/100 | Consider small entry |
+| 2 | MON/USD ⭐ | 0.00897 | 56.80 | +1.12% | 5.20x | STRONG 83/100 | VERY_HIGH 72/100 | Watch |
+| 3 | TAO/USD | 145.7224 | 52.72 | -0.21% | 0.88x | WEAK 26/100 | VERY_HIGH 74/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | US/USD | 0.002822 | 78.73 | +2.31% | 1.12x | 2792 | MODERATE 59/100 | EXTREME 89/100 | Do nothing |
-| 2 | PUMP/USD | 0.003529 | 42.51 | +0.09% | 6.12x | 7768 | MODERATE 66/100 | HIGH 55/100 | Watch |
-| 3 | MON/USD ⭐ | 0.00887 | 41.62 | +0.23% | 4.07x | 3330 | STRONG 76/100 | VERY_HIGH 72/100 | Watch |
+| 1 | STRK/USD ⭐ | 0.0749 | 79.06 | +1.60% | 2.67x | 9888 | STRONG 100/100 | HIGH 61/100 | Consider small entry |
+| 2 | MON/USD ⭐ | 0.00895 | 55.23 | +1.12% | 5.20x | 3290 | STRONG 88/100 | HIGH 66/100 | Consider small entry |
 
-**Same-run overlap:** MON/USD
+**Same-run overlap:** STRK/USD, MON/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
