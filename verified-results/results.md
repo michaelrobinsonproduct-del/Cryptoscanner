@@ -2,33 +2,31 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2027-01-02T00:07:05.905388+00:00
+**UTC as-of:** 2027-01-02T00:21:38.667933+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/53219256873
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/53221463008
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 647c7decdc03bffa69202360a8262e29ed506590 (atomic ledger/results publication)
-**Ledger generation:** 6198 (remote push/readback verified)
+**Previous ledger commit:** ced3e75cc1a842725197005e3010fdfa7055cfe5 (atomic ledger/results publication)
+**Ledger generation:** 6199 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 606; OHLC screened: 6.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 606; OHLC screened: 8.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | ZEC/USD | 996.9 | 52.672 | 55.739 | +0.36% | +0.15% | 0.62x | 3.5 | 2027-01-02T00:07:04.094352+00:00 | Not calibrated | MODERATE 46/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 2 | ZAMA/USD | 0.03621 | 44.709 | 25.117 | +0.28% | +0.92% | 7.75x | 19.3 | 2027-01-02T00:07:04.094352+00:00 | Not calibrated | STRONG 72/100 | HIGH 66/100 | Watch | WATCH |
-| 3 | POPCAT/USD | 0.03031 | 41.087 | 37.119 | +1.13% | -1.27% | 2.03x | 13.2 | 2027-01-02T00:07:04.094352+00:00 | Not calibrated | MODERATE 46/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 4 | ACU/USD | 0.1084 | 25.088 | 28.601 | +0.84% | +1.12% | 0.09x | 18.5 | 2027-01-02T00:07:04.094352+00:00 | Not calibrated | WEAK 38/100 | VERY_HIGH 81/100 | Watch | WATCH |
+| 1 | FARTCOIN/USD | 0.06781 | 63.287 | 54.184 | +0.83% | +0.80% | 1.51x | 13.3 | 2027-01-02T00:21:36.462215+00:00 | Not calibrated | STRONG 72/100 | HIGH 61/100 | Watch | WATCH |
+| 2 | ZAMA/USD | 0.03648 | 48.028 | 35.992 | +1.02% | +0.61% | 1.90x | 8.2 | 2027-01-02T00:21:36.462215+00:00 | Not calibrated | MODERATE 69/100 | HIGH 60/100 | Watch | WATCH |
+| 3 | ACU/USD | 0.1085 | 38.430 | 29.289 | +0.93% | +0.18% | 1.82x | 18.5 | 2027-01-02T00:21:36.462215+00:00 | Not calibrated | MODERATE 49/100 | HIGH 66/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | ZEC/USD | 55.739 | 996.9 | +0.15% | 0.62x |
-| 2 | POPCAT/USD | 37.119 | 0.03031 | -1.27% | 2.03x |
-| 3 | ACU/USD | 28.601 | 0.1084 | +1.12% | 0.09x |
-| 4 | ZAMA/USD | 25.117 | 0.03621 | +0.92% | 7.75x |
+| 1 | FARTCOIN/USD | 54.184 | 0.06781 | +0.80% | 1.51x |
+| 2 | ZAMA/USD | 35.992 | 0.03648 | +0.61% | 1.90x |
+| 3 | ACU/USD | 29.289 | 0.1085 | +0.18% | 1.82x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -44,15 +42,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 6198; predictions: 60250; observations: 3743427.
-- Matured sampled outcomes across 1/6/24/48h: 187736; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 6199; predictions: 60253; observations: 3744033.
+- Matured sampled outcomes across 1/6/24/48h: 187780; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1409 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 2; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 5; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -61,25 +59,25 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 53219256873 · **Generation:** 6198 · **Legacy run:** 53219256873
-**Main quote time:** 2027-01-02T00:07:05.905388+00:00 · **Legacy report time:** 2027-01-02T00:07:51.872958+00:00
+**Writer:** 53221463008 · **Generation:** 6199 · **Legacy run:** 53221463008
+**Main quote time:** 2027-01-02T00:21:38.667933+00:00 · **Legacy report time:** 2027-01-02T00:22:24.638846+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | ZEC/USD | 996.9 | 52.67 | +0.15% | 0.62x | MODERATE 46/100 | VERY_HIGH 70/100 | Watch |
-| 2 | ZAMA/USD ⭐ | 0.03621 | 44.71 | +0.92% | 7.75x | STRONG 82/100 | HIGH 66/100 | Consider small entry |
-| 3 | POPCAT/USD | 0.03031 | 41.09 | -1.27% | 2.03x | MODERATE 46/100 | VERY_HIGH 76/100 | Do nothing |
-| 4 | ACU/USD | 0.1084 | 25.09 | +1.12% | 0.09x | WEAK 38/100 | VERY_HIGH 81/100 | Watch |
+| 1 | FARTCOIN/USD ⭐ | 0.06781 | 63.29 | +0.80% | 1.51x | STRONG 82/100 | HIGH 61/100 | Consider small entry |
+| 2 | ZAMA/USD ⭐ | 0.03648 | 48.03 | +0.61% | 1.90x | STRONG 79/100 | HIGH 60/100 | Consider small entry |
+| 3 | ACU/USD ⭐ | 0.1085 | 38.43 | +0.18% | 1.82x | MODERATE 59/100 | HIGH 66/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | TRX/USD | 0.285223 | 48.41 | +0.10% | 4.23x | 5332 | MODERATE 69/100 | HIGH 55/100 | Watch |
-| 2 | NIGHT/USD | 0.04083 | 40.40 | +0.32% | 1.42x | 5766 | MODERATE 65/100 | HIGH 60/100 | Watch |
-| 3 | ZAMA/USD ⭐ | 0.03617 | 36.45 | +0.92% | 7.75x | 2671 | STRONG 78/100 | HIGH 66/100 | Consider small entry |
+| 1 | FARTCOIN/USD ⭐ | 0.06768 | 49.12 | +0.80% | 1.51x | 7726 | STRONG 80/100 | HIGH 55/100 | Consider small entry |
+| 2 | QNT/USD | 119.98 | 44.11 | +0.65% | 1.31x | 9766 | MODERATE 67/100 | HIGH 55/100 | Watch |
+| 3 | ZAMA/USD ⭐ | 0.03647 | 41.14 | +0.61% | 1.90x | 2715 | STRONG 71/100 | HIGH 66/100 | Watch |
+| 4 | ACU/USD ⭐ | 0.1085 | 38.20 | +0.18% | 1.82x | 5261 | MODERATE 59/100 | HIGH 66/100 | Watch |
 
-**Same-run overlap:** ZAMA/USD
+**Same-run overlap:** FARTCOIN/USD, ZAMA/USD, ACU/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
