@@ -2,33 +2,31 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2027-01-02T01:22:23.907665+00:00
+**UTC as-of:** 2027-01-02T01:36:35.234705+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/53228060721
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/53229669808
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** 5f4f4cbb7ea4afb092cbeffdecae05b384849176 (atomic ledger/results publication)
-**Ledger generation:** 6203 (remote push/readback verified)
+**Previous ledger commit:** 197e779fb27e6ca5103e5a9a05c17873631573df (atomic ledger/results publication)
+**Ledger generation:** 6204 (remote push/readback verified)
 
 **Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 606; OHLC screened: 5.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 606; OHLC screened: 7.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | ZAMA/USD | 0.03683 | 38.964 | 43.095 | +1.99% | -0.46% | 0.82x | 8.2 | 2027-01-02T01:22:22.078618+00:00 | Not calibrated | WEAK 24/100 | VERY_HIGH 73/100 | Do nothing | WATCH |
-| 2 | POPCAT/USD | 0.03049 | 37.945 | 39.804 | +1.74% | -0.49% | 1.06x | 16.4 | 2027-01-02T01:22:22.078618+00:00 | Not calibrated | WEAK 24/100 | VERY_HIGH 79/100 | Do nothing | WATCH |
-| 3 | RUNE/USD | 0.4522 | 16.485 | 24.870 | +0.87% | +0.22% | 0.05x | 24.3 | 2027-01-02T01:22:22.078618+00:00 | Not calibrated | WEAK 28/100 | EXTREME 94/100 | Do nothing | WATCH |
-| 4 | ZBCN/USD | 0.001277 | 15.127 | 18.474 | +0.47% | +0.00% | 0.67x | 31.4 | 2027-01-02T01:22:22.078618+00:00 | Not calibrated | WEAK 18/100 | EXTREME 94/100 | Do nothing | WATCH |
+| 1 | TAO/USD | 145.3494 | 58.563 | 52.903 | +0.57% | +0.96% | 1.09x | 12.2 | 2027-01-02T01:36:33.302476+00:00 | Not calibrated | MODERATE 59/100 | HIGH 68/100 | Watch | WATCH |
+| 2 | POPCAT/USD | 0.03041 | 38.932 | 37.903 | +1.47% | +0.36% | 0.92x | 16.5 | 2027-01-02T01:36:33.302476+00:00 | Not calibrated | WEAK 44/100 | VERY_HIGH 73/100 | Watch | WATCH |
+| 3 | GRASS/USD | 0.3429 | 21.181 | 28.226 | +0.68% | +0.41% | 0.09x | 17.5 | 2027-01-02T01:36:33.302476+00:00 | Not calibrated | WEAK 36/100 | VERY_HIGH 81/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | ZAMA/USD | 43.095 | 0.03683 | -0.46% | 0.82x |
-| 2 | POPCAT/USD | 39.804 | 0.03049 | -0.49% | 1.06x |
-| 3 | RUNE/USD | 24.870 | 0.4522 | +0.22% | 0.05x |
-| 4 | ZBCN/USD | 18.474 | 0.001277 | +0.00% | 0.67x |
+| 1 | TAO/USD | 52.903 | 145.3494 | +0.96% | 1.09x |
+| 2 | POPCAT/USD | 37.903 | 0.03041 | +0.36% | 0.92x |
+| 3 | GRASS/USD | 28.226 | 0.3429 | +0.41% | 0.09x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -44,15 +42,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 6203; predictions: 60268; observations: 3746457.
-- Matured sampled outcomes across 1/6/24/48h: 187957; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 6204; predictions: 60271; observations: 3747063.
+- Matured sampled outcomes across 1/6/24/48h: 187999; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1409 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 1; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 4; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -61,23 +59,23 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 53228060721 · **Generation:** 6203 · **Legacy run:** 53228060721
-**Main quote time:** 2027-01-02T01:22:23.907665+00:00 · **Legacy report time:** 2027-01-02T01:23:10.456847+00:00
+**Writer:** 53229669808 · **Generation:** 6204 · **Legacy run:** 53229669808
+**Main quote time:** 2027-01-02T01:36:35.234705+00:00 · **Legacy report time:** 2027-01-02T01:37:16.784269+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | ZAMA/USD | 0.03683 | 38.96 | -0.46% | 0.82x | WEAK 24/100 | VERY_HIGH 73/100 | Do nothing |
-| 2 | POPCAT/USD | 0.03049 | 37.94 | -0.49% | 1.06x | WEAK 24/100 | VERY_HIGH 79/100 | Do nothing |
-| 3 | RUNE/USD | 0.4522 | 16.48 | +0.22% | 0.05x | WEAK 28/100 | EXTREME 94/100 | Do nothing |
-| 4 | ZBCN/USD | 0.001277 | 15.13 | +0.00% | 0.67x | WEAK 18/100 | EXTREME 94/100 | Do nothing |
+| 1 | TAO/USD ⭐ | 145.3494 | 58.56 | +0.96% | 1.09x | MODERATE 69/100 | HIGH 68/100 | Watch |
+| 2 | POPCAT/USD | 0.03041 | 38.93 | +0.36% | 0.92x | WEAK 44/100 | VERY_HIGH 73/100 | Watch |
+| 3 | GRASS/USD | 0.3429 | 21.18 | +0.41% | 0.09x | WEAK 36/100 | VERY_HIGH 81/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
+| 1 | TAO/USD ⭐ | 145.4359 | 60.77 | +0.96% | 1.09x | 17293 | STRONG 75/100 | HIGH 62/100 | Watch |
+| 2 | XPL/USD | 0.02276 | 26.52 | +0.18% | 1.30x | 1943 | MODERATE 48/100 | HIGH 67/100 | Watch |
 
-**Same-run overlap:** None
+**Same-run overlap:** TAO/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
