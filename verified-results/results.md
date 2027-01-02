@@ -2,33 +2,35 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2027-01-02T08:22:02.321436+00:00
+**UTC as-of:** 2027-01-02T08:36:44.377690+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/53270865576
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/53272412368
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** dac563a7b2c07780af2373f5893428e2bfd371c0 (atomic ledger/results publication)
-**Ledger generation:** 6231 (remote push/readback verified)
+**Previous ledger commit:** 1bb7e1bb698bbe06995dc3772e7021c50460c02c (atomic ledger/results publication)
+**Ledger generation:** 6232 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 2s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 606; OHLC screened: 7.
+**Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 606; OHLC screened: 9.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | STRK/USD | 0.07585 | 67.416 | 75.734 | +3.90% | -0.76% | 0.55x | 13.2 | 2027-01-02T08:22:00.406614+00:00 | Not calibrated | WEAK 34/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
-| 2 | MON/USD | 0.00902 | 49.555 | 46.404 | +2.38% | -1.31% | 1.97x | 11.1 | 2027-01-02T08:22:00.406614+00:00 | Not calibrated | WEAK 40/100 | VERY_HIGH 76/100 | Do nothing | WATCH |
-| 3 | DGAI/USD | 0.75537 | 35.221 | 34.438 | +0.66% | +0.06% | 1.05x | 30.2 | 2027-01-02T08:22:00.406614+00:00 | Not calibrated | WEAK 33/100 | VERY_HIGH 74/100 | Do nothing | WATCH |
-| 4 | CAP/USD | 0.089615 | 33.970 | 40.432 | +1.27% | -0.03% | 0.37x | 6.1 | 2027-01-02T08:22:00.406614+00:00 | Not calibrated | WEAK 22/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
+| 1 | MON/USD | 0.00904 | 65.350 | 48.131 | +2.61% | +0.44% | 2.59x | 11.1 | 2027-01-02T08:36:41.350520+00:00 | Not calibrated | STRONG 83/100 | HIGH 66/100 | Watch | WATCH |
+| 2 | GRASS/USD | 0.3497 | 60.776 | 42.483 | +2.67% | +0.66% | 5.40x | 17.2 | 2027-01-02T08:36:41.350520+00:00 | Not calibrated | STRONG 80/100 | HIGH 66/100 | Watch | WATCH |
+| 3 | CAP/USD | 0.089772 | 54.813 | 42.234 | +1.45% | +0.14% | 2.19x | 5.0 | 2027-01-02T08:36:41.350520+00:00 | Not calibrated | STRONG 72/100 | HIGH 60/100 | Watch | WATCH |
+| 4 | ICNT/USD | 0.2437 | 51.595 | 30.654 | +1.58% | +1.92% | 2.13x | 24.7 | 2027-01-02T08:36:41.350520+00:00 | Not calibrated | STRONG 71/100 | VERY_HIGH 72/100 | Watch | WATCH |
+| 5 | STRK/USD | 0.07325 | 39.911 | 51.941 | +0.34% | -3.29% | 1.44x | 10.9 | 2027-01-02T08:36:41.350520+00:00 | Not calibrated | WEAK 35/100 | VERY_HIGH 71/100 | Do nothing | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | STRK/USD | 75.734 | 0.07585 | -0.76% | 0.55x |
-| 2 | MON/USD | 46.404 | 0.00902 | -1.31% | 1.97x |
-| 3 | CAP/USD | 40.432 | 0.089615 | -0.03% | 0.37x |
-| 4 | DGAI/USD | 34.438 | 0.75537 | +0.06% | 1.05x |
+| 1 | STRK/USD | 51.941 | 0.07325 | -3.29% | 1.44x |
+| 2 | MON/USD | 48.131 | 0.00904 | +0.44% | 2.59x |
+| 3 | GRASS/USD | 42.483 | 0.3497 | +0.66% | 5.40x |
+| 4 | CAP/USD | 42.234 | 0.089772 | +0.14% | 2.19x |
+| 5 | ICNT/USD | 30.654 | 0.2437 | +1.92% | 2.13x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -44,15 +46,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 6231; predictions: 60372; observations: 3763425.
-- Matured sampled outcomes across 1/6/24/48h: 189015; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 6232; predictions: 60377; observations: 3764031.
+- Matured sampled outcomes across 1/6/24/48h: 189043; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1409 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 3; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 4; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -61,23 +63,27 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 53270865576 · **Generation:** 6231 · **Legacy run:** 53270865576
-**Main quote time:** 2027-01-02T08:22:02.321436+00:00 · **Legacy report time:** 2027-01-02T08:22:43.569522+00:00
+**Writer:** 53272412368 · **Generation:** 6232 · **Legacy run:** 53272412368
+**Main quote time:** 2027-01-02T08:36:44.377690+00:00 · **Legacy report time:** 2027-01-02T08:37:18.697722+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | STRK/USD | 0.07585 | 67.42 | -0.76% | 0.55x | WEAK 34/100 | VERY_HIGH 82/100 | Do nothing |
-| 2 | MON/USD | 0.00902 | 49.56 | -1.31% | 1.97x | WEAK 40/100 | VERY_HIGH 76/100 | Do nothing |
-| 3 | DGAI/USD ⭐ | 0.75537 | 35.22 | +0.06% | 1.05x | WEAK 43/100 | VERY_HIGH 74/100 | Watch |
-| 4 | CAP/USD | 0.089615 | 33.97 | -0.03% | 0.37x | WEAK 22/100 | VERY_HIGH 81/100 | Do nothing |
+| 1 | MON/USD ⭐ | 0.00904 | 65.35 | +0.44% | 2.59x | STRONG 93/100 | HIGH 66/100 | Consider small entry |
+| 2 | GRASS/USD ⭐ | 0.3497 | 60.78 | +0.66% | 5.40x | STRONG 90/100 | HIGH 66/100 | Consider small entry |
+| 3 | CAP/USD ⭐ | 0.089772 | 54.81 | +0.14% | 2.19x | STRONG 82/100 | HIGH 60/100 | Watch |
+| 4 | ICNT/USD ⭐ | 0.2437 | 51.60 | +1.92% | 2.13x | STRONG 81/100 | VERY_HIGH 72/100 | Watch |
+| 5 | STRK/USD | 0.07325 | 39.91 | -3.29% | 1.44x | WEAK 35/100 | VERY_HIGH 71/100 | Do nothing |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | DGAI/USD ⭐ | 0.75731 | 42.40 | +0.06% | 1.05x | 40603 | MODERATE 46/100 | VERY_HIGH 74/100 | Watch |
+| 1 | MON/USD ⭐ | 0.00904 | 64.26 | +0.44% | 2.59x | 3597 | STRONG 92/100 | HIGH 66/100 | Consider small entry |
+| 2 | GRASS/USD ⭐ | 0.3497 | 55.71 | +0.66% | 5.40x | 1471 | STRONG 88/100 | HIGH 66/100 | Consider small entry |
+| 3 | CAP/USD ⭐ | 0.090235 | 53.58 | +0.14% | 2.19x | 10752 | STRONG 77/100 | HIGH 66/100 | Watch |
+| 4 | ICNT/USD ⭐ | 0.2437 | 52.45 | +1.92% | 2.13x | 3049 | STRONG 81/100 | VERY_HIGH 72/100 | Watch |
 
-**Same-run overlap:** DGAI/USD
+**Same-run overlap:** MON/USD, GRASS/USD, CAP/USD, ICNT/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
