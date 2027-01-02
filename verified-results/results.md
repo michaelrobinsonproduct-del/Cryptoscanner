@@ -2,31 +2,29 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2027-01-02T15:54:12.390284+00:00
+**UTC as-of:** 2027-01-02T16:07:59.081425+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/53319485436
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/53321231266
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** f49909c1e2b8e31837c04b264688d6152ed25d4b (atomic ledger/results publication)
-**Ledger generation:** 6261 (remote push/readback verified)
+**Previous ledger commit:** 7b499af1a59ad5e00430b8ad34704fedcdf6177e (atomic ledger/results publication)
+**Ledger generation:** 6262 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 4s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 606; OHLC screened: 12.
+**Freshness:** Kraken public ticker client-observed, max quote age 3s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 605; OHLC screened: 11.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | STRK/USD | 0.07352 | 62.353 | 49.100 | +0.71% | -0.35% | 3.54x | 21.8 | 2027-01-02T15:54:08.269980+00:00 | Not calibrated | MODERATE 51/100 | VERY_HIGH 73/100 | Watch | WATCH |
-| 2 | PUMP/USD | 0.003537 | 58.002 | 41.127 | +0.34% | +0.38% | 2.96x | 17.0 | 2027-01-02T15:54:08.269980+00:00 | Not calibrated | STRONG 79/100 | HIGH 61/100 | Watch | WATCH |
-| 3 | LIGHTER/USD | 2.409 | 52.050 | 53.587 | +2.55% | +0.21% | 0.74x | 12.5 | 2027-01-02T15:54:08.269980+00:00 | Not calibrated | MODERATE 51/100 | VERY_HIGH 76/100 | Watch | WATCH |
+| 1 | STRK/USD | 0.07354 | 86.079 | 55.154 | +0.74% | +3.19% | 3.12x | 9.6 | 2027-01-02T16:07:56.208461+00:00 | Not calibrated | STRONG 98/100 | HIGH 65/100 | Consider small entry | WATCH |
+| 2 | LIGHTER/USD | 2.432 | 70.817 | 64.840 | +3.53% | +1.60% | 0.80x | 4.1 | 2027-01-02T16:07:56.208461+00:00 | Not calibrated | MODERATE 65/100 | HIGH 62/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | LIGHTER/USD | 53.587 | 2.409 | +0.21% | 0.74x |
-| 2 | STRK/USD | 49.100 | 0.07352 | -0.35% | 3.54x |
-| 3 | PUMP/USD | 41.127 | 0.003537 | +0.38% | 2.96x |
+| 1 | LIGHTER/USD | 64.840 | 2.432 | +1.60% | 0.80x |
+| 2 | STRK/USD | 55.154 | 0.07354 | +3.19% | 3.12x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -42,8 +40,8 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 6261; predictions: 60528; observations: 3781605.
-- Matured sampled outcomes across 1/6/24/48h: 190067; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 6262; predictions: 60530; observations: 3782210.
+- Matured sampled outcomes across 1/6/24/48h: 190101; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1409 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
@@ -59,22 +57,23 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 53319485436 · **Generation:** 6261 · **Legacy run:** 53319485436
-**Main quote time:** 2027-01-02T15:54:12.390284+00:00 · **Legacy report time:** 2027-01-02T15:54:51.828375+00:00
+**Writer:** 53321231266 · **Generation:** 6262 · **Legacy run:** 53321231266
+**Main quote time:** 2027-01-02T16:07:59.081425+00:00 · **Legacy report time:** 2027-01-02T16:08:51.433194+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | STRK/USD | 0.07352 | 62.35 | -0.35% | 3.54x | MODERATE 51/100 | VERY_HIGH 73/100 | Watch |
-| 2 | PUMP/USD ⭐ | 0.003537 | 58.00 | +0.38% | 2.96x | STRONG 89/100 | HIGH 61/100 | Consider small entry |
-| 3 | LIGHTER/USD | 2.409 | 52.05 | +0.21% | 0.74x | MODERATE 51/100 | VERY_HIGH 76/100 | Watch |
+| 1 | STRK/USD ⭐ | 0.07354 | 86.08 | +3.19% | 3.12x | STRONG 100/100 | HIGH 65/100 | Consider small entry |
+| 2 | LIGHTER/USD | 2.432 | 70.82 | +1.60% | 0.80x | MODERATE 65/100 | HIGH 62/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | PUMP/USD ⭐ | 0.003537 | 45.37 | +0.38% | 2.96x | 7476 | STRONG 83/100 | HIGH 61/100 | Consider small entry |
+| 1 | TRUST/USD | 0.07187 | 70.13 | +2.15% | 9.78x | 825 | STRONG 85/100 | VERY_HIGH 73/100 | Watch |
+| 2 | STRK/USD ⭐ | 0.07354 | 61.77 | +3.19% | 3.12x | 10019 | STRONG 86/100 | VERY_HIGH 77/100 | Watch |
+| 3 | ZBCN/USD | 0.001291 | 44.63 | +1.10% | 1.31x | 2486 | MODERATE 62/100 | VERY_HIGH 73/100 | Watch |
 
-**Same-run overlap:** PUMP/USD
+**Same-run overlap:** STRK/USD
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
