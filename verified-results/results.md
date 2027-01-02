@@ -2,37 +2,31 @@
 
 **Scan:** SUCCESS — PAPER ONLY, no trades or approved BUY orders
 
-**UTC as-of:** 2027-01-02T13:22:29.678607+00:00
+**UTC as-of:** 2027-01-02T13:37:16.831156+00:00
 **GitHub trigger:** manual dispatch (verified event=workflow_dispatch; no scheduled slot; actual start punctuality NOT verified)
-**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/53302390943
+**GitHub run:** https://github.com/michaelrobinsonproduct-del/Cryptoscanner/actions/runs/53304009516
 **Source SHA:** 2ce974c6d4c4e0dfc8ff466952e8157ce76d9447
-**Previous ledger commit:** e50c5a95acf9ef7cee529c06c6c9dfd765fce5fe (atomic ledger/results publication)
-**Ledger generation:** 6252 (remote push/readback verified)
+**Previous ledger commit:** bb99712a45909f5cee313d2e421f0a3f5b6bf2cd (atomic ledger/results publication)
+**Ledger generation:** 6253 (remote push/readback verified)
 
-**Freshness:** Kraken public ticker client-observed, max quote age 5s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
-**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 606; OHLC screened: 15.
+**Freshness:** Kraken public ticker client-observed, max quote age 4s (limit 600s). Ticker exchange-event freshness is NOT independently proven.
+**Kraken online /USD pairs:** 624; stablecoin-base exclusions: 18; other suffix exclusions: 0; eligible pairs: 606; valid market observations: 606; OHLC screened: 13.
 
 ## Challenger-ranked WATCH candidates — paper only
 
 | # | Symbol | Price USD | Challenger score | Baseline score | Since UTC open | 15m move | Volume accel | Spread bps | Quote UTC | 30% / 48h odds | Signal confidence | Risk | Guidance | Status |
 |---:|---|---:|---:|---:|---:|---:|---:|---|---|---|---|---|
-| 1 | PUMP/USD | 0.003538 | 54.263 | 49.827 | +0.37% | +0.17% | 1.36x | 5.6 | 2027-01-02T13:22:24.748158+00:00 | Not calibrated | MODERATE 62/100 | HIGH 55/100 | Watch | WATCH |
-| 2 | STRK/USD | 0.07373 | 51.954 | 55.907 | +1.00% | +0.37% | 0.42x | 12.2 | 2027-01-02T13:22:24.748158+00:00 | Not calibrated | MODERATE 51/100 | VERY_HIGH 76/100 | Watch | WATCH |
-| 3 | DGAI/USD | 0.7556 | 39.484 | 41.376 | +0.69% | -0.39% | 1.01x | 16.2 | 2027-01-02T13:22:24.748158+00:00 | Not calibrated | WEAK 25/100 | VERY_HIGH 74/100 | Do nothing | WATCH |
-| 4 | WLD/USD | 0.2189 | 31.060 | 40.154 | +1.77% | -0.05% | 0.11x | 18.3 | 2027-01-02T13:22:24.748158+00:00 | Not calibrated | WEAK 16/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
-| 5 | NIGHT/USD | 0.0409 | 30.142 | 37.880 | +0.34% | +0.00% | 0.23x | 2.4 | 2027-01-02T13:22:24.748158+00:00 | Not calibrated | WEAK 35/100 | VERY_HIGH 70/100 | Watch | WATCH |
-| 6 | CAP/USD | 0.088861 | 29.592 | 35.897 | +0.42% | -0.75% | 0.75x | 4.5 | 2027-01-02T13:22:24.748158+00:00 | Not calibrated | WEAK 20/100 | VERY_HIGH 81/100 | Do nothing | WATCH |
+| 1 | PUMP/USD | 0.003547 | 41.264 | 49.456 | +0.62% | +0.08% | 0.14x | 8.5 | 2027-01-02T13:37:13.202834+00:00 | Not calibrated | WEAK 41/100 | VERY_HIGH 70/100 | Watch | WATCH |
+| 2 | WLD/USD | 0.2184 | 34.833 | 40.852 | +1.53% | -0.23% | 0.51x | 13.7 | 2027-01-02T13:37:13.202834+00:00 | Not calibrated | WEAK 17/100 | VERY_HIGH 82/100 | Do nothing | WATCH |
+| 3 | NIGHT/USD | 0.04088 | 30.918 | 37.516 | +0.29% | +0.02% | 0.33x | 2.4 | 2027-01-02T13:37:13.202834+00:00 | Not calibrated | WEAK 35/100 | VERY_HIGH 70/100 | Watch | WATCH |
 
 ## Baseline ranking (same verified WATCH pool)
 
 | # | Symbol | Baseline score | Price USD | 15m move | Volume accel |
 |---:|---|---:|---:|---:|---:|
-| 1 | STRK/USD | 55.907 | 0.07373 | +0.37% | 0.42x |
-| 2 | PUMP/USD | 49.827 | 0.003538 | +0.17% | 1.36x |
-| 3 | DGAI/USD | 41.376 | 0.7556 | -0.39% | 1.01x |
-| 4 | WLD/USD | 40.154 | 0.2189 | -0.05% | 0.11x |
-| 5 | NIGHT/USD | 37.880 | 0.0409 | +0.00% | 0.23x |
-| 6 | CAP/USD | 35.897 | 0.088861 | -0.75% | 0.75x |
+| 1 | PUMP/USD | 49.456 | 0.003547 | +0.08% | 0.14x |
+| 2 | WLD/USD | 40.852 | 0.2184 | -0.23% | 0.51x |
+| 3 | NIGHT/USD | 37.516 | 0.04088 | +0.02% | 0.33x |
 
 The baseline ordering is over this same confirmed WATCH pool, not an independent full-market baseline scan.
 The separate legacy-inspired scanner publishes its own WATCH signals in a later, read-only GitHub artifact linked by this paper run ID.
@@ -48,15 +42,15 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 | 24h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 | 48h | PER HORIZON NOT INDEPENDENTLY VERIFIED | NOT VERIFIED |
 
-- Persisted scans: 6252; predictions: 60509; observations: 3776151.
-- Matured sampled outcomes across 1/6/24/48h: 189716; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
+- Persisted scans: 6253; predictions: 60512; observations: 3776757.
+- Matured sampled outcomes across 1/6/24/48h: 189750; gap abstentions: 49386. Per-horizon counts require independent audit; do not infer held-out lift.
 - Observed +30% hits: 1409 (sampled only; not a success-rate estimate).
 - False positives / missed movers: NOT VERIFIED without eligible continuous outcome coverage.
 - Baseline vs challenger: recorded as-of; unbiased held-out lift NOT MEASURED.
 - Online Kraken /USD stablecoin-base pairs excluded: 18 (counted from this scan's online AssetPairs metadata, not inferred from price).
 - Stablecoin base exclusions: BRL1, BUSD, DAI, EUR, EURC, EUROP, EURQ, EURR, EURT, FDUSD, FRAX, GUSD, PYUSD, QCAD, RLUSD, TGBP, TUSD, USD, USD1, USDC, USDD, USDE, USDG, USDQ, USDR, USDS, USDT, ZUSD.
 - DEX: NOT USED; no DEX freshness gate.
-- OHLC screening abstentions: 9; details in immutable scan JSON artifact.
+- OHLC screening abstentions: 10; details in immutable scan JSON artifact.
 - Storage: ledger and results published in one non-force Git commit and read back. Independent artifact recovery is NOT VERIFIED by this scan alone.
 - Errors: none in successful committed scan; a failed workflow must not publish a SUCCESS report.
 
@@ -65,25 +59,22 @@ The separate legacy-inspired scanner publishes its own WATCH signals in a later,
 Paper only · risk is high or higher · 30%+ in 48h probability NOT CALIBRATED
 Signal confidence 0–100 means setup strength only, NOT a win probability. Actions are research guidance; no trade authorization.
 
-**Writer:** 53302390943 · **Generation:** 6252 · **Legacy run:** 53302390943
-**Main quote time:** 2027-01-02T13:22:29.678607+00:00 · **Legacy report time:** 2027-01-02T13:23:13.249220+00:00
+**Writer:** 53304009516 · **Generation:** 6253 · **Legacy run:** 53304009516
+**Main quote time:** 2027-01-02T13:37:16.831156+00:00 · **Legacy report time:** 2027-01-02T13:38:00.001088+00:00
 
 ## Challenger-scored WATCH (original canonical scanner)
 | # | Symbol | USD | Challenger score | 15m move | Volume x | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---|---|---|
-| 1 | PUMP/USD ⭐ | 0.003538 | 54.26 | +0.17% | 1.36x | STRONG 72/100 | HIGH 55/100 | Watch |
-| 2 | STRK/USD | 0.07373 | 51.95 | +0.37% | 0.42x | MODERATE 51/100 | VERY_HIGH 76/100 | Watch |
-| 3 | DGAI/USD | 0.7556 | 39.48 | -0.39% | 1.01x | WEAK 25/100 | VERY_HIGH 74/100 | Do nothing |
-| 4 | WLD/USD | 0.2189 | 31.06 | -0.05% | 0.11x | WEAK 16/100 | VERY_HIGH 82/100 | Do nothing |
-| 5 | NIGHT/USD | 0.0409 | 30.14 | +0.00% | 0.23x | WEAK 35/100 | VERY_HIGH 70/100 | Watch |
-| 6 | CAP/USD | 0.088861 | 29.59 | -0.75% | 0.75x | WEAK 20/100 | VERY_HIGH 81/100 | Do nothing |
+| 1 | PUMP/USD | 0.003547 | 41.26 | +0.08% | 0.14x | WEAK 41/100 | VERY_HIGH 70/100 | Watch |
+| 2 | WLD/USD | 0.2184 | 34.83 | -0.23% | 0.51x | WEAK 17/100 | VERY_HIGH 82/100 | Do nothing |
+| 3 | NIGHT/USD | 0.04088 | 30.92 | +0.02% | 0.33x | WEAK 35/100 | VERY_HIGH 70/100 | Watch |
 
 ## Independent legacy-inspired WATCH (separate Kraken sampling)
 | # | Symbol | USD | Legacy score | 15m move | Volume x | Trades 24h | Confidence | Risk | Action |
 |---:|---|---:|---:|---:|---:|---:|---|---|---|
-| 1 | PUMP/USD ⭐ | 0.003538 | 40.41 | +0.17% | 1.36x | 8500 | MODERATE 65/100 | HIGH 55/100 | Watch |
+| — | No confirmed WATCH signals | — | — | — | — | — | — | — | — |
 
-**Same-run overlap:** PUMP/USD
+**Same-run overlap:** None
 A ⭐ means both independently executed scanners identified the exact same /USD market.
 Legacy is rebuild-v2-inspired, not the original scanner. Rankings are uncalibrated.
 More substantial entry requires independently qualified, calibrated 48h held-out outcome evidence.
